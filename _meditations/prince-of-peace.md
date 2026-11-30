@@ -8,7 +8,7 @@ prev_slug: presence-of-god
 prev_title: "Presence of God"
 next_slug: pro-active-love
 next_title: "Pro-Active Love"
-related: [{"slug": "the-shepherds-and-peace", "title": "The Shepherds and Peace"}, {"slug": "reading-the-signs", "title": "Reading the Signs"}, {"slug": "examination-of-conscience", "title": "Examination of Conscience"}, {"slug": "preparing-to-receive-jesus", "title": "Preparing to Receive Jesus"}, {"slug": "st-john-the-baptist", "title": "St. John the Baptist"}]
+related: [{"slug": "the-shepherds-and-peace", "title": "The Shepherds and Peace"}, {"slug": "reading-the-signs", "title": "Reading the Signs"}, {"slug": "examination-of-conscience", "title": "Examination of Conscience"}, {"slug": "preparing-to-receive-jesus", "title": "Preparing to Receive Jesus"}, {"slug": "spiritual-childhood", "title": "Spiritual Childhood"}]
 ---
 
 By Fr. Conor Donnelly
@@ -49,7 +49,7 @@ The peace of God completely transcends an earthly peace, which can so easily be 
 
 St. Paul says to the Ephesians that "Christ is our peace" (Eph. 2:14) and our joy. Sin, on the other hand, sows nothing but loneliness, anxiety, and sadness in the soul.
 
-Christian peace, so necessary for apostolate and good fellowship, is the product of interior order, of a consciousness of our own failings and virtues, of unfailing respect for others, and a complete confidence in God, who, we know, will never abandon us. St. Augustine says peace is the "tranquility of order" (St. Augustine, *City of God*).
+Christian peace, so necessary for apostolate and good fellowship, is the product of interior order, of a consciousness of our own failings and virtues, of unfailing respect for others, and a complete confidence in God, who, we know, will never abandon us. St. Augustine says peace is the "tranquility of order" (Augustine, *City of God*).
 
 It's the consequence of humility, of awareness of our divine filiation---that we are children of God---and of the struggle against our own passions, which tend always towards disorder and disruption.
 
@@ -95,13 +95,13 @@ St. Matthew says those who have the peace of God and pass it on to others around
 
 Within our own family, at our place of work, and among friends, we also, in this time of Advent, will try to impart a deeper sense of union with God among those around us, and a still more loving and joyful fellowship.
 
-Our divine affiliation can be the foundation of our peace and of our joy, that we are children of God.
+Our divine filiation can be the foundation of our peace and of our joy, that we are children of God.
 
 St. John Paul said, "When a man forgets his eternal destiny, and when the horizons of his life are limited by his earthly existence, he's content with a fictitious peace, with a mere outward appearance of tranquility. All he asks is the illusory security of attaining the greatest possible material well-being with the least effort.
 
 "In this way he builds an imperfect and unstable peace, and since it's not rooted in the dignity of the human person---a person made in the image and likeness of God and called to His divine sonship---it doesn't work. We must never be content with these substitutes for peace, for their fruit produces the most bitter disillusionment. Our Lord emphasized this when he said to his apostles shortly before his ascension into heaven: "Peace I leave with you; my peace I give you; not as the world gives do I give it to you'" (John 14:27).
 
-St. John Paul also said, "There are two kinds of peace: that which men can make for themselves alone, and that which is the gift of God;...that which is imposed by force of arms and that which is born of the heart.
+St. John Paul also said, "There are two kinds of peace: that which men can make for themselves alone, and that which is the gift of God; ... that which is imposed by force of arms and that which is born of the heart.
 
 "The former is fragile and insecure; it could be called a mere appearance of peace because it's founded on fear and mistrust. The latter, on the contrary, is a strong and durable peace, and being founded on justice and love, it permeates the heart. It's a gift God gives 'to those who love his law' (Ps. 119:165)" (John Paul II, *Address*, Point 3, March24, 1986).
 
@@ -113,7 +113,7 @@ Considering our divine filiation will help us to be strong in the face of diffic
 
 We are well protected. So, we can try in these days of Advent to foster peace and joy, overcoming every obstacle. We will learn to find God in everything, even in the most difficult situations.
 
-"Seek his face Whoever dwells in real and bodily presence in His Church," said St. John Henry Newman" (John Henry Newman, *Sermon for the Fourth Sunday after the Epiphany*).
+"Seek his face whoever dwells in real and bodily presence in his Church," said St. John Henry Newman (John Henry Newman, *Sermon for the Fourth Sunday after the Epiphany*).
 
 "Do at least as much as the disciples did. They had but little faith; they feared; they had no great confidence or peace, but at least they did not keep away from Christ. ... Do not keep from him, but, when you are in trouble, come to him day by day, asking him earnestly and perseveringly for those favors which he alone can give. ... So, though he discerns much infirmity in you which ought not to be there, yet he will deign to rebuke the winds and the sea, and say: 'Peace, be still' (Mark 4:39). And there will be a great calm" (*ibid*.)
 
