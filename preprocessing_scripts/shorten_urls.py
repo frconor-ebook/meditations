@@ -14,7 +14,8 @@ from google.genai import types
 from openpyxl import Workbook
 from openpyxl.styles import Font
 
-# Rate limiting: Tier 1 Gemini API supports high RPM; override via env if needed
+# Model & rate limiting: override via env if needed
+DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
 GEMINI_RATE_LIMIT_DELAY = float(os.getenv("GEMINI_RATE_LIMIT_DELAY", "0.25"))
 
 
@@ -85,13 +86,14 @@ def shorten_with_gemini(text: str, api_key: str, max_length: int = 15) -> str:
         The shortened text, or None if an error occurs.
     """
     client = genai.Client(api_key=api_key)
+    model = os.getenv("GEMINI_MODEL", DEFAULT_GEMINI_MODEL)
     backoff = 2.0
     max_retries = 4
 
     for attempt in range(1, max_retries + 1):
         try:
             response = client.models.generate_content(
-                model="gemini-2.5-flash",
+                model=model,
                 contents=f"""Create a very short URL slug (max {max_length} chars) for this Catholic meditation title:
 
 "{text}"
