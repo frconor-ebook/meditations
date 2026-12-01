@@ -8,7 +8,7 @@ prev_slug: our-lady-comforter-of-the-afflicted
 prev_title: "Our Lady, Comforter of the Afflicted"
 next_slug: our-lady-woman-of-the-eucharist
 next_title: "Our Lady, Woman of the Eucharist"
-related: [{"slug": "our-lady-comforter-of-the-afflicted", "title": "Our Lady, Comforter of the Afflicted"}, {"slug": "blessed-are-the-merciful", "title": "Blessed Are The Merciful"}, {"slug": "healing-christs-wounds", "title": "Healing Christ\u2019s Wounds"}, {"slug": "a-merciful-messiah", "title": "A Merciful Messiah"}, {"slug": "zacchaeus", "title": "Zacchaeus"}]
+related: [{"slug": "our-lady-comforter-of-the-afflicted", "title": "Our Lady, Comforter of the Afflicted"}, {"slug": "blessed-are-the-merciful", "title": "Blessed Are The Merciful"}, {"slug": "healing-christs-wounds", "title": "Healing Christ\u2019s Wounds"}, {"slug": "zacchaeus", "title": "Zacchaeus"}, {"slug": "sick-and-you-visited-me", "title": "Sick and You Visited Me"}]
 ---
 
 By Fr. Conor Donnelly

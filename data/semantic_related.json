@@ -76,35 +76,35 @@
     "a-merciful-messiah": [
       {
         "slug": "blessed-are-the-merciful",
-        "score": 0.9137
+        "score": 0.9109
       },
       {
         "slug": "our-lady-mother-of-mercy",
-        "score": 0.9079
+        "score": 0.9047
       },
       {
         "slug": "sick-and-you-visited-me",
-        "score": 0.906
+        "score": 0.9019
       },
       {
         "slug": "zacchaeus",
-        "score": 0.9014
+        "score": 0.8992
       },
       {
         "slug": "healing-christs-wounds",
-        "score": 0.8936
+        "score": 0.8888
+      },
+      {
+        "slug": "our-sins-our-confession",
+        "score": 0.8886
       },
       {
         "slug": "the-unmerciful-servant",
-        "score": 0.8919
+        "score": 0.8877
       },
       {
         "slug": "reading-the-signs",
-        "score": 0.8903
-      },
-      {
-        "slug": "christ-is-passing-by",
-        "score": 0.8901
+        "score": 0.8865
       }
     ],
     "a-mystery-to-be-lived": [
@@ -915,12 +915,12 @@
         "score": 0.9148
       },
       {
-        "slug": "a-merciful-messiah",
-        "score": 0.9137
-      },
-      {
         "slug": "contrition",
         "score": 0.9127
+      },
+      {
+        "slug": "judgments-charity",
+        "score": 0.9115
       }
     ],
     "blessed-are-the-peacemakers": [
@@ -6087,8 +6087,8 @@
         "score": 0.8773
       },
       {
-        "slug": "a-merciful-messiah",
-        "score": 0.8735
+        "slug": "christ-the-light",
+        "score": 0.8734
       }
     ],
     "making-good-decisions-or-the-virtue-of-prudence": [
@@ -7465,10 +7465,6 @@
         "score": 0.9116
       },
       {
-        "slug": "a-merciful-messiah",
-        "score": 0.9079
-      },
-      {
         "slug": "zacchaeus",
         "score": 0.9074
       },
@@ -7479,6 +7475,10 @@
       {
         "slug": "our-lady-of-ransom",
         "score": 0.9068
+      },
+      {
+        "slug": "a-merciful-messiah",
+        "score": 0.9047
       },
       {
         "slug": "the-immaculate-heart-of-mary",
@@ -8184,7 +8184,7 @@
       },
       {
         "slug": "a-merciful-messiah",
-        "score": 0.8899
+        "score": 0.8886
       },
       {
         "slug": "prince-of-peace",
@@ -9415,11 +9415,11 @@
         "score": 0.8711
       },
       {
-        "slug": "a-merciful-messiah",
-        "score": 0.8706
+        "slug": "a-cup-of-cold-water",
+        "score": 0.8705
       },
       {
-        "slug": "a-cup-of-cold-water",
+        "slug": "thirsting-for-justice",
         "score": 0.8705
       }
     ],
@@ -9739,16 +9739,16 @@
         "score": 0.9073
       },
       {
-        "slug": "a-merciful-messiah",
-        "score": 0.906
-      },
-      {
         "slug": "blessed-are-the-merciful",
         "score": 0.9048
       },
       {
         "slug": "healing-christs-wounds",
         "score": 0.9037
+      },
+      {
+        "slug": "a-merciful-messiah",
+        "score": 0.9019
       },
       {
         "slug": "our-lady-comforter-of-the-afflicted",
@@ -19619,8 +19619,8 @@
         "score": 0.8912
       },
       {
-        "slug": "a-merciful-messiah",
-        "score": 0.8881
+        "slug": "our-lady-mother-of-mercy",
+        "score": 0.8878
       }
     ],
     "the-woman-with-the-issue-of-blood": [

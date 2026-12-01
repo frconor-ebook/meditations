@@ -47,13 +47,13 @@ Mercy is constant in God's attitude to mankind. And recourse to it is the univer
 
 Meditating on the mercy of God should fill us with great confidence "now and at the hour of our death," as we pray in the *Hail Mary*.
 
-What a joy to be able to say to God, with St. Augustine: "All my hope lies solely in your great mercy!" (St. Augustine, *Confessions*, *Book 10*).
+What a joy to be able to say to God, with St. Augustine: "All my hope lies solely in your great mercy!" (Augustine, *Confessions*, *Book 10*).
 
 Solely in that, Lord. On your mercy rests all my hope. Not on my merits, but on your mercy.
 
 In a special way, God shows His mercy towards sinners: He pardons them their sins. The Pharisees often criticize Him for this. He rebuts their criticisms saying: "It is not those who are well who have need of a physician, but those who are sick" (Matt. 9:12).
 
-We who are sinners are sick of soul and need to have recourse many times to the divine mercy. In the Psalms, we say, "Show us, O Lord, your mercy; and grant us your salvation" (Ps. 85:7). The Church repeats these words continually in this liturgical season.
+We who are sinners are sick of soul and need to have recourse many times to divine mercy. In the Psalms, we say, "Show us, O Lord, your mercy; and grant us your salvation" (Ps. 85:7). The Church repeats these words continually in this liturgical season.
 
 On so many occasions, every day even, we will have need to have recourse to the merciful Heart of Jesus and say: "Lord, if you will, you can make me clean" (Matt. 8:2).
 
@@ -63,7 +63,7 @@ We can also say, as it is said in the Book of Sirach: "How great is the mercy of
 
 This can lead us to turn frequently to God, in repentance for our faults and sins, especially in that sacrament of divine mercy which we call Confession.
 
-God has placed a condition for our obtaining His compassion and mercy for our offenses and weaknesses. The condition is that we too should have a heart of compassion for those around us.
+God has placed a condition on our obtaining His compassion and mercy for our offenses and weaknesses. The condition is that we too should have a heart of compassion for those around us.
 
 In the parable of the good Samaritan (Luke 10:30-37), Our Lord teaches us the attitude that we should adopt towards a neighbor in distress. We're not permitted to "pass by on the other side" in detached indifference. Rather we must "go" to him.
 
@@ -85,7 +85,7 @@ St. John Paul says, "If Christ, who knows the interior of man, emphasizes this c
 
 The word compassion comes from two Latin words, *com passio*, to suffer with.
 
-Throughout Sacred Scripture there's an urgency on God's part to see that men also have the stirrings of sympathy and deep-seated feelings of mercy, that they too have this "compassion for another's misery, which moves us to remedy it, if at all possible" (St. Augustine, *The City of God)*.
+Throughout Sacred Scripture there's an urgency on God's part to see that men also have the stirrings of sympathy and deep-seated feelings of mercy, that they too have this "compassion for another's misery, which moves us to remedy it, if at all possible" (Augustine, *The City of God)*.
 
 We can look around us and see in our home, in our office, in our workshop, in our neighborhood---is there not some person who's handicapped, either physically or morally, or elderly, who perhaps needs urgently our time, our affection, and our attention?
 
@@ -111,7 +111,7 @@ Next comes giving *counsel to the doubting*, honestly and with the right intenti
 
 And finally, we have to *pray for the living and the dead*, feeling ourselves linked in a special way through the Communion of Saints to those we owe most because of family relationships, or friendship, or whatever else.
 
-Our attitude of merciful benevolence towards others must extend to many different aspects of life because, says St. John Chrysostom, "nothing can make you such an imitator of Christ as your concern for others. Although you fast, although you sleep on the floor, even though, I dare to say, you kill yourself, if you are not attentive to your neighbor, you have done very little; you are very far from being an image of Christ" (St. John Chrysostom, *Commentary on the First Epistle to the Corinthians*).
+Our attitude of merciful benevolence towards others must extend to many different aspects of life because, says St. John Chrysostom, "nothing can make you such an imitator of Christ as your concern for others. Although you fast, although you sleep on the floor, even though, I dare to say, you kill yourself, if you are not attentive to your neighbor, you have done very little; you are very far from being an image of Christ" (John Chrysostom, *Commentary on the First Epistle to the Corinthians*).
 
 We will ourselves obtain God's mercy and perhaps also merit it for others in that immense depth of "mercy that extends from generation to generation," as Our Lady prophesied to her cousin Elizabeth (Luke 1:50).
 
@@ -135,19 +135,19 @@ Following Christ will manifest itself in deeds of justice and mercy; it will sho
 
 I remember my father coming back from bringing us to swimming lessons as kids. We'd see sometimes a crocodile file of orphans who were going to a local orphanage and were coming from, maybe, the beach as well.
 
-We didn't know who these people were, what these kids were about, or what was their problem. We didn't understand. I remember him buying ice cream for those kids, and we were still left with question marks.
+We didn't know who these people were, what these kids were about, or what was their problem. We didn't understand.
 
-Only many years later do you realize what that little gesture was, from a father of a family, in silence, doing that little gesture. It left its mark.
+I remember him buying ice cream for those kids, and we were still left with question marks. Only many years later do you realize what that little gesture was from a father of a family, in silence, doing that little gesture. It left its mark.
 
 This period coming up to Christmas is a very interesting period, a potential period to engrave these messages in the lives of our children.
 
 It should be possible to say of each one of us at the end of our lives, as it was said about Our Lord: "He went about doing good" (*cf*. Acts 10:38).
 
-We have to do good within our own families, among our colleagues at work and among our friends, and even with those people whom we just chance to come across.
+We have to *do good* within our own families, among our colleagues at work and among our friends, and even with those people whom we just chance to come across.
 
 Our Lord has opportunities outlined for us. There's a document of the Spanish Episcopal Conference, *Catholics in Public Life,*which says: "As disciples of Christ, we have to be stewards of fraternity, whatever occasions and circumstances life brings with it. When a man or woman lives the Christian spirit in all its intensity, all his or her activities and relationships reflect and communicate God's love and the surpassing goods of the Kingdom.
 
-"As Christians we need to know how to make fast and strengthen our relationships each day with our families, our friends, and our neighbors, whether we are at work or at leisure, sealing them with the seal of Christian love, which is simplicity, truthfulness, faithfulness, meekness, generosity, solidarity, and joy."
+"As Christians we need to know how to make fast and strengthen our relationships each day with our families, our friends, and our neighbors, whether we are at work or at leisure, sealing them with the seal of Christian love, which is simplicity, truthfulness, faithfulness, meekness, generosity, solidarity, and joy" (Spanish Episcopal Conference, *Catholics in Public Life*, 22 April 1986).
 
 We can ask for the mercy of God to be extended to our generation through Mary, Mother of Mercy, our life, our sweetness, and our hope (Prayer, *Hail Holy Queen*).
 
