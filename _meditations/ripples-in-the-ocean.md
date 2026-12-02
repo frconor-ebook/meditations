@@ -8,7 +8,7 @@ prev_slug: rich-before-god
 prev_title: "Rich Before God"
 next_slug: salt-that-has-lost-its-savor
 next_title: "Salt That Has Lost Its Savor"
-related: [{"slug": "the-parable-of-the-rich-man-and-lazarus", "title": "The Parable of the Rich Man and Lazarus"}, {"slug": "sparrows", "title": "Sparrows"}, {"slug": "the-parable-of-the-rich-young-man", "title": "The Parable of the Rich Young Man"}, {"slug": "rich-before-god", "title": "Rich Before God"}, {"slug": "generosity-in-correspondence", "title": "Generosity in Correspondence"}]
+related: [{"slug": "the-parable-of-the-rich-man-and-lazarus", "title": "The Parable of the Rich Man and Lazarus"}, {"slug": "rich-before-god", "title": "Rich Before God"}, {"slug": "sparrows", "title": "Sparrows"}, {"slug": "the-parable-of-the-rich-young-man", "title": "The Parable of the Rich Young Man"}, {"slug": "generosity-in-correspondence", "title": "Generosity in Correspondence"}]
 ---
 
 
@@ -86,13 +86,13 @@ In 2012, Hilde returned to Kenya to celebrate her 90th birthday. Chris brought h
 
 She genuinely didn't understand that she was a hero. She saw herself as an ordinary person who had done a small thing. But to Chris Mburu, she was "an angel who walked into my life and fixed it."
 
-To nearly a thousand Kenyan children, she became the reason their dreams became possible.
+And to nearly a thousand Kenyan children, she became the reason their dreams became possible.
 
 The parallels in their lives were profound. Hilde had survived the Holocaust. Chris worked fighting genocide. Hilde had been denied education as a Jewish child in Nazi Germany. Chris dedicated his foundation to ensuring no child's education ended because of poverty.
 
 When ethnic violence erupted in Kenya following the 2008 presidential election, Hilde watched the news from Sweden and called Chris, worried about the man she treated like the son she never had. Chris, who had returned to Kenya during the crisis, saw firsthand how ignorance and lack of education fueled ethnic hatred. His foundation's mission became ever more urgent.
 
-"I would like to see these kids to be educated," he explained. "Because once you have a society that is very, very ignorant, it becomes the breeding ground for violence, for misinformation, for intolerance."
+"I would like to see these kids to be educated," he explained, "because once you have a society that is very, very ignorant, it becomes the breeding ground for violence, for misinformation, for intolerance."
 
 Education, he understood, wasn't just about individual opportunity. It was about preventing the kind of hatred that had killed Hilde's parents and destroyed millions of lives.
 
@@ -102,7 +102,7 @@ She had friends who loved her. She championed theater and literature. She found 
 
 Her story teaches something essential. You don't need to be wealthy to change the world. You don't need to do something grand or dramatic. Sometimes the most profound impact comes from the smallest, most consistent acts of generosity.
 
-US\$15 a month. That's all it took to save a boy's future. That boy went on to save hundreds more. Those hundreds will go on to impact thousands. On and on, rippling outward like rings of water.
+Fifteen dollars a month. That's all it took to save a boy's future. And that boy went on to save hundreds more. Those hundreds will go on to impact thousands. On and on, rippling outward like rings of water.
 
 World Kindness Day reminds us that kindness isn't just a nice gesture. It's a force that multiplies. It's an investment that compounds in ways we can never predict.
 
@@ -116,7 +116,7 @@ But every so often, we get to witness the miracle of those expanding circles. We
 
 "If you do something good, it can spread in circles like rings of water." Hilde Back lived that truth. She proved it. She showed us that even in our ordinariness, even with our modest means, even when we wonder if our small contributions matter---they do. They matter more than we can possibly imagine.
 
-The ripples keep spreading. The circles keep growing. The kindness keeps multiplying. It all begins with one small act (*cf*. *Hilde Back Education Fund*).
+The ripples keep spreading. The circles keep growing. The kindness keeps multiplying. It all begins with one small act (Magda, *The Incredible story of Hilde Back and Chris Mburu* in *Patreon*, March 6, 2026).
 
 In the prophet Amos, we hear about his return from the desert of Samaria. He finds the leaders of the chosen people wholly given over to the pleasures of the world.
 
@@ -128,7 +128,7 @@ The Scriptures continually warn us that excessive concern for comfort and the th
 
 The story is about "a rich man who used to dress in purple and fine linen and feast magnificently every day." At his door there was "a poor man called Lazarus, covered with sores, who longed to fill himself with the scraps that fell from the rich man's table."
 
-Our Lord contrasts two extreme conditions in the parable: vast wealth in one case, tremendous need in the other. Jesus does not say anything about the rich man's possessions in themselves. He puts entire emphasis on how they have been used, mentioning only expensive clothes and sumptuous daily banquets. Lazarus was not even given the leftovers.
+Our Lord contrasts two extreme conditions in the parable: vast wealth in one case, tremendous need in the other. Jesus does not say anything about the rich man's possessions in themselves. He puts \[his\] entire emphasis on how they have been used, mentioning only expensive clothes and sumptuous daily banquets. Lazarus was not even given the leftovers.
 
 The rich man did nothing wrong as he amassed his fortune. He was not responsible for the wretched poverty of Lazarus, at least not in any direct way. He didn't take advantage of the situation to exploit Lazarus.
 

@@ -9392,35 +9392,35 @@
     "ripples-in-the-ocean": [
       {
         "slug": "the-parable-of-the-rich-man-and-lazarus",
-        "score": 0.9188
-      },
-      {
-        "slug": "sparrows",
-        "score": 0.8784
-      },
-      {
-        "slug": "the-parable-of-the-rich-young-man",
-        "score": 0.876
+        "score": 0.9173
       },
       {
         "slug": "rich-before-god",
-        "score": 0.8755
+        "score": 0.8787
+      },
+      {
+        "slug": "sparrows",
+        "score": 0.8762
+      },
+      {
+        "slug": "the-parable-of-the-rich-young-man",
+        "score": 0.8752
       },
       {
         "slug": "generosity-in-correspondence",
-        "score": 0.8722
-      },
-      {
-        "slug": "the-healing-of-the-ten-lepers",
-        "score": 0.8711
+        "score": 0.8731
       },
       {
         "slug": "a-cup-of-cold-water",
-        "score": 0.8705
+        "score": 0.8696
+      },
+      {
+        "slug": "understanding",
+        "score": 0.8687
       },
       {
         "slug": "thirsting-for-justice",
-        "score": 0.8705
+        "score": 0.8685
       }
     ],
     "salt-and-light": [
@@ -17280,7 +17280,7 @@
     "the-parable-of-the-rich-man-and-lazarus": [
       {
         "slug": "ripples-in-the-ocean",
-        "score": 0.9188
+        "score": 0.9173
       },
       {
         "slug": "rich-before-god",
