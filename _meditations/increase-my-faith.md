@@ -8,7 +8,7 @@ prev_slug: in-the-heart-of-joseph-and-mary
 prev_title: "In the Heart of Joseph and Mary"
 next_slug: inestimable-gift
 next_title: "Inestimable Gift"
-related: [{"slug": "the-faith-of-abraham", "title": "The Faith of Abraham"}, {"slug": "life-of-faith", "title": "Life of Faith"}, {"slug": "optimism", "title": "Optimism"}, {"slug": "the-healing-of-the-royal-officials-son", "title": "The Healing of the Royal Official\u2019s Son"}, {"slug": "the-woman-with-the-issue-of-blood", "title": "The Woman with the Issue of Blood"}]
+related: [{"slug": "the-faith-of-abraham", "title": "The Faith of Abraham"}, {"slug": "life-of-faith", "title": "Life of Faith"}, {"slug": "optimism", "title": "Optimism"}, {"slug": "launch-out-into-the-deep", "title": "Launch Out Into The Deep"}, {"slug": "the-woman-with-the-issue-of-blood", "title": "The Woman with the Issue of Blood"}]
 ---
 
 By Fr. Conor Donnelly
@@ -71,7 +71,7 @@ At times there are periods of purification, but the hand of God is behind it. We
 
 Mary surely follows the divine plans. Lord, help me to see the divine plans in my life that you are at work all the time, doing things.
 
-"She visits her cousin St. Elizabeth and hears directly from her that praise for her faith: 'Blessed are you that have believed'"(Luke 1:45)**.**
+"She visits her cousin St. Elizabeth and hears directly from her that praise for her faith: 'Blessed are you that have believed'" (Luke 1:45)**.**
 
 It's pointed out to us that Elizabeth is the first to praise the faith of Mary. "Our Lady's faith has shown itself clearly in her perfect self-giving to God's plans\..."
 
@@ -163,7 +163,7 @@ St. Josemaría says, *"*I have to thank the Lord Our God for His great goodness.
 
 It's a wonderful story of many people living by faith, changing the world, being the vanguard of the Church of this particular era of history, setting standards, doing amazing things.
 
-Possibly in time others will look on with awe and be able to say, "Blessed are you for your believing" (Luke 1:45).
+Possibly in time others will look on with awe and be able to say, "Blessed are you for your believing" (*cf*. Luke 1:45).
 
 Great things are attached to that increase of faith that we ask for, more and more with the passage of time.
 

@@ -1,7 +1,7 @@
 ---
 layout: homily
 title: "St. Nicholas of Bari"
-description: "Today is the Feast of St. Nicholas of Bari. He was the Bishop of Myra in the fourth century, died there, and is buried in that Cathedral. His parents died..."
+description: "Today (December 6) is the Feast of St. Nicholas of Bari. He was the Bishop of Myra in the fourth century, died there, and is buried in that Cathedral. His..."
 reading_time: 20
 tags: ["Saints & Feast Days"]
 prev_slug: st-monica
@@ -19,15 +19,15 @@ By Fr. Conor Donnelly
 
 *My Lord and my God, I firmly believe that you are here, that you see me, that you hear me. I adore you with profound reverence. I ask your pardon for my sins and grace to make this time of prayer fruitful. My Immaculate Mother, Saint Joseph, my father and lord, my guardian angel, intercede for me.*
 
-Today is the Feast of St. Nicholas of Bari. He was the Bishop of Myra in the fourth century, died there, and is buried in that Cathedral.
+Today (December 6) is the Feast of St. Nicholas of Bari. He was the Bishop of Myra in the fourth century, died there, and is buried in that Cathedral.
 
 His parents died when he was a young man, leaving him well off, and he was determined to devote his inheritance to works of charity. An opportunity soon arose:
 
 There was a citizen of a place called Patara who had lost all his money and had to support three daughters who could not find husbands because of their poverty. The wretched man was going to give them over to prostitution.
 
-This came to the ears of Nicholas, who took a bag of gold, and under cover of darkness threw it in an open window of the man's house. It was a dowry for the eldest girl, and soon she was married.
+This came to the ears of Nicholas, who took a bag of gold, and, under cover of darkness, threw it in an open window of the man's house. It was a dowry for the eldest girl, and soon she was married.
 
-At intervals, Nicholas did the same for the second and third daughters. At the last time, the father was on the watch, recognized his benefactor, and overwhelmed him with his gratitude.
+At intervals, Nicholas did the same for the second and third daughters. At the last time, the father was on the watch, recognized his benefactor, and overwhelmed him with his gratitude (*cf*. "Catholic Online, *St. Nicholas*).
 
 St. Nicholas has been associated with generosity, detachment, concern for others, economic responsibility. He reminds us of the phrase of Our Lord in St. Matthew: "Lay up not for yourselves treasures on earth, where rust and moth consume and where thieves break in and steal. But lay up for yourselves treasures in heaven, where neither rust nor moth consume and where thieves do not break in and steal. For where your treasure is, there your heart is also" (Matt. 6:19-21).
 
@@ -95,7 +95,7 @@ One of our goals in life should not be to leave a lot of money to our children. 
 
 The evidence in life is very clear. Children who are born into privilege rarely have the opportunity to experience the joy that comes from struggling and winning.
 
-Or to put it negatively, if you're financially set for life when you're 21, there's an awful temptation to laziness and indulgence. Generally, large inherited wealth can create huge divisions in families, with subsequent familial and personal tragedies: divorces, addiction, suicide, etc.
+Or to put it negatively, if you're financially set for life when you're 21, there's an awful temptation to laziness and indulgence. Generally, large inherited wealth can create huge divisions in families, with subsequent familial and personal tragedies: divorces, addiction, suicide, et cetera.
 
 One of our goals in life should be to try and have a large family. You can afford it. Large families assure a certain poverty and detachment, a certain economic responsibility. Just look at those future tuition fees for a start!
 
@@ -159,15 +159,15 @@ She called back in the afternoon. It was the same story. "Tell her to call tomor
 
 She called tomorrow. Same story.
 
-When they put the phone down for the third time, he realized, 'The wife of this man had called three times. She must have a problem.' He asked the secretary to call her back and find out what the problem was. But then they found she was calling from a public phone. It was the time before mobiles.
+When they put the phone down for the third time, he realized, 'The wife of this man has called three times. She must have a problem.' He asked the secretary to call her back and find out what the problem was. But then they found she was calling from a public phone. It was the time before mobiles.
 
 He asked the secretary to find out where she lived. They got the address. It was on the other side of town. They spent an hour or two getting there. Eventually, they found the place. They had to walk across some fields. It began to rain.
 
 And he discovered that they were living in a very depressed area; some sort of metal sheets, sort of shacks and that. And when they found the house, they found there was a hole in the roof. The rain was coming in and the three-month-old baby had caught a chill. He was blue in the face. That's why the wife was calling. She needed help.
 
-They took the child to the hospital and got some medicines. Got in some new sheets to fix the roof. He got in a supply of food. spent a few hours there fixing up the family.
+They took the child to the hospital and got some medicines. Got in some new sheets to fix the roof. He got in a supply of food, spent a few hours there fixing up the family.
 
-He said, "As I went across the fields to that home, I realized these people have problems. As the rain began to come down and the misery of that place, I realized that I, sitting there in my office, did not really have problems. These people had problems."
+He said, "As I went across the fields to that home, I realized these people really have problems. As the rain began to come down and the misery of that place, I realized that I, sitting there in my office, did not really have problems. These people had problems."
 
 He told me, "After a few hours, I went back to my office a happy man, thanking God that He showed me the problems that other people have."
 
@@ -185,7 +185,7 @@ If you follow *The Way of the Cross* and meditate on it often and see Our Lord's
 
 Zacchaeus the rich man had to climb up a tree in order to see Jesus clearly (Luke 19:1-10). The tree we have to climb is the Tree of the Cross. Can we excuse ourselves on the ground because we perhaps don't have time?
 
-We have to make time these days for what's important. Consider making poverty, detachment, economic responsibility, generosity regular topics in your sacramental confession and spiritual direction. Ask your spiritual director to be demanding of you in this regard.
+We have to make time these days for what's important. Consider making poverty, detachment, economic responsibility, generosity regular topics in your sacramental Confession and spiritual direction. Ask your spiritual director to be demanding of you in this regard.
 
 In order to have Christ fill us up through the sacraments, through prayer, through Scripture, we have to continually be emptying ourselves not only internally, but also externally.
 
@@ -209,11 +209,11 @@ The Holy Family invites us to enter into the stable of Bethlehem. Every year, th
 
 "Foxes have dens and the birds of the air have nests. But the Son of Man has nowhere to lay his head" (Matt. 8:20). Christ lives in ardent poverty.
 
-St. Josemaría says. "When we live the virtue of poverty badly, the whole of our spiritual life goes badly" (*cf*. Salvador Bernal, *Msgr. Josemaría Escrivá de Balaguer: A Profile of the Founder of Opus Dei*).
+St. Josemaría says, "When we live the virtue of poverty badly, the whole of our spiritual life goes badly" (*cf*. Salvador Bernal, *Msgr. Josemaría Escrivá de Balaguer: A Profile of the Founder of Opus Dei*).
 
 It's worth looking again to practice and to learn this virtue better.
 
-One of the greatest lies on the planet is that "when I get what I want, I will be happy." Very often when we get what we want we hate it.
+One of the greatest lies on the planet is that "when I get what I want, I will be happy." Very often when we get what we want, we hate it.
 
 This virtue is exchanging lower things for higher things; learning how to be detached from what I like, my opinions, my feelings.
 

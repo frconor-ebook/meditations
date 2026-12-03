@@ -7,7 +7,7 @@ prev_slug: corpus-christi-the-body-and-blood-of-our-lord
 prev_title: "Corpus Christi (The Body and Blood of Our Lord)"
 next_slug: crises-be-not-afraid
 next_title: "Crises: Be Not Afraid"
-related: [{"slug": "the-parable-of-the-talents", "title": "The Parable of the Talents"}, {"slug": "generosity-in-correspondence", "title": "Generosity in Correspondence"}, {"slug": "magnanimity", "title": "Magnanimity"}, {"slug": "passionately-loving-the-world", "title": "Passionately Loving the World"}, {"slug": "perseverance", "title": "Perseverance"}]
+related: [{"slug": "the-parable-of-the-talents", "title": "The Parable of the Talents"}, {"slug": "generosity-in-correspondence", "title": "Generosity in Correspondence"}, {"slug": "magnanimity", "title": "Magnanimity"}, {"slug": "passionately-loving-the-world", "title": "Passionately Loving the World"}, {"slug": "increase-my-faith", "title": "Increase My Faith"}]
 ---
 
 By Fr. Conor Donnelly

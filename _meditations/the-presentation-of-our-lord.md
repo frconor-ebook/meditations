@@ -7,7 +7,7 @@ prev_slug: the-presentation-of-our-lady
 prev_title: "The Presentation of Our Lady"
 next_slug: the-priestly-society-of-the-holy-cross
 next_title: "The Priestly Society of the Holy Cross"
-related: [{"slug": "the-beatitudes", "title": "The Beatitudes"}, {"slug": "the-prophecy-of-simeon", "title": "The Prophecy of Simeon"}, {"slug": "preparing-for-retreat", "title": "Preparing for Retreat"}, {"slug": "increase-my-faith", "title": "Increase My Faith"}, {"slug": "the-apostolate-of-the-home", "title": "The Apostolate of the Home"}]
+related: [{"slug": "the-beatitudes", "title": "The Beatitudes"}, {"slug": "the-prophecy-of-simeon", "title": "The Prophecy of Simeon"}, {"slug": "preparing-for-retreat", "title": "Preparing for Retreat"}, {"slug": "the-apostolate-of-the-home", "title": "The Apostolate of the Home"}, {"slug": "the-faith-of-abraham", "title": "The Faith of Abraham"}]
 ---
 
 By Fr. Conor Donnelly

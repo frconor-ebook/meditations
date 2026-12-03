@@ -8,7 +8,7 @@ prev_slug: the-good-samaritan
 prev_title: "The Good Samaritan"
 next_slug: the-good-shepherd-2nd-ed
 next_title: "The Good Shepherd (2nd Ed.)"
-related: [{"slug": "the-good-shepherd-2nd-ed", "title": "The Good Shepherd (2nd Ed.)"}, {"slug": "the-lost-sheep", "title": "The Lost Sheep"}, {"slug": "spiritual-direction", "title": "Spiritual Direction"}, {"slug": "st-peter-and-st-paul", "title": "St. Peter and St. Paul"}, {"slug": "fire-on-earth", "title": "Fire On Earth"}]
+related: [{"slug": "the-good-shepherd-2nd-ed", "title": "The Good Shepherd (2nd Ed.)"}, {"slug": "the-lost-sheep", "title": "The Lost Sheep"}, {"slug": "spiritual-direction", "title": "Spiritual Direction"}, {"slug": "st-peter-and-st-paul", "title": "St. Peter and St. Paul"}, {"slug": "the-anniversary-of-the-ordination-of-st-josemaria", "title": "The Anniversary of the Ordination of St. Josemar\u00eda"}]
 ---
 
 By Fr. Conor Donnelly
@@ -27,7 +27,7 @@ One of the most beautiful images that the Church has promoted of Our Lord is tha
 
 We're told, "When you turn to the right or when you turn to the left, your ears shall hear a word spoken behind you: 'This is the way, walk in it'" (Isa. 30:21).
 
-One of the greatest gifts that God can give us in this life is a clearer view of the road that leads to Him and the opportunity to rely on someone who will help us to recover from our errors and wrong turnings, so that we can get back once more onto the right track.
+One of the greatest gifts that God can give us in this life is a clear view of the road that leads to Him and the opportunity to rely on someone who will help us to recover from our errors and wrong turnings, so that we can get back once more onto the right track.
 
 St. Paul, in his writings, on one occasion says, "You run very well but outside the course" (*cf*. Gal. 5:7).
 
@@ -39,7 +39,7 @@ Throughout the long waiting of the Old Testament, the prophets had proclaimed, w
 
 We can have great confidence in the Good Shepherd, Our loving heavenly Father, who reaches out to us in all sorts of ways, and who has called us His children. "Let the little children come unto me" (Matt. 9:14).
 
-He invites us to trust in all the difficult moments of our life, when things seem to be going wrong, when there's a piece of bad news; maybe when there's a major tragedy, when hearts are breaking, when there doesn't seem to be any human reason, or supernatural reason, for why certain things have happened; the loss of a loved one at an early age.
+He invites us to trust, to trust in all the difficult moments of our life, when things seem to be going wrong, when there's a piece of bad news; maybe when there's a major tragedy, when hearts are breaking, when there doesn't seem to be any human reason, or supernatural reason, for why certain things have happened; the loss of a loved one at an early age.
 
 But we know the Good Shepherd is looking after us. And even in those trying moments, we know that there's some other solution, or there's some other plan.
 
@@ -89,13 +89,15 @@ The priest told them that he had moved the wall so that their friend was now on 
 
 The Good Shepherd moves walls. He embraces the lost souls, holds them close to Him in His embrace. Christ is the Good Shepherd proclaimed by the prophets. In Him, to the letter, all the prophecies are accomplished.
 
-He knows each one of His sheep, and calls it by its name (*cf*. John 10:3).
+He knows each one of His sheep and calls it by its name (*cf*. John 10:3).
 
 The *Catechism of the Catholic Church* says some very beautiful things about our name (*Catechism*, Points 2156-2159). Every person has a name. We're given a name at Baptism. Another name at Confirmation. Our names are very important, because the Good Shepherd knows each person by their name.
 
 "God will call us by our name." We're not given a number. It says the name of a person "represents their dignity" (*Catechism*, Point 2158).
 
-That's why we try to remember people's names. It's good to call them, if at all possible, by their Christian name. Young children are very impressed when older people remember their names. It's as though they're embracing them with a great dignity, affection, and love.
+That's why we try to remember people's names. It's good to call them, if at all possible, by their Christian name.
+
+Young children are very impressed when older people remember their names. It's as though they're embracing them with a great dignity, affection, and love.
 
 Sometimes it's more difficult to remember people's names when you get older, but write them down or try to remember them, as a very beautiful gesture, a reflection of the dignity owed to the person. We will have that name for all eternity.
 
@@ -127,7 +129,7 @@ From speaking that truth over time comes their great influence. It's a very good
 
 Our Lord says, "My sheep listen to my voice" (John 10:27). Christ has ordained that there would be in His Church good shepherds, so that in His name they may watch over and lead His sheep.
 
-It's one of the reasons why St. Josemaría wanted us always to pray every day for the local bishop, to love him, to ask God for him, to thank him, to treat him with respect and reverence, because the Holy Spirit speaks through him.
+It's one of the reasons why St. Josemaría wanted us always to pray every day for the local bishop, to love him, to ask God for him, to thank him, to treat him with respect and reverence, because the Holy Spirit speaks through him (*cf*. J. Escrivá, Letter 8, *Legitima hominum*, Point 4, May 31, 1943).
 
 At the head of all these shepherds is Christ's Vicar on earth. He established Peter and his successors (John 21:15-17), to whom we owe a special veneration, love, and obedience.
 
@@ -175,7 +177,7 @@ All this requires courage (1 Sam. 25:7; Isa. 31:4; Amos 3:12), ability (Prov. 27
 
 The neglect of this mission can bring about serious harm to the people of God (Jer. 50:6-8). "The bad shepherd leads even his strongest sheep to their death" (St. Augustine, *Sermon 46*).
 
-It's not difficult to be a bad shepherd. There may be many people around us, and we think they're not as good a shepherd as they might be.
+It's not difficult to be a bad shepherd. There may be many people around us who we think they're not as good a shepherd as they might be.
 
 "The good shepherd has to fulfill four conditions. First of all, he must have love. Charity is the very first virtue Our Lord demanded of Peter before entrusting to him the care of his flock" (Thomas of Villanueva, *Sermon on the Gospel of the Good Shepherd*).
 
