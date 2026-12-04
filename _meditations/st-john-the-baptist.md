@@ -8,7 +8,7 @@ prev_slug: st-john-paul-ii
 prev_title: "St. John Paul II"
 next_slug: st-josemaria-escriva-feast-june-26th
 next_title: "St. Josemar\u00eda Escriv\u00e1 (Feast, June 26th)"
-related: [{"slug": "reading-the-signs", "title": "Reading the Signs"}, {"slug": "the-birth-of-st-john-the-baptist", "title": "The Birth of St. John the Baptist"}, {"slug": "st-andrew", "title": "St. Andrew"}, {"slug": "preparing-to-receive-jesus", "title": "Preparing to Receive Jesus"}, {"slug": "purity-of-the-heart", "title": "Purity of the Heart"}]
+related: [{"slug": "reading-the-signs", "title": "Reading the Signs"}, {"slug": "st-andrew", "title": "St. Andrew"}, {"slug": "the-birth-of-st-john-the-baptist", "title": "The Birth of St. John the Baptist"}, {"slug": "preparing-to-receive-jesus", "title": "Preparing to Receive Jesus"}, {"slug": "purity-of-the-heart", "title": "Purity of the Heart"}]
 ---
 
 By Fr. Conor Donnelly
@@ -59,7 +59,7 @@ While being fully conscious of the mission that has been entrusted to him, John 
 
 The Baptist does not hesitate to proclaim that he is of no importance compared with Jesus. He doesn't even identify himself according to his priestly parentage. He doesn't say, 'I am John, son of Zachary of the priestly tribe of such and such.'
 
-On the contrary, when he's asked, "Who are you?" he says, "I am the voice of one crying in the wilderness; prepare the way of the Lord, make his paths straight" (John 1:23; Isa. 40:3).
+On the contrary, when he's asked, 'Who are you?" he says, "I am the voice of one crying in the wilderness; prepare the way of the Lord, make his paths straight" (John 1:23; Isa. 40:3).
 
 He's no more than that---the voice. He is the only voice that announces Jesus. That is his mission, his life, his personality.
 
@@ -155,7 +155,7 @@ Have our Christ-like words and actions touched other people's hearts and minds?
 
 Many people around us, we may find, have thrown themselves, heart and soul, into possessing material things as if these were their last end. But we know their hearts will never be fully satisfied with those things. We have to show the way to such people and to everyone.
 
-St. Augustine says, "You know what each one of you must do in his own home with his friend, his neighbor, his servant, his superior, his subordinate. You also know the way in which God provides the opportunity and the way he opens the door with his word. Do not be content, then, to live in peace with yourselves until you've won them all for Christ, for you have been won for Christ" (St. Augustine, *Treatise on St. John's Gospel*).
+St. Augustine says, "You know what each one of you must do in his own home with his friend, his neighbor, his servant, his superior, his subordinate. You also know the way in which God provides the opportunity and the way he opens the door with his word. Do not be content, then, to live at peace with yourselves until you've won them all for Christ, for you have been won for Christ" (St. Augustine, *Treatise on St. John's Gospel*).
 
 Our family, our friends, our workmates---those people we come in contact with frequently---should be the first to benefit from our love of God. With our example and our prayer, we should reach even people we do not have the chance to talk to.
 
@@ -179,7 +179,7 @@ Pope Francis has recently said, "The voice of the Baptist still cries out in the
 
 We can take to heart the words of Pope Francis; maybe see how we can make a good confession for Christmas, or try and bring people around us to that sacrament---maybe children, friends, relatives, or neighbors. Make a bit of noise about spiritual preparation for the coming of the Messiah.
 
-We're in the midst of a tremendous amount of material preparation, but what's important--- we must focus on the real thing.
+We're in the midst of a tremendous amount of material preparation, but what's important---we must focus on the real thing.
 
 There was a story of a father once who came home early from work. His wife had just had a baby and he went up to the room where the baby was.
 

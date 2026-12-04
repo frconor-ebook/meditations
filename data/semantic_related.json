@@ -3,7 +3,7 @@
   "dim": 768,
   "task_type": "SEMANTIC_SIMILARITY",
   "top_k": 8,
-  "count": 608,
+  "count": 609,
   "related": {
     "a-christian-outlook-on-death": [
       {
@@ -2876,7 +2876,7 @@
       },
       {
         "slug": "st-john-the-baptist",
-        "score": 0.9165
+        "score": 0.9164
       },
       {
         "slug": "waiting-for-the-lord",
@@ -6866,7 +6866,7 @@
       },
       {
         "slug": "st-john-the-baptist",
-        "score": 0.8893
+        "score": 0.8887
       },
       {
         "slug": "the-fourth-sunday-of-st-joseph-2026",
@@ -8890,7 +8890,7 @@
       },
       {
         "slug": "st-john-the-baptist",
-        "score": 0.9189
+        "score": 0.918
       },
       {
         "slug": "st-nicholas-of-bari",
@@ -8974,7 +8974,7 @@
       },
       {
         "slug": "st-john-the-baptist",
-        "score": 0.9074
+        "score": 0.9066
       },
       {
         "slug": "st-andrew",
@@ -9102,7 +9102,7 @@
       },
       {
         "slug": "st-john-the-baptist",
-        "score": 0.9181
+        "score": 0.9179
       },
       {
         "slug": "the-immaculate-conception-dec-8",
@@ -9192,7 +9192,7 @@
       },
       {
         "slug": "st-john-the-baptist",
-        "score": 0.925
+        "score": 0.9243
       },
       {
         "slug": "waiting-for-the-lord",
@@ -9895,8 +9895,8 @@
         "score": 0.8887
       },
       {
-        "slug": "christ-the-light",
-        "score": 0.8869
+        "slug": "st-john-the-baptist",
+        "score": 0.8881
       }
     ],
     "souls-of-prayer": [
@@ -10144,7 +10144,7 @@
       },
       {
         "slug": "st-john-the-baptist",
-        "score": 0.9222
+        "score": 0.9224
       },
       {
         "slug": "prince-of-peace",
@@ -10722,7 +10722,7 @@
       },
       {
         "slug": "st-john-the-baptist",
-        "score": 0.8972
+        "score": 0.8959
       },
       {
         "slug": "discerning-ones-vocation",
@@ -10922,35 +10922,35 @@
     "st-john-the-baptist": [
       {
         "slug": "reading-the-signs",
-        "score": 0.925
-      },
-      {
-        "slug": "the-birth-of-st-john-the-baptist",
-        "score": 0.9224
+        "score": 0.9243
       },
       {
         "slug": "st-andrew",
-        "score": 0.9222
+        "score": 0.9224
+      },
+      {
+        "slug": "the-birth-of-st-john-the-baptist",
+        "score": 0.9214
       },
       {
         "slug": "preparing-to-receive-jesus",
-        "score": 0.9189
+        "score": 0.918
       },
       {
         "slug": "purity-of-the-heart",
-        "score": 0.9181
+        "score": 0.9179
       },
       {
         "slug": "examination-of-conscience",
-        "score": 0.9165
+        "score": 0.9164
       },
       {
         "slug": "st-nicholas-of-bari",
-        "score": 0.9122
+        "score": 0.9117
       },
       {
-        "slug": "waiting-for-the-lord",
-        "score": 0.9094
+        "slug": "the-magnificat",
+        "score": 0.9092
       }
     ],
     "st-josemaria-escriva-feast-june-26th": [
@@ -11516,7 +11516,7 @@
       },
       {
         "slug": "st-john-the-baptist",
-        "score": 0.9122
+        "score": 0.9117
       },
       {
         "slug": "rich-before-god",
@@ -12551,6 +12551,40 @@
         "score": 0.8895
       }
     ],
+    "that-they-may-have-life": [
+      {
+        "slug": "the-battle",
+        "score": 0.8854
+      },
+      {
+        "slug": "intimacy-with-god-after-edward-leen",
+        "score": 0.8794
+      },
+      {
+        "slug": "jesus-therefore-wearied-from-his-journey",
+        "score": 0.8787
+      },
+      {
+        "slug": "i-am-the-vine",
+        "score": 0.8758
+      },
+      {
+        "slug": "transformation-through-prayer",
+        "score": 0.8711
+      },
+      {
+        "slug": "vocal-prayer",
+        "score": 0.8693
+      },
+      {
+        "slug": "growth-in-prayer",
+        "score": 0.8681
+      },
+      {
+        "slug": "behold-i-make-all-things-new",
+        "score": 0.8668
+      }
+    ],
     "the-adoration-of-the-kings": [
       {
         "slug": "the-epiphany-of-our-lord-2027-edition",
@@ -13291,12 +13325,12 @@
         "score": 0.8877
       },
       {
-        "slug": "jesus-therefore-wearied-from-his-journey",
-        "score": 0.885
+        "slug": "that-they-may-have-life",
+        "score": 0.8854
       },
       {
-        "slug": "growth-in-prayer",
-        "score": 0.8837
+        "slug": "jesus-therefore-wearied-from-his-journey",
+        "score": 0.885
       }
     ],
     "the-battles-of-the-interior-life": [
@@ -13438,7 +13472,7 @@
     "the-birth-of-st-john-the-baptist": [
       {
         "slug": "st-john-the-baptist",
-        "score": 0.9224
+        "score": 0.9214
       },
       {
         "slug": "the-martyrdom-of-st-john-the-baptist",
@@ -15671,12 +15705,12 @@
         "score": 0.8415
       },
       {
-        "slug": "jesus-therefore-wearied-from-his-journey",
-        "score": 0.839
+        "slug": "that-they-may-have-life",
+        "score": 0.8391
       },
       {
-        "slug": "intimacy-with-god-after-edward-leen",
-        "score": 0.8383
+        "slug": "jesus-therefore-wearied-from-his-journey",
+        "score": 0.839
       }
     ],
     "the-guardian-angels": [
@@ -16117,8 +16151,8 @@
         "score": 0.8931
       },
       {
-        "slug": "st-john-the-baptist",
-        "score": 0.8901
+        "slug": "imagination-the-madwoman",
+        "score": 0.89
       }
     ],
     "the-immaculate-conception-dec-8": [
@@ -16151,8 +16185,8 @@
         "score": 0.8988
       },
       {
-        "slug": "st-nicholas-of-bari",
-        "score": 0.8961
+        "slug": "st-john-the-baptist",
+        "score": 0.8967
       }
     ],
     "the-immaculate-heart-of-mary": [
@@ -16722,7 +16756,7 @@
       },
       {
         "slug": "st-john-the-baptist",
-        "score": 0.8894
+        "score": 0.8883
       },
       {
         "slug": "christ-is-passing-by",
