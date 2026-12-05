@@ -7,7 +7,7 @@ prev_slug: gods-bridge-builder
 prev_title: "God\u2019s Bridge-Builder"
 next_slug: good-friday-of-the-lords-passion
 next_title: "Good Friday of the Lord\u2019s Passion"
-related: [{"slug": "meekness", "title": "Meekness"}, {"slug": "charity-versus-anger", "title": "Charity versus Anger"}, {"slug": "sin-of-pride-the-elder-son", "title": "Sin of Pride (The Elder Son)"}, {"slug": "understanding", "title": "Understanding"}, {"slug": "pro-active-love", "title": "Pro-Active Love"}]
+related: [{"slug": "charity-versus-anger", "title": "Charity versus Anger"}, {"slug": "sin-of-pride-the-elder-son", "title": "Sin of Pride (The Elder Son)"}, {"slug": "understanding", "title": "Understanding"}, {"slug": "pro-active-love", "title": "Pro-Active Love"}, {"slug": "the-end-of-life", "title": "The End of Life"}]
 ---
 
 By Fr. Conor Donnelly

@@ -8,7 +8,7 @@ prev_slug: the-immaculate-heart-of-mary
 prev_title: "The Immaculate Heart of Mary"
 next_slug: the-incarnation-and-the-eucharist
 next_title: "The Incarnation and the Eucharist"
-related: [{"slug": "the-sacred-heart-of-jesus-2026", "title": "The Sacred Heart of Jesus (2026)"}, {"slug": "the-immaculate-heart-of-mary", "title": "The Immaculate Heart of Mary"}, {"slug": "the-visitation-of-our-lady-2026", "title": "The Visitation of Our Lady (2026)"}, {"slug": "st-barnabas-2026", "title": "St. Barnabas (2026)"}, {"slug": "the-sacred-heart-of-jesus", "title": "The Sacred Heart of Jesus"}]
+related: [{"slug": "the-sacred-heart-of-jesus-2026", "title": "The Sacred Heart of Jesus (2026)"}, {"slug": "the-immaculate-heart-of-mary", "title": "The Immaculate Heart of Mary"}, {"slug": "the-visitation-of-our-lady-2026", "title": "The Visitation of Our Lady (2026)"}, {"slug": "the-immaculate-conception-2026", "title": "The Immaculate Conception (2026)"}, {"slug": "st-barnabas-2026", "title": "St. Barnabas (2026)"}]
 ---
 
 

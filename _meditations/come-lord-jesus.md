@@ -8,7 +8,7 @@ prev_slug: clean-of-heart
 prev_title: "Clean of Heart"
 next_slug: conjugal-love
 next_title: "Conjugal Love"
-related: [{"slug": "in-expectation-of-our-lord", "title": "In Expectation of Our Lord"}, {"slug": "waiting-for-jesus", "title": "Waiting for Jesus"}, {"slug": "christmas", "title": "Christmas"}, {"slug": "the-apostolate-of-confession", "title": "The Apostolate of Confession"}, {"slug": "watchfulness", "title": "Watchfulness"}]
+related: [{"slug": "in-expectation-of-our-lord", "title": "In Expectation of Our Lord"}, {"slug": "waiting-for-jesus", "title": "Waiting for Jesus"}, {"slug": "christmas", "title": "Christmas"}, {"slug": "watchfulness", "title": "Watchfulness"}, {"slug": "the-annunciation-advent", "title": "The Annunciation (Advent)"}]
 ---
 
 By Fr. Conor Donnelly

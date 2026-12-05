@@ -6,8 +6,8 @@ reading_time: 15
 tags: ["Prayer & Interior Life", "Virtues & Struggle"]
 prev_slug: the-house-of-god
 prev_title: "The House of God"
-next_slug: the-immaculate-conception-dec-8
-next_title: "The Immaculate Conception (Dec. 8)"
+next_slug: the-immaculate-conception-2026
+next_title: "The Immaculate Conception (2026)"
 related: [{"slug": "watchfulness", "title": "Watchfulness"}, {"slug": "the-narrow-path", "title": "The Narrow Path"}, {"slug": "on-our-way-to-the-house-of-our-father", "title": "On Our Way to The House of Our Father"}, {"slug": "waiting-for-the-lord", "title": "Waiting for The Lord"}, {"slug": "purity-of-the-heart", "title": "Purity of the Heart"}]
 ---
 

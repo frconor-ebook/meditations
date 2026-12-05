@@ -8,7 +8,7 @@ prev_slug: the-precious-blood-of-christ
 prev_title: "The Precious Blood of Christ"
 next_slug: the-presentation-of-our-lord
 next_title: "The Presentation of Our Lord"
-related: [{"slug": "the-nativity-of-our-lady", "title": "The Nativity of Our Lady"}, {"slug": "the-immaculate-conception-dec-8", "title": "The Immaculate Conception (Dec. 8)"}, {"slug": "spirit-of-service", "title": "Spirit of Service"}, {"slug": "the-vocation-of-our-lady", "title": "The Vocation of Our Lady"}, {"slug": "the-miracle-at-cana", "title": "The Miracle at Cana"}]
+related: [{"slug": "the-nativity-of-our-lady", "title": "The Nativity of Our Lady"}, {"slug": "the-immaculate-conception-dec-8", "title": "The Immaculate Conception (Dec. 8)"}, {"slug": "the-immaculate-conception-2026", "title": "The Immaculate Conception (2026)"}, {"slug": "spirit-of-service", "title": "Spirit of Service"}, {"slug": "the-vocation-of-our-lady", "title": "The Vocation of Our Lady"}]
 ---
 
 By Fr. Conor Donnelly

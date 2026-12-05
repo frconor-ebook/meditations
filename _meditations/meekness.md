@@ -8,7 +8,7 @@ prev_slug: maturity-and-participation-in-the-divine-nature
 prev_title: "Maturity and Participation in the Divine Nature"
 next_slug: mental-prayer
 next_title: "Mental Prayer"
-related: [{"slug": "good-anger-and-bad-anger", "title": "Good Anger and Bad Anger"}, {"slug": "happy-are-the-meek", "title": "Happy Are the Meek"}, {"slug": "charity-versus-anger", "title": "Charity versus Anger"}, {"slug": "prince-of-peace", "title": "Prince of Peace"}, {"slug": "the-storm-on-the-lake", "title": "The Storm on the Lake"}]
+related: [{"slug": "happy-are-the-meek", "title": "Happy Are the Meek"}, {"slug": "good-anger-and-bad-anger", "title": "Good Anger and Bad Anger"}, {"slug": "the-unmerciful-servant", "title": "The Unmerciful Servant"}, {"slug": "charity-versus-anger", "title": "Charity versus Anger"}, {"slug": "blessed-are-the-peacemakers", "title": "Blessed Are the Peacemakers"}]
 ---
 
 By Fr. Conor Donnelly
@@ -55,15 +55,15 @@ It's very interesting to try and get out of angry situations. The Book of Prover
 
 There's also anger in a good sense. It's a natural human reaction to obstacles. There is good anger, which is the anger of a mother with her two-year-old child. She gets angry, she corrects, and it's over.
 
-There's another type of anger: bad anger that lingers on, smolders, and lies deep in the heart.
+There's another type of anger: bad anger that lingers on, smolders, lies deep in the heart.
 
-The anger of Christ in the temple, at the money changers (Matt. 21:12-13)---that was a good type of anger. Anger to correct. There are situations where we should get angry, should change things, should correct. A lack to do so would be a lack of virtue.
+The anger of Christ in the temple, at the money changers (Matt. 21:12-13)---that was a good type of anger. An anger to correct. There are situations where we should get angry, should change things, should correct. A lack to do so would be a lack of virtue.
 
 "Anger is morally good or righteous if it is directed against wrongdoing and is expressed under the control of reason and will" (Don Schwager, *Daily Scripture: Anger versus Meekness*).
 
 Gregory the Great says, "Reason opposes the evil more effectively when anger ministers at her side" (Gregory, *Moralia in Job*).
 
-"Anger is evil and unrighteous if it is directed against something good; or if it's allowed to get out of control or in control of us." A fast temper is a fast pride.
+"Anger is evil and unrighteous if it is directed against something good; or if it's allowed to get out of control or in control of us." Fast temper is fast pride.
 
 "The deadly vice of anger is an immoderate desire for revenge. Anger is sinful when it leads to vengeful actions that are disproportionate to the injury suffered. An angry person can seek by any means to injure others, because they consider the good of others a threat to themselves" (Don Schwager, *ibid*.).
 
@@ -97,13 +97,11 @@ And so, we need to ask for the grace to forgive always, promptly and wholehearte
 
 God pardons those who pardon others. The mercy we show to others is the same mercy that will be shown to us.
 
-The Book of Sirach says, "He who exacts vengeance will experience the vengeance of the Lord, who keeps strict account of sin. Forgive your neighbor the hurt he does you, and when you pray your sins will be forgiven. If a man nurses anger against another, can he then demand compassion from the Lord?" (Sir. 28:1-3).
+\[The Book of Sirach\] says, "He who exacts vengeance will experience the vengeance of the Lord, who keeps strict account of sin. Forgive your neighbor the hurt he does you, and when you pray your sins will be forgiven. If a man nurses anger against another, can he then demand compassion from the Lord?" (Sir. 28:1-3).
 
 Our Lord has perfected this command by extending it to every person and to every offense. Through His death on the Cross, Christ has made all men brothers in a new creation.
 
-St. Peter wondered aloud if this teaching was going too far, when he asked Jesus, "How many times must we forgive another?" Our Lord said, "I do not say to you seven times, but seventy times seven" (Matt. 18:21-22).
-
-Which means, always. It's not a matter of a mathematical calculation.
+St. Peter wondered aloud if this teaching was going too far, when he asked Jesus, "How many times must we forgive another?" Our Lord said, "I do not say to you seven times, but seventy times seven" (Matt. 18:21-22)---which means, always. It's not a matter of a mathematical calculation.
 
 Christ wants us to learn how to overcome evil through the power of His infinite love. He taught us to pray, "Forgive us our trespasses, as we forgive those who trespass against us" (Matt. 6:12).
 
@@ -139,7 +137,7 @@ How unweariedly He repeats the same teaching over and over again, explaining it 
 
 The way to cure our bad temper, our impatience, is to imitate Our Lord in His meekness. This calm and welcoming spirit will be born and developed in us in exact proportion to our efforts to remember the constant presence of God and to think more about Our Lord's life.
 
-We are told in *The Way*, "How I wish your bearing and conversation were such that, on hearing and seeing you, people would say: this man reads the life of Jesus Christ" (St. Josemaría Escrivá, *The Way*, Point 2).
+We are told in *The Way*, "How I wish your bearing and conversation were such that, on hearing and seeing you, people would say: this man reads the life of Jesus Christ" (Josemaría Escrivá, *The Way*, Point 2).
 
 Contemplating Jesus will help us not to be arrogant, not to lose our tempers when something goes wrong.
 
@@ -155,7 +153,7 @@ Meekness is rooted in great spiritual strength. It doesn't go with being feeble 
 
 The practice of this virtue calls for continuous acts of strength. According to the Gospel, the poor are those who are truly rich, and the meek are those who are truly strong.
 
-"Blessed are the meek (Matt. 5:5) because they, in this world's warfare, are protected against the devil and against earthly persecutors. They are like glassware so well packed into straw and hay or hay that is not broken when it is struck.
+"Blessed are the meek (Matt. 5:5) because they, in this world's warfare, are protected against the devil and against earthly persecutors. They are like glassware so well packed into straw or hay that \[it\] is not broken when it is struck.
 
 "Meekness is like a strong shield that blunts and shatters the sharp arrows of anger. The meek are like people dressed in garments of thick quilted cotton, which protect them without harming anyone else" (Francisco de Osuna, *The* *Third Spiritual Alphabet*).
 
@@ -173,13 +171,11 @@ An anger which protects the rights of other people is righteous and holy. We see
 
 He was terribly angry and showed it by word and deed. The evangelists show us few scenes as forceful as this one.
 
-And yet, together with His righteous anger, Our Lord shows us His great passion for the needy. "And the blind and the lame came to him in the temple, and he healed them" (Matt. 21:14).
+And yet, together with His righteous anger, Our Lord shows us His great \[compassion\] for the needy. "And the blind and the lame came to him in the temple, and he healed them" (Matt. 21:14).
 
 Meekness sets its face against the pointless displays of violence which at bottom are just signs of weakness, such as impatience, irritation, bad temper, and hatred. It's opposed to all useless waste of energy in unnecessary anger, which so often originates in little things that we might have passed over in silence or with a smile.
 
-These little explosions will never have any useful results. Little explosions of bad temper between husband and wife, which can gradually corrode true love, stem from a lack of this virtue.
-
-So does irritability, with its serious consequences for the upbringing of children.
+These little explosions will never have any useful results. Little explosions of bad temper between husband and wife, which can gradually corrode true love, stem from a lack of this virtue. So does irritability, with its serious consequences for the upbringing of children.
 
 The same lack of meekness can destroy our peace in prayer, because instead of talking to God, we brood over our injuries.
 
@@ -187,7 +183,7 @@ It is the absence of meekness which leads to that bad temper in conversation whi
 
 Mastery of self, which is part of true meekness, is the weapon of those who are really strong. It prevents us from answering back too quickly and from speaking wounding words which afterwards we may wish we had never said. Meekness knows how to wait for the right moment to express its judgments in a way that carries conviction.
 
-Habitual lack of meekness is the result of pride. We are told, "Your ill temper, your roughness, your unfriendliness, your rigidity (not very Christian!) are the reasons why you find yourself alone, in the loneliness of someone who is selfish, embittered, eternally discontented or resentful; and they are also the reason why you are surrounded not by love but by indifference, coldness, resentment and lack of trust.
+Habitual lack of meekness is the result of pride. We are told, "Your ill temper, your roughness, your unfriendliness, your rigidity (not very Christian!) are the reasons why you find yourself alone, in the loneliness of someone who is selfish, embittered, eternally discontented or resentful; and they are also the reason why you are surrounded not by love but by indifference, coldness, resentment, and lack of trust.
 
 "With your good humor, your understanding, and your friendliness, with the meekness of Christ as part and parcel of your life, not only should you be happy, but you should bring happiness to everyone around you, to the people you meet on the road of your life" (Salvador Canals, *Jesus as Friend*).
 

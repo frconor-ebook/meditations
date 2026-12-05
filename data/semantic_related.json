@@ -3,7 +3,7 @@
   "dim": 768,
   "task_type": "SEMANTIC_SIMILARITY",
   "top_k": 8,
-  "count": 609,
+  "count": 611,
   "related": {
     "a-christian-outlook-on-death": [
       {
@@ -87,6 +87,10 @@
         "score": 0.9019
       },
       {
+        "slug": "the-apostolate-of-confession",
+        "score": 0.9001
+      },
+      {
         "slug": "zacchaeus",
         "score": 0.8992
       },
@@ -101,10 +105,6 @@
       {
         "slug": "the-unmerciful-servant",
         "score": 0.8877
-      },
-      {
-        "slug": "reading-the-signs",
-        "score": 0.8865
       }
     ],
     "a-mystery-to-be-lived": [
@@ -173,6 +173,40 @@
       {
         "slug": "the-grass-of-the-field",
         "score": 0.9217
+      }
+    ],
+    "advent-season": [
+      {
+        "slug": "purity-of-the-heart",
+        "score": 0.906
+      },
+      {
+        "slug": "reading-the-signs",
+        "score": 0.9059
+      },
+      {
+        "slug": "preparing-to-receive-jesus",
+        "score": 0.9042
+      },
+      {
+        "slug": "st-john-the-baptist",
+        "score": 0.9006
+      },
+      {
+        "slug": "waiting-for-the-lord",
+        "score": 0.8991
+      },
+      {
+        "slug": "examination-of-conscience",
+        "score": 0.8976
+      },
+      {
+        "slug": "childrena-gift-of-god",
+        "score": 0.8959
+      },
+      {
+        "slug": "heart-in-the-family",
+        "score": 0.8958
       }
     ],
     "afterwards-you-will-understand": [
@@ -945,16 +979,16 @@
         "score": 0.8778
       },
       {
+        "slug": "meekness",
+        "score": 0.8697
+      },
+      {
         "slug": "true-prayer",
         "score": 0.8674
       },
       {
         "slug": "deeper-desire",
         "score": 0.8672
-      },
-      {
-        "slug": "salt-that-has-lost-its-savor",
-        "score": 0.8656
       }
     ],
     "blessed-guadalupe-ortiz-de-landazuri": [
@@ -1493,12 +1527,12 @@
         "score": 0.8415
       },
       {
-        "slug": "meekness",
-        "score": 0.8392
-      },
-      {
         "slug": "the-narrow-path",
         "score": 0.8385
+      },
+      {
+        "slug": "i-am-the-vine",
+        "score": 0.8375
       }
     ],
     "christmas": [
@@ -1685,10 +1719,6 @@
         "score": 0.9196
       },
       {
-        "slug": "the-apostolate-of-confession",
-        "score": 0.9156
-      },
-      {
         "slug": "watchfulness",
         "score": 0.9089
       },
@@ -1703,6 +1733,10 @@
       {
         "slug": "st-john",
         "score": 0.9031
+      },
+      {
+        "slug": "the-light-streaming-from-bethlehem",
+        "score": 0.9027
       }
     ],
     "conjugal-love": [
@@ -2883,16 +2917,16 @@
         "score": 0.9163
       },
       {
+        "slug": "the-apostolate-of-confession",
+        "score": 0.9107
+      },
+      {
         "slug": "prince-of-peace",
         "score": 0.9105
       },
       {
         "slug": "watchfulness",
         "score": 0.9095
-      },
-      {
-        "slug": "spiritual-direction",
-        "score": 0.9048
       }
     ],
     "faithfulness": [
@@ -3747,10 +3781,6 @@
     ],
     "good-anger-and-bad-anger": [
       {
-        "slug": "meekness",
-        "score": 0.9136
-      },
-      {
         "slug": "charity-versus-anger",
         "score": 0.9118
       },
@@ -3777,6 +3807,10 @@
       {
         "slug": "the-love-of-god",
         "score": 0.8966
+      },
+      {
+        "slug": "the-good-samaritan",
+        "score": 0.8962
       }
     ],
     "good-friday-of-the-lords-passion": [
@@ -3986,7 +4020,7 @@
     "happy-are-the-meek": [
       {
         "slug": "meekness",
-        "score": 0.9117
+        "score": 0.9142
       },
       {
         "slug": "the-power-of-the-beatitudes",
@@ -4201,10 +4235,6 @@
         "score": 0.9275
       },
       {
-        "slug": "the-apostolate-of-confession",
-        "score": 0.9274
-      },
-      {
         "slug": "conscience-the-light-of-the-soul",
         "score": 0.9258
       },
@@ -4219,6 +4249,10 @@
       {
         "slug": "the-syrophoenician-woman",
         "score": 0.9225
+      },
+      {
+        "slug": "on-work",
+        "score": 0.9221
       }
     ],
     "holy-communion-jesus-is-mine": [
@@ -4673,10 +4707,6 @@
         "score": 0.9329
       },
       {
-        "slug": "the-apostolate-of-confession",
-        "score": 0.9304
-      },
-      {
         "slug": "waiting-for-jesus",
         "score": 0.9283
       },
@@ -4695,6 +4725,10 @@
       {
         "slug": "purity-of-soul",
         "score": 0.9201
+      },
+      {
+        "slug": "the-last-day-of-the-year-dec-31",
+        "score": 0.9184
       }
     ],
     "in-the-heart-of-joseph-and-mary": [
@@ -6389,12 +6423,12 @@
         "score": 0.8656
       },
       {
-        "slug": "the-solemnity-of-the-annunciation-2026",
-        "score": 0.864
+        "slug": "the-immaculate-conception-2026",
+        "score": 0.8652
       },
       {
-        "slug": "the-dedication-of-the-basilica-of-st-mary-major",
-        "score": 0.8638
+        "slug": "the-solemnity-of-the-annunciation-2026",
+        "score": 0.864
       }
     ],
     "mary-of-bethanys-authentic-love": [
@@ -6467,36 +6501,36 @@
     ],
     "meekness": [
       {
-        "slug": "good-anger-and-bad-anger",
-        "score": 0.9136
-      },
-      {
         "slug": "happy-are-the-meek",
-        "score": 0.9117
+        "score": 0.9142
       },
       {
-        "slug": "charity-versus-anger",
-        "score": 0.9025
-      },
-      {
-        "slug": "prince-of-peace",
-        "score": 0.8946
-      },
-      {
-        "slug": "the-storm-on-the-lake",
-        "score": 0.8893
+        "slug": "good-anger-and-bad-anger",
+        "score": 0.8928
       },
       {
         "slug": "the-unmerciful-servant",
-        "score": 0.8872
+        "score": 0.8818
+      },
+      {
+        "slug": "charity-versus-anger",
+        "score": 0.8722
+      },
+      {
+        "slug": "blessed-are-the-peacemakers",
+        "score": 0.8697
+      },
+      {
+        "slug": "do-not-be-afraid",
+        "score": 0.867
+      },
+      {
+        "slug": "prince-of-peace",
+        "score": 0.8669
       },
       {
         "slug": "blessed-are-the-merciful",
-        "score": 0.8866
-      },
-      {
-        "slug": "patience",
-        "score": 0.8863
+        "score": 0.8669
       }
     ],
     "mental-prayer": [
@@ -7571,6 +7605,10 @@
         "score": 0.8761
       },
       {
+        "slug": "the-apostolate-of-confession",
+        "score": 0.8736
+      },
+      {
         "slug": "st-andrew",
         "score": 0.8736
       },
@@ -7581,10 +7619,6 @@
       {
         "slug": "prince-of-peace",
         "score": 0.8734
-      },
-      {
-        "slug": "our-lady-of-loreto",
-        "score": 0.8727
       }
     ],
     "our-lady-of-loreto": [
@@ -7953,12 +7987,12 @@
         "score": 0.8659
       },
       {
-        "slug": "our-lady-of-ransom-2026",
-        "score": 0.8622
+        "slug": "the-immaculate-conception-2026",
+        "score": 0.8648
       },
       {
-        "slug": "the-guardian-angels-2026",
-        "score": 0.8585
+        "slug": "our-lady-of-ransom-2026",
+        "score": 0.8622
       }
     ],
     "our-lady-of-the-snows": [
@@ -7983,15 +8017,15 @@
         "score": 0.8725
       },
       {
+        "slug": "the-immaculate-conception-2026",
+        "score": 0.8691
+      },
+      {
         "slug": "our-lady-comforter-of-the-afflicted",
         "score": 0.8672
       },
       {
         "slug": "christmas-day-2025",
-        "score": 0.8666
-      },
-      {
-        "slug": "the-joy-of-the-journey-to-bethlehem",
         "score": 0.8666
       }
     ],
@@ -8168,7 +8202,7 @@
     "our-sins-our-confession": [
       {
         "slug": "the-apostolate-of-confession",
-        "score": 0.9108
+        "score": 0.9421
       },
       {
         "slug": "examination-of-conscience",
@@ -8909,8 +8943,8 @@
         "score": 0.9087
       },
       {
-        "slug": "st-andrew",
-        "score": 0.9054
+        "slug": "the-apostolate-of-confession",
+        "score": 0.9081
       }
     ],
     "presence-of-god": [
@@ -12961,36 +12995,36 @@
     ],
     "the-apostolate-of-confession": [
       {
-        "slug": "in-expectation-of-our-lord",
-        "score": 0.9304
-      },
-      {
-        "slug": "helping-to-do-good",
-        "score": 0.9274
-      },
-      {
-        "slug": "come-lord-jesus",
-        "score": 0.9156
-      },
-      {
-        "slug": "the-shepherds-and-peace",
-        "score": 0.9152
-      },
-      {
-        "slug": "forgiveness",
-        "score": 0.9145
-      },
-      {
-        "slug": "christmas",
-        "score": 0.9143
-      },
-      {
-        "slug": "waiting-for-jesus",
-        "score": 0.9143
-      },
-      {
         "slug": "our-sins-our-confession",
-        "score": 0.9108
+        "score": 0.9421
+      },
+      {
+        "slug": "the-paralytic-at-capharnaum-confession",
+        "score": 0.9202
+      },
+      {
+        "slug": "examination-of-conscience",
+        "score": 0.9107
+      },
+      {
+        "slug": "preparing-to-receive-jesus",
+        "score": 0.9081
+      },
+      {
+        "slug": "prince-of-peace",
+        "score": 0.9041
+      },
+      {
+        "slug": "a-merciful-messiah",
+        "score": 0.9001
+      },
+      {
+        "slug": "the-friend-of-sinners",
+        "score": 0.8997
+      },
+      {
+        "slug": "spiritual-direction",
+        "score": 0.8984
       }
     ],
     "the-apostolate-of-the-home": [
@@ -13295,8 +13329,8 @@
         "score": 0.8835
       },
       {
-        "slug": "payment-of-the-temple-tax",
-        "score": 0.8807
+        "slug": "the-immaculate-conception-2026",
+        "score": 0.8822
       }
     ],
     "the-battle": [
@@ -15081,6 +15115,10 @@
         "score": 0.9026
       },
       {
+        "slug": "the-apostolate-of-confession",
+        "score": 0.8997
+      },
+      {
         "slug": "the-speck-in-my-brothers-eye",
         "score": 0.892
       },
@@ -15094,10 +15132,6 @@
       },
       {
         "slug": "healing-christs-wounds",
-        "score": 0.8912
-      },
-      {
-        "slug": "the-woman-caught-in-adultery",
         "score": 0.8912
       }
     ],
@@ -16155,7 +16189,45 @@
         "score": 0.89
       }
     ],
+    "the-immaculate-conception-2026": [
+      {
+        "slug": "the-immaculate-conception-dec-8",
+        "score": 0.9355
+      },
+      {
+        "slug": "the-nativity-of-our-lady",
+        "score": 0.9107
+      },
+      {
+        "slug": "the-immaculate-heart-of-mary-2026",
+        "score": 0.9104
+      },
+      {
+        "slug": "the-visitation-of-our-lady-2026",
+        "score": 0.9093
+      },
+      {
+        "slug": "purity-of-the-heart",
+        "score": 0.8992
+      },
+      {
+        "slug": "christmas-day-2025",
+        "score": 0.8964
+      },
+      {
+        "slug": "the-immaculate-heart-of-mary",
+        "score": 0.8951
+      },
+      {
+        "slug": "advent-season",
+        "score": 0.893
+      }
+    ],
     "the-immaculate-conception-dec-8": [
+      {
+        "slug": "the-immaculate-conception-2026",
+        "score": 0.9355
+      },
       {
         "slug": "purity-of-the-heart",
         "score": 0.9152
@@ -16183,10 +16255,6 @@
       {
         "slug": "our-lady",
         "score": 0.8988
-      },
-      {
-        "slug": "st-john-the-baptist",
-        "score": 0.8967
       }
     ],
     "the-immaculate-heart-of-mary": [
@@ -16237,6 +16305,10 @@
         "score": 0.9138
       },
       {
+        "slug": "the-immaculate-conception-2026",
+        "score": 0.9104
+      },
+      {
         "slug": "st-barnabas-2026",
         "score": 0.9041
       },
@@ -16251,10 +16323,6 @@
       {
         "slug": "our-lady-the-queen",
         "score": 0.8904
-      },
-      {
-        "slug": "st-mary-magdalene-2026",
-        "score": 0.8876
       }
     ],
     "the-incarnation-and-the-eucharist": [
@@ -16845,6 +16913,10 @@
         "score": 0.8895
       },
       {
+        "slug": "the-immaculate-conception-2026",
+        "score": 0.8884
+      },
+      {
         "slug": "the-nativity-of-our-lady",
         "score": 0.8878
       },
@@ -16863,10 +16935,6 @@
       {
         "slug": "the-paralytic-and-his-friends",
         "score": 0.8822
-      },
-      {
-        "slug": "the-holy-name-of-jesus",
-        "score": 0.8821
       }
     ],
     "the-miraculous-catch-of-fish": [
@@ -17075,6 +17143,10 @@
     ],
     "the-nativity-of-our-lady": [
       {
+        "slug": "the-immaculate-conception-2026",
+        "score": 0.9107
+      },
+      {
         "slug": "the-holy-name-of-mary",
         "score": 0.9066
       },
@@ -17101,10 +17173,6 @@
       {
         "slug": "mother-of-god-and-our-mother",
         "score": 0.8943
-      },
-      {
-        "slug": "the-presentation-of-our-lady",
-        "score": 0.8937
       }
     ],
     "the-obedience-of-jesus": [
@@ -17691,6 +17759,10 @@
         "score": 0.9261
       },
       {
+        "slug": "the-apostolate-of-confession",
+        "score": 0.9202
+      },
+      {
         "slug": "increase-my-faith",
         "score": 0.916
       },
@@ -17713,10 +17785,6 @@
       {
         "slug": "fire-on-earth",
         "score": 0.9077
-      },
-      {
-        "slug": "the-parable-of-the-talents",
-        "score": 0.9068
       }
     ],
     "the-passion-of-st-john-the-baptist": [
@@ -17933,6 +18001,10 @@
         "score": 0.8913
       },
       {
+        "slug": "the-immaculate-conception-2026",
+        "score": 0.8887
+      },
+      {
         "slug": "spirit-of-service",
         "score": 0.8877
       },
@@ -17951,10 +18023,6 @@
       {
         "slug": "rectitude-of-intention",
         "score": 0.88
-      },
-      {
-        "slug": "mother-of-god-and-our-mother",
-        "score": 0.8797
       }
     ],
     "the-presentation-of-our-lord": [
@@ -18319,16 +18387,16 @@
         "score": 0.9075
       },
       {
-        "slug": "the-apostolate-of-confession",
-        "score": 0.9046
-      },
-      {
         "slug": "forgiveness",
         "score": 0.9035
       },
       {
         "slug": "the-woman-caught-in-adultery",
         "score": 0.9008
+      },
+      {
+        "slug": "the-gift-of-piety",
+        "score": 0.8969
       }
     ],
     "the-sacred-heart-of-jesus": [
@@ -18885,6 +18953,10 @@
         "score": 0.8875
       },
       {
+        "slug": "the-immaculate-conception-2026",
+        "score": 0.8844
+      },
+      {
         "slug": "the-first-sunday-of-st-joseph-2026",
         "score": 0.8665
       },
@@ -18903,10 +18975,6 @@
       {
         "slug": "the-solemnity-of-st-joseph-2026",
         "score": 0.8616
-      },
-      {
-        "slug": "children-of-god",
-        "score": 0.8589
       }
     ],
     "the-solemnity-of-the-assumption": [
@@ -19327,6 +19395,10 @@
         "score": 0.9133
       },
       {
+        "slug": "the-immaculate-conception-2026",
+        "score": 0.9093
+      },
+      {
         "slug": "the-sacred-heart-of-jesus-2026",
         "score": 0.8986
       },
@@ -19345,10 +19417,6 @@
       {
         "slug": "the-ascension",
         "score": 0.8885
-      },
-      {
-        "slug": "st-mary-magdalene-2026",
-        "score": 0.8882
       }
     ],
     "the-vocation-of-our-lady": [
@@ -19509,16 +19577,16 @@
         "score": 0.9056
       },
       {
-        "slug": "the-apostolate-of-confession",
-        "score": 0.9048
-      },
-      {
         "slug": "good-friday-of-the-lords-passion",
         "score": 0.9045
       },
       {
         "slug": "peter-and-prayer",
         "score": 0.904
+      },
+      {
+        "slug": "naaman-the-syrian-docility",
+        "score": 0.9032
       }
     ],
     "the-widows-mite": [
@@ -19653,8 +19721,8 @@
         "score": 0.8912
       },
       {
-        "slug": "our-lady-mother-of-mercy",
-        "score": 0.8878
+        "slug": "the-apostolate-of-confession",
+        "score": 0.8892
       }
     ],
     "the-woman-with-the-issue-of-blood": [

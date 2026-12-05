@@ -3,8 +3,8 @@ layout: homily
 title: "Afterwards You Will Understand"
 description: "\"He came to Simon Peter, who said to him, 'Lord, are you going to wash my feet?' Jesus answered, 'At the moment, you do not know what I am doing, but..."
 reading_time: 15
-prev_slug: abandonment
-prev_title: "Abandonment"
+prev_slug: advent-season
+prev_title: "Advent Season"
 next_slug: against-all-hope
 next_title: "Against All Hope"
 related: [{"slug": "the-washing-of-the-feet", "title": "The Washing of the Feet"}, {"slug": "apart-from-me-you-can-do-nothing", "title": "Apart From Me You Can Do Nothing"}, {"slug": "judas", "title": "Judas"}, {"slug": "understanding", "title": "Understanding"}, {"slug": "against-all-hope", "title": "Against All Hope"}]

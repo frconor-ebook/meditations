@@ -8,7 +8,7 @@ prev_slug: hell-purgatory-heaven
 prev_title: "Hell, Purgatory, Heaven"
 next_slug: holy-communion-jesus-is-mine
 next_title: "Holy Communion: Jesus Is Mine"
-related: [{"slug": "much-will-be-demanded-responsibility", "title": "Much Will Be Demanded: Responsibility"}, {"slug": "the-healing-of-the-man-with-the-withered-hand", "title": "The Healing of the Man with the Withered Hand"}, {"slug": "forgiveness", "title": "Forgiveness"}, {"slug": "the-apostolate-of-confession", "title": "The Apostolate of Confession"}, {"slug": "conscience-the-light-of-the-soul", "title": "Conscience, The Light of the Soul"}]
+related: [{"slug": "much-will-be-demanded-responsibility", "title": "Much Will Be Demanded: Responsibility"}, {"slug": "the-healing-of-the-man-with-the-withered-hand", "title": "The Healing of the Man with the Withered Hand"}, {"slug": "forgiveness", "title": "Forgiveness"}, {"slug": "conscience-the-light-of-the-soul", "title": "Conscience, The Light of the Soul"}, {"slug": "the-dignity-of-work", "title": "The Dignity of Work"}]
 ---
 
 By Fr. Conor Donnelly

@@ -8,7 +8,7 @@ prev_slug: the-narrow-path
 prev_title: "The Narrow Path"
 next_slug: the-obedience-of-jesus
 next_title: "The Obedience of Jesus"
-related: [{"slug": "the-holy-name-of-mary", "title": "The Holy Name of Mary"}, {"slug": "st-monica", "title": "St. Monica"}, {"slug": "the-immaculate-conception-dec-8", "title": "The Immaculate Conception (Dec. 8)"}, {"slug": "our-lady-of-ransom", "title": "Our Lady of Ransom"}, {"slug": "the-love-of-god", "title": "The Love of God"}]
+related: [{"slug": "the-immaculate-conception-2026", "title": "The Immaculate Conception (2026)"}, {"slug": "the-holy-name-of-mary", "title": "The Holy Name of Mary"}, {"slug": "st-monica", "title": "St. Monica"}, {"slug": "the-immaculate-conception-dec-8", "title": "The Immaculate Conception (Dec. 8)"}, {"slug": "our-lady-of-ransom", "title": "Our Lady of Ransom"}]
 ---
 
 By Fr. Conor Donnelly

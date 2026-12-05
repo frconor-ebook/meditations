@@ -152,6 +152,10 @@
     "slug": "the-holy-rosary"
    },
    {
+    "title": "The Immaculate Conception (2026)",
+    "slug": "the-immaculate-conception-2026"
+   },
+   {
     "title": "The Immaculate Conception (Dec. 8)",
     "slug": "the-immaculate-conception-dec-8"
    },
@@ -783,6 +787,10 @@
   "tag": "Advent & Christmas",
   "anchor": "advent-christmas",
   "meditations": [
+   {
+    "title": "Advent Season",
+    "slug": "advent-season"
+   },
    {
     "title": "Christmas",
     "slug": "christmas"

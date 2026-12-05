@@ -8,7 +8,7 @@ prev_slug: imagination-the-madwoman
 prev_title: "Imagination: The Madwoman"
 next_slug: in-the-heart-of-joseph-and-mary
 next_title: "In the Heart of Joseph and Mary"
-related: [{"slug": "come-lord-jesus", "title": "Come, Lord Jesus"}, {"slug": "the-annunciation-advent", "title": "The Annunciation (Advent)"}, {"slug": "the-apostolate-of-confession", "title": "The Apostolate of Confession"}, {"slug": "waiting-for-jesus", "title": "Waiting for Jesus"}, {"slug": "christmas", "title": "Christmas"}]
+related: [{"slug": "come-lord-jesus", "title": "Come, Lord Jesus"}, {"slug": "the-annunciation-advent", "title": "The Annunciation (Advent)"}, {"slug": "waiting-for-jesus", "title": "Waiting for Jesus"}, {"slug": "christmas", "title": "Christmas"}, {"slug": "first-thoughts-and-emotions", "title": "First Thoughts and Emotions"}]
 ---
 
 By Fr. Conor Donnelly
