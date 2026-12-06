@@ -8,7 +8,7 @@ prev_slug: our-lady-of-the-snows
 prev_title: "Our Lady of the Snows"
 next_slug: our-lady-the-queen-2026
 next_title: "Our Lady the Queen (2026)"
-related: [{"slug": "our-lady-of-the-angels", "title": "Our Lady of the Angels"}, {"slug": "our-lady-of-peace", "title": "Our Lady of Peace"}, {"slug": "the-holy-name-of-mary", "title": "The Holy Name of Mary"}, {"slug": "our-lady-comforter-of-the-afflicted", "title": "Our Lady, Comforter of the Afflicted"}, {"slug": "our-lady", "title": "Our Lady"}]
+related: [{"slug": "our-lady-of-the-angels", "title": "Our Lady of the Angels"}, {"slug": "our-lady-of-peace", "title": "Our Lady of Peace"}, {"slug": "the-holy-name-of-mary", "title": "The Holy Name of Mary"}, {"slug": "the-immaculate-conception", "title": "The Immaculate Conception"}, {"slug": "our-lady-comforter-of-the-afflicted", "title": "Our Lady, Comforter of the Afflicted"}]
 ---
 
 By Fr. Conor Donnelly

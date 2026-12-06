@@ -4,11 +4,11 @@ title: "The Immaculate Conception (Dec. 8)"
 description: "Today is the Feast of the Immaculate Conception of Our Lady, one of the greatest feast days of Our Lady in the whole of the liturgical year. It's a day..."
 reading_time: 21
 tags: ["Our Lady"]
-prev_slug: the-immaculate-conception-2026
-prev_title: "The Immaculate Conception (2026)"
+prev_slug: the-immaculate-conception
+prev_title: "The Immaculate Conception"
 next_slug: the-immaculate-heart-of-mary
 next_title: "The Immaculate Heart of Mary"
-related: [{"slug": "the-immaculate-conception-2026", "title": "The Immaculate Conception (2026)"}, {"slug": "purity-of-the-heart", "title": "Purity of the Heart"}, {"slug": "the-magnificat", "title": "The Magnificat"}, {"slug": "preparing-to-receive-jesus", "title": "Preparing to Receive Jesus"}, {"slug": "prince-of-peace", "title": "Prince of Peace"}]
+related: [{"slug": "the-immaculate-conception", "title": "The Immaculate Conception"}, {"slug": "purity-of-the-heart", "title": "Purity of the Heart"}, {"slug": "the-magnificat", "title": "The Magnificat"}, {"slug": "preparing-to-receive-jesus", "title": "Preparing to Receive Jesus"}, {"slug": "prince-of-peace", "title": "Prince of Peace"}]
 ---
 
 By Fr. Conor Donnelly

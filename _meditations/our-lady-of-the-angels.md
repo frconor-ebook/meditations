@@ -8,7 +8,7 @@ prev_slug: our-lady-of-sorrows-2026
 prev_title: "Our Lady of Sorrows (2026)"
 next_slug: our-lady-of-the-rosary-2026
 next_title: "Our Lady of the Rosary (2026)"
-related: [{"slug": "our-lady-the-queen", "title": "Our Lady the Queen"}, {"slug": "the-archangels", "title": "The Archangels"}, {"slug": "the-transfiguration", "title": "The Transfiguration"}, {"slug": "st-gabriel", "title": "St. Gabriel"}, {"slug": "life-of-childhood", "title": "Life of Childhood"}]
+related: [{"slug": "our-lady-the-queen", "title": "Our Lady the Queen"}, {"slug": "the-archangels", "title": "The Archangels"}, {"slug": "the-transfiguration", "title": "The Transfiguration"}, {"slug": "the-immaculate-conception", "title": "The Immaculate Conception"}, {"slug": "st-gabriel", "title": "St. Gabriel"}]
 ---
 
 By Fr. Conor Donnelly

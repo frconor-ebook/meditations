@@ -14,9 +14,11 @@ related: [{"slug": "purity-of-the-heart", "title": "Purity of the Heart"}, {"slu
 
 By Fr. Conor Donnelly
 
-*(Proofread)*
+(*Proofread*)
 
-*In the name of the Father, and of the Son, and of the Holy Spirit. Amen. My Lord and my God, I firmly believe that You are here, that You see me, that You hear me. I adore You with profound reverence. I ask Your pardon for my sins and grace to make this time of prayer fruitful. My Immaculate Mother, Saint Joseph, my father and lord, my guardian angel, intercede for me.*
+*In the name of the Father, and of the Son, and of the Holy Spirit. Amen.*
+
+*My Lord and my God, I firmly believe that you are here, that you see me, that you hear me. I adore you with profound reverence. I ask your pardon for my sins and grace to make this time of prayer fruitful. My Immaculate Mother, Saint Joseph, my father and lord, my guardian angel, intercede for me.*
 
 Today is the first Sunday of Advent, a period the Church gives us for preparation for the great mystery of the incarnation. And each year when this period comes around, it's a new opportunity for us to prepare a little deeper and to delve in a greater way to this great mystery of God becoming man.
 

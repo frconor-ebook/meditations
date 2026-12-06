@@ -197,16 +197,16 @@
         "score": 0.8991
       },
       {
+        "slug": "the-immaculate-conception",
+        "score": 0.8979
+      },
+      {
         "slug": "examination-of-conscience",
         "score": 0.8976
       },
       {
         "slug": "childrena-gift-of-god",
         "score": 0.8959
-      },
-      {
-        "slug": "heart-in-the-family",
-        "score": 0.8958
       }
     ],
     "afterwards-you-will-understand": [
@@ -6423,12 +6423,12 @@
         "score": 0.8656
       },
       {
-        "slug": "the-immaculate-conception-2026",
-        "score": 0.8652
-      },
-      {
         "slug": "the-solemnity-of-the-annunciation-2026",
         "score": 0.864
+      },
+      {
+        "slug": "the-dedication-of-the-basilica-of-st-mary-major",
+        "score": 0.8638
       }
     ],
     "mary-of-bethanys-authentic-love": [
@@ -7401,6 +7401,10 @@
         "score": 0.9007
       },
       {
+        "slug": "the-immaculate-conception",
+        "score": 0.9002
+      },
+      {
         "slug": "our-lady-comforter-of-the-afflicted",
         "score": 0.8994
       },
@@ -7411,10 +7415,6 @@
       {
         "slug": "the-immaculate-conception-dec-8",
         "score": 0.8988
-      },
-      {
-        "slug": "the-resurrection",
-        "score": 0.8986
       }
     ],
     "our-lady-comforter-of-the-afflicted": [
@@ -7435,6 +7435,10 @@
         "score": 0.9084
       },
       {
+        "slug": "the-immaculate-conception",
+        "score": 0.9071
+      },
+      {
         "slug": "sick-and-you-visited-me",
         "score": 0.9013
       },
@@ -7444,10 +7448,6 @@
       },
       {
         "slug": "our-lady",
-        "score": 0.8994
-      },
-      {
-        "slug": "the-immaculate-heart-of-mary",
         "score": 0.8994
       }
     ],
@@ -7589,6 +7589,10 @@
     ],
     "our-lady-of-guadalupe": [
       {
+        "slug": "the-immaculate-conception",
+        "score": 0.8925
+      },
+      {
         "slug": "finding-jesus",
         "score": 0.8791
       },
@@ -7615,10 +7619,6 @@
       {
         "slug": "our-lady-comforter-of-the-afflicted",
         "score": 0.8735
-      },
-      {
-        "slug": "prince-of-peace",
-        "score": 0.8734
       }
     ],
     "our-lady-of-loreto": [
@@ -7635,6 +7635,10 @@
         "score": 0.9038
       },
       {
+        "slug": "the-immaculate-conception",
+        "score": 0.901
+      },
+      {
         "slug": "naturalness-and-simplicity",
         "score": 0.8947
       },
@@ -7649,10 +7653,6 @@
       {
         "slug": "the-magnificat",
         "score": 0.8922
-      },
-      {
-        "slug": "childrena-gift-of-god",
-        "score": 0.8915
       }
     ],
     "our-lady-of-lourdes": [
@@ -7941,6 +7941,10 @@
         "score": 0.9055
       },
       {
+        "slug": "the-immaculate-conception",
+        "score": 0.9047
+      },
+      {
         "slug": "st-gabriel",
         "score": 0.9036
       },
@@ -7955,10 +7959,6 @@
       {
         "slug": "st-monica",
         "score": 0.8968
-      },
-      {
-        "slug": "the-feast-of-the-archangels-2026",
-        "score": 0.8961
       }
     ],
     "our-lady-of-the-rosary-2026": [
@@ -7987,12 +7987,12 @@
         "score": 0.8659
       },
       {
-        "slug": "the-immaculate-conception-2026",
-        "score": 0.8648
-      },
-      {
         "slug": "our-lady-of-ransom-2026",
         "score": 0.8622
+      },
+      {
+        "slug": "the-guardian-angels-2026",
+        "score": 0.8585
       }
     ],
     "our-lady-of-the-snows": [
@@ -8017,15 +8017,15 @@
         "score": 0.8725
       },
       {
-        "slug": "the-immaculate-conception-2026",
-        "score": 0.8691
-      },
-      {
         "slug": "our-lady-comforter-of-the-afflicted",
         "score": 0.8672
       },
       {
         "slug": "christmas-day-2025",
+        "score": 0.8666
+      },
+      {
+        "slug": "the-joy-of-the-journey-to-bethlehem",
         "score": 0.8666
       }
     ],
@@ -8043,6 +8043,10 @@
         "score": 0.9019
       },
       {
+        "slug": "the-immaculate-conception",
+        "score": 0.8993
+      },
+      {
         "slug": "our-lady-comforter-of-the-afflicted",
         "score": 0.8992
       },
@@ -8057,10 +8061,6 @@
       {
         "slug": "our-mother-in-may",
         "score": 0.8939
-      },
-      {
-        "slug": "the-nativity-of-our-lady",
-        "score": 0.8928
       }
     ],
     "our-lady-the-queen-2026": [
@@ -8939,12 +8939,12 @@
         "score": 0.9098
       },
       {
-        "slug": "prince-of-peace",
-        "score": 0.9087
+        "slug": "the-immaculate-conception",
+        "score": 0.9093
       },
       {
-        "slug": "the-apostolate-of-confession",
-        "score": 0.9081
+        "slug": "prince-of-peace",
+        "score": 0.9087
       }
     ],
     "presence-of-god": [
@@ -8991,6 +8991,10 @@
         "score": 0.9153
       },
       {
+        "slug": "the-immaculate-conception",
+        "score": 0.9114
+      },
+      {
         "slug": "examination-of-conscience",
         "score": 0.9105
       },
@@ -9009,10 +9013,6 @@
       {
         "slug": "st-john-the-baptist",
         "score": 0.9066
-      },
-      {
-        "slug": "st-andrew",
-        "score": 0.9065
       }
     ],
     "pro-active-love": [
@@ -13329,8 +13329,8 @@
         "score": 0.8835
       },
       {
-        "slug": "the-immaculate-conception-2026",
-        "score": 0.8822
+        "slug": "payment-of-the-temple-tax",
+        "score": 0.8807
       }
     ],
     "the-battle": [
@@ -16189,44 +16189,44 @@
         "score": 0.89
       }
     ],
-    "the-immaculate-conception-2026": [
+    "the-immaculate-conception": [
       {
         "slug": "the-immaculate-conception-dec-8",
-        "score": 0.9355
+        "score": 0.9596
       },
       {
         "slug": "the-nativity-of-our-lady",
-        "score": 0.9107
+        "score": 0.9164
       },
       {
-        "slug": "the-immaculate-heart-of-mary-2026",
-        "score": 0.9104
+        "slug": "prince-of-peace",
+        "score": 0.9114
       },
       {
-        "slug": "the-visitation-of-our-lady-2026",
-        "score": 0.9093
+        "slug": "the-magnificat",
+        "score": 0.9105
       },
       {
         "slug": "purity-of-the-heart",
-        "score": 0.8992
+        "score": 0.9095
       },
       {
-        "slug": "christmas-day-2025",
-        "score": 0.8964
+        "slug": "preparing-to-receive-jesus",
+        "score": 0.9093
       },
       {
-        "slug": "the-immaculate-heart-of-mary",
-        "score": 0.8951
+        "slug": "our-lady-comforter-of-the-afflicted",
+        "score": 0.9071
       },
       {
-        "slug": "advent-season",
-        "score": 0.893
+        "slug": "our-lady-of-the-angels",
+        "score": 0.9047
       }
     ],
     "the-immaculate-conception-dec-8": [
       {
-        "slug": "the-immaculate-conception-2026",
-        "score": 0.9355
+        "slug": "the-immaculate-conception",
+        "score": 0.9596
       },
       {
         "slug": "purity-of-the-heart",
@@ -16305,16 +16305,16 @@
         "score": 0.9138
       },
       {
-        "slug": "the-immaculate-conception-2026",
-        "score": 0.9104
-      },
-      {
         "slug": "st-barnabas-2026",
         "score": 0.9041
       },
       {
         "slug": "the-sacred-heart-of-jesus",
         "score": 0.9012
+      },
+      {
+        "slug": "the-immaculate-conception",
+        "score": 0.8939
       },
       {
         "slug": "st-thomas-more-and-st-john-fisher-2026",
@@ -16797,8 +16797,8 @@
         "score": 0.9108
       },
       {
-        "slug": "the-grandfather",
-        "score": 0.9095
+        "slug": "the-immaculate-conception",
+        "score": 0.9105
       }
     ],
     "the-martyrdom-of-st-john-the-baptist": [
@@ -16913,8 +16913,8 @@
         "score": 0.8895
       },
       {
-        "slug": "the-immaculate-conception-2026",
-        "score": 0.8884
+        "slug": "the-immaculate-conception",
+        "score": 0.8887
       },
       {
         "slug": "the-nativity-of-our-lady",
@@ -17143,8 +17143,8 @@
     ],
     "the-nativity-of-our-lady": [
       {
-        "slug": "the-immaculate-conception-2026",
-        "score": 0.9107
+        "slug": "the-immaculate-conception",
+        "score": 0.9164
       },
       {
         "slug": "the-holy-name-of-mary",
@@ -17993,16 +17993,16 @@
     ],
     "the-presentation-of-our-lady": [
       {
+        "slug": "the-immaculate-conception",
+        "score": 0.8984
+      },
+      {
         "slug": "the-nativity-of-our-lady",
         "score": 0.8937
       },
       {
         "slug": "the-immaculate-conception-dec-8",
         "score": 0.8913
-      },
-      {
-        "slug": "the-immaculate-conception-2026",
-        "score": 0.8887
       },
       {
         "slug": "spirit-of-service",
@@ -18187,12 +18187,12 @@
         "score": 0.899
       },
       {
-        "slug": "the-fourth-sunday-of-st-joseph-2026",
-        "score": 0.8966
+        "slug": "the-immaculate-conception",
+        "score": 0.8983
       },
       {
-        "slug": "preparing-to-receive-jesus",
-        "score": 0.8963
+        "slug": "the-fourth-sunday-of-st-joseph-2026",
+        "score": 0.8966
       }
     ],
     "the-purification-of-our-lady": [
@@ -18217,16 +18217,16 @@
         "score": 0.8866
       },
       {
+        "slug": "the-immaculate-conception",
+        "score": 0.8863
+      },
+      {
         "slug": "taking-advantage-of-the-means-of-formation",
         "score": 0.8862
       },
       {
         "slug": "the-fourth-sunday-of-st-joseph-2026",
         "score": 0.8852
-      },
-      {
-        "slug": "finding-jesus",
-        "score": 0.8848
       }
     ],
     "the-raising-of-lazarus": [
@@ -18953,10 +18953,6 @@
         "score": 0.8875
       },
       {
-        "slug": "the-immaculate-conception-2026",
-        "score": 0.8844
-      },
-      {
         "slug": "the-first-sunday-of-st-joseph-2026",
         "score": 0.8665
       },
@@ -18975,6 +18971,10 @@
       {
         "slug": "the-solemnity-of-st-joseph-2026",
         "score": 0.8616
+      },
+      {
+        "slug": "children-of-god",
+        "score": 0.8589
       }
     ],
     "the-solemnity-of-the-assumption": [
@@ -19395,10 +19395,6 @@
         "score": 0.9133
       },
       {
-        "slug": "the-immaculate-conception-2026",
-        "score": 0.9093
-      },
-      {
         "slug": "the-sacred-heart-of-jesus-2026",
         "score": 0.8986
       },
@@ -19413,6 +19409,10 @@
       {
         "slug": "our-lady-comforter-of-the-afflicted",
         "score": 0.8915
+      },
+      {
+        "slug": "the-immaculate-conception",
+        "score": 0.8898
       },
       {
         "slug": "the-ascension",
