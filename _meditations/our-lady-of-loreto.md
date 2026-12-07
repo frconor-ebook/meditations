@@ -8,7 +8,7 @@ prev_slug: our-lady-of-guadalupe
 prev_title: "Our Lady of Guadalupe"
 next_slug: our-lady-of-lourdes
 next_title: "Our Lady of Lourdes"
-related: [{"slug": "the-feast-of-the-holy-family", "title": "The Feast of the Holy Family"}, {"slug": "at-st-josephs-side", "title": "At St. Joseph\u2019s Side"}, {"slug": "heart-in-the-family", "title": "Heart in the Family"}, {"slug": "the-immaculate-conception", "title": "The Immaculate Conception"}, {"slug": "naturalness-and-simplicity", "title": "Naturalness and Simplicity"}]
+related: [{"slug": "the-feast-of-the-holy-family", "title": "The Feast of the Holy Family"}, {"slug": "at-st-josephs-side", "title": "At St. Joseph\u2019s Side"}, {"slug": "heart-in-the-family", "title": "Heart in the Family"}, {"slug": "the-immaculate-conception", "title": "The Immaculate Conception"}, {"slug": "the-grandfather", "title": "The Grandfather"}]
 ---
 
 By Fr. Conor Donnelly
@@ -19,7 +19,7 @@ By Fr. Conor Donnelly
 
 *My Lord and my God, I firmly believe that you are here, that you see me, that you hear me. I adore you with profound reverence. I ask your pardon for my sins and grace to make this time of prayer fruitful. My Immaculate Mother, Saint Joseph, my father and lord, my guardian angel, intercede for me.*
 
-The Holy House of Nazareth, where Our Lady was born, is still preserved in Loreto. In this sandstone and brick home that has been the site of many pilgrimages throughout the ages, Our Lady received from the Angel the message concerning her divine maternity. The image of Our Lady currently on display there replaces one from the 16th century that was destroyed during a fire in 1921.
+The Holy House of Nazareth, where Our Lady was born, is still preserved in Loreto. In this sandstone and brick home that has been the site of many pilgrimages throughout the ages, Our Lady received from the Angel the message concerning her divine maternity. The image of Our Lady currently on display there replaces one from the sixteenth century that was destroyed during a fire in 1921.
 
 Devotion to Our Lady under the invocation "Our Lady of Loreto" is linked to the house of the Holy Family in Nazareth. Our Lady lived there after her betrothal to St. Joseph.
 
@@ -75,7 +75,7 @@ Here, above all, through a thousand and one details, mothers can effectively nur
 
 Christian couples should never forget, St. Josemaría said, "that the secret of married happiness lies in everyday things, not in daydreams. It lies in finding the hidden joy of coming home in the evening; in affectionate relations with their children, in everyday work in which the whole family cooperates; in good humor in the face of difficulties that should be met with a cheerful spirit; in making the best use of all the advances that civilization offers to help us bring up children, to make the house pleasant and life more simple" (J. Escrivá, *Conversations,* Point 91).
 
-The Holy Family provides us with a model of family life that we can strive to imitate. St. Paul VI says: "Reflection on their life in Nazareth is the school where we begin to learn more about the life of Jesus. Through growing in our understanding of how things must have been in Our Lord's modest home, we can truly begin to understand the Gospel. Here we learn to meditate on and gradually penetrate the mysterious depths of the simple and charming life of the Son of God-made man. Little by little we learn how to imitate Our Lord's hidden life" (Paul VI, *Address*, January 5, 1964).
+The Holy Family provides us with a model of family life that we can strive to imitate. St. Paul VI says: "Reflection on their life in Nazareth is the school where we begin to learn more about the life of Jesus. Through growing in our understanding of how things must have been in Our Lord's modest home, we can truly begin to understand the Gospel. Here we learn to meditate on and gradually penetrate the mysterious depths of the simple and charming life of the Son of God made man. Little by little we learn how to imitate Our Lord's hidden life" (Paul VI, *Address*, January 5, 1964).
 
 Often in our mental prayer we can imagine ourselves as one more person working alongside Jesus, Mary, and Joseph. We can pause to consider the many details of affection they must have shared in the course of their daily family life.
 
@@ -91,7 +91,9 @@ Do we tolerate the friction of little quarrels, or get too engrossed in what per
 
 Do we practice with true piety the Christian customs which help us to be more aware of God's presence in our lives, including Mass on Sundays and special feast days, blessings at meals, and other prayers said in common?
 
-Pope Leo XIII said: "What a wonderful model of daily living the Holy Family offers us! These three provide us with the perfect example of a Christian home. Each person lives with tremendous simplicity in carrying out daily responsibilities while pursuing common goals with genuine mutual affection. There is no time for disordered or selfish pursuits. Each one carries out his or her particular responsibilities with such human and supernatural affection that others are edified to behold it" (Leo XIII, Encyclical, *Laetitiae sanctae,* Point 3).
+Pope Leo XIII said: "What a wonderful model of daily living the Holy Family offers us! These three provide us with the perfect example of a Christian home. Each person lives with tremendous simplicity in carrying out daily responsibilities while pursuing common goals with genuine mutual affection.
+
+"There is no time for disordered or selfish pursuits. Each one carries out his or her particular responsibilities with such human and supernatural affection that others are edified to behold it" (Leo XIII, Encyclical, *Laetitiae sanctae,* Point 3, September 8, 1893).
 
 We can look to the model of the Holy Family so that we continually learn how to imitate the example of Jesus, Mary, and Joseph in our own family life.
 
@@ -113,7 +115,9 @@ We can also remember today that special pilgrimage that St. Josemaría made to t
 
 With the exception of Our Lady, St. Joseph is the most powerful intercessor in heaven, by reason of his personal holiness in taking care of the Holy Family. St. Joseph's intercession has a universal character which applies to every problem, be it material or spiritual, and to every person without distinction.
 
-Pope St. Paul VI said: "A house lamp gives off a familiar and tranquil glow which is also intimate and confidential. It gives comfort in times of worry and separation. ... So does the light of St. Joseph diffuse its rays in the House of God which is the Church. He fills the house with the wonderful memories of the days when God became man for our sake. God lived under the protection of a simple craftsman from Nazareth. St. Joseph is an incomparable example for us. He is the most blessed of saints because of his communion with Christ and Mary in service and love (Paul VI, *Homily,* March 19, 1966).
+Pope St. Paul VI said: "A house lamp gives off a familiar and tranquil glow which is also intimate and confidential. It gives comfort in times of worry and separation. ... So does the light of St. Joseph diffuse its rays in the House of God which is the Church. He fills the house with the wonderful memories of the days when God became man for our sake.
+
+"God lived under the protection of a simple craftsman from Nazareth. St. Joseph is an incomparable example for us. He is the most blessed of saints because of his communion with Christ and Mary in service and love" (Paul VI, *Homily,* March 19, 1966).
 
 By the example of their life in Nazareth, Jesus and Mary invite us to seek Joseph's assistance. They frequently went to Joseph for help in all kinds of needs. Their attitude and behavior is a wonderful model for us to imitate.
 
@@ -125,7 +129,7 @@ Spiritual authors have often made this comparison: "Christ is the one mediator b
 
 The Church asks from St. Joseph the same support and protection that he gave to the Holy Family in Nazareth. The fatherly intercession of St. Joseph extends to the universal Church, especially to those souls who seek sanctity in their ordinary work, to Christian families, and also to those who are near death.
 
-In *Christ Is Passing* *By*, St. Josemaría says: "I am sure Joseph knew how to lend a hand in many difficulties. \... His skilled work was in the service of others, to brighten the lives of others in the town; and with a friendly word. a passing quip, he would restore confidence and happiness to those in danger of losing them" (J. Escrivá, *Christ Is Passing* *By,* Point 51*).*
+In *Christ Is Passing* *By*, St. Josemaría says: "I am sure Joseph knew how to lend a hand in many difficulties. \... His skilled work was in the service of others, to brighten the lives of others in the town; and with a friendly word, a passing quip, he would restore confidence and happiness to those in danger of losing them" (J. Escrivá, *Christ Is Passing* *By,* Point 51*).*
 
 In the Gospels, St. Joseph is repeatedly referred to as father (Luke 2:27,33,41,48). Surely that's how Jesus must have called the Holy Patriarch in the intimacy of their home in Nazareth. Jesus was known in the community as "the son of Joseph" (*cf*. Luke 3:23).
 

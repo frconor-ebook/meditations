@@ -8,7 +8,7 @@ prev_slug: naaman-the-syrian-docility
 prev_title: "Naaman the Syrian (Docility)"
 next_slug: obedience
 next_title: "Obedience"
-related: [{"slug": "finding-jesus", "title": "Finding Jesus"}, {"slug": "the-purification-of-our-lady", "title": "The Purification of Our Lady"}, {"slug": "the-son-of-the-carpenter", "title": "The Son of the Carpenter"}, {"slug": "heart-in-the-family", "title": "Heart in the Family"}, {"slug": "our-lady-of-loreto", "title": "Our Lady of Loreto"}]
+related: [{"slug": "finding-jesus", "title": "Finding Jesus"}, {"slug": "the-purification-of-our-lady", "title": "The Purification of Our Lady"}, {"slug": "our-lady-of-loreto", "title": "Our Lady of Loreto"}, {"slug": "the-son-of-the-carpenter", "title": "The Son of the Carpenter"}, {"slug": "heart-in-the-family", "title": "Heart in the Family"}]
 ---
 
 By Fr. Conor Donnelly

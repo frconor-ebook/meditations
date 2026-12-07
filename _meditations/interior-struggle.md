@@ -8,7 +8,7 @@ prev_slug: interior-peace
 prev_title: "Interior Peace"
 next_slug: intimacy-with-god-after-edward-leen
 next_title: "Intimacy with God (after Edward Leen)"
-related: [{"slug": "the-narrow-gate", "title": "The Narrow Gate"}, {"slug": "perseverance", "title": "Perseverance"}, {"slug": "lukewarmness", "title": "Lukewarmness"}, {"slug": "study", "title": "Study"}, {"slug": "the-narrow-path", "title": "The Narrow Path"}]
+related: [{"slug": "lukewarmness", "title": "Lukewarmness"}, {"slug": "the-narrow-gate", "title": "The Narrow Gate"}, {"slug": "perseverance", "title": "Perseverance"}, {"slug": "study", "title": "Study"}, {"slug": "the-narrow-path", "title": "The Narrow Path"}]
 ---
 
 By Fr. Conor Donnelly

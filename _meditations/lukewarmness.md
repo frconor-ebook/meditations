@@ -8,7 +8,7 @@ prev_slug: loyalty
 prev_title: "Loyalty"
 next_slug: magnanimity
 next_title: "Magnanimity"
-related: [{"slug": "the-canonization-of-st-josemaria-escriva", "title": "The Canonization of St. Josemar\u00eda Escriv\u00e1"}, {"slug": "souls-of-prayer", "title": "Souls of Prayer"}, {"slug": "the-archangels", "title": "The Archangels"}, {"slug": "perseverance", "title": "Perseverance"}, {"slug": "fire-on-earth", "title": "Fire On Earth"}]
+related: [{"slug": "souls-of-prayer", "title": "Souls of Prayer"}, {"slug": "the-canonization-of-st-josemaria-escriva", "title": "The Canonization of St. Josemar\u00eda Escriv\u00e1"}, {"slug": "perseverance", "title": "Perseverance"}, {"slug": "the-archangels", "title": "The Archangels"}, {"slug": "interior-struggle", "title": "Interior Struggle"}]
 ---
 
 By Fr. Conor Donnelly
@@ -85,7 +85,7 @@ Eventually, the Germans were pushed back off that promontory, and they withdrew 
 
 So sometimes, God wants to use our tiredness. There are a couple of books about the reality of tiredness.
 
-John Paul II in his apostolic letter on the *Day of the Lord* says there is something sacred about our tiredness that God wants to use.
+John Paul II in his Apostolic Letter on the *Day of the Lord* says there is something sacred about our tiredness that God wants to use (*cf*. John Paul II, Apostolic Letter, *Dies Domini*, Point 16, May 31, 1998).
 
 Jesus allowed Himself to be tired out from His journey, and so He allowed Himself to sit down beside the well (John 4:6).
 
@@ -109,7 +109,7 @@ The greatest act I can have with the people I live with is fraternal correction-
 
 "But don't give in or allow a situation that is not proper to our spirit to carry on or to take place. That spirit that we've received from St. Josemaría---see how wonderful and attractive is this battle of ours, so that Christ may reign."
 
-We come to the Feast of the Angels. We think of the work of St. Raphael, St. Gabriel, also St. Michael. The tremendous reach of those works that God has placed in our hands: "tidings of great joy, which shall be to all the people" (Luke 2:10).
+We come to the Feast of the Angels \[October 2\]. We think of the work of St. Raphael, St. Gabriel, also St. Michael \[September 29\]. The tremendous reach of those works that God has placed in our hands: "tidings of great joy, which shall be to all the people" (Luke 2:10).
 
 The work of St. Gabriel and St. Raphael for us is enormously attractive. We have to try and keep that attraction before our eyes all the time.
 
@@ -135,7 +135,7 @@ There was a man who knew how to keep his first love in first place. Because we k
 
 We have to try and come back frequently and fall more in love with Our Lord; with our vocation; with the apostolate; with the means that God has given to us.
 
-Love is a mystery. God is love (1 John 4:8,16). Our vocation is all about love. Sometimes we have to come back and learn how to love again---and learn what love is all about.
+Love is a mystery. "God is love" (1 John 4:8,16). Our vocation is all about love. Sometimes we have to come back and learn how to love again---and learn what love is all about.
 
 There was a lawyer in Sydney once who told a story of how he was approached by a couple. The husband was 86 and the wife, 83.
 
@@ -163,11 +163,11 @@ Three years later, the wife came back to say, "My husband just passed away. But 
 
 The moral of the story is that we are always beginning again in love. We are rediscovering what this mystery is all about.
 
-Occasionally, the Holy Spirit gives us new lights so that we can see things in a different way---perhaps things that we never saw before, or discover some joy in our vocation that we haven't experienced.
+Occasionally, the Holy Spirit gives us new lights so that we can see things in a different way---perhaps things that we never saw before---or discover some joy in our vocation that we haven't experienced.
 
-"I write to you," said St. Josemaría in 1974 in one of the last of the three bell rings, "that you may be forewarned against the assaults of the devil, who may attack at the eleventh hour, almost at the end of this pathway of ours here below, when he tries to stir up the prudence of the flesh, *la prudencia carnal*.
+"I write to you," said St. Josemaría in 1974 in one of the last of the Three Bell rings, "that you may be forewarned against the assaults of the devil, who may attack at the eleventh hour, almost at the end of this pathway of ours here below, when he tries to stir up the prudence of the flesh, *la prudencia carnal*.
 
-"You and I, keep this in mind, have come to give our lives completely. Honor, money, professional progress, talents, possibilities of influence in the environment, bonds of blood---in a word, everything that can accompany the career of a man in his maturity. All of that has to be submitted to a higher interest: that of the glory of God and the salvation of souls."
+"You and I, keep this in mind, have come to give our lives completely. Honor, money, professional progress, talents, possibilities of influence in the environment, bonds of blood---in a word, everything that can accompany the career of a man in his maturity. All of that has to be submitted to a greater interest: that of the glory of God and the salvation of souls" (J. Escrivá, Letter, *La Tercera Campanada*, February 14, 1974).
 
 St. Josemaría warns us against these realities: how the devil can try to catch us out occasionally with things that may be incompatible with our holiness and with our pathway.
 
@@ -243,7 +243,7 @@ But yet, those are opportunities---opportunities for us to show Our Lord that 'I
 
 I heard someone say once that following a vocation is like jumping off a cliff. Humanly speaking, it doesn't make any sense. You jump off a cliff and you see the waves there below you, like in Kilifi some place, the waves crashing against the rocks. You see all the human things.
 
-But when you jump off that cliff, Our Lady is there, six meters out from the edge of the cliff, and we jump into her arms.
+But when you jump off that cliff, Our Lady is there six meters out from the edge of the cliff, and we jump into her arms.
 
 Sometimes God places us back on the edge of the cliff again and says, 'Jump again. Show me again that you love me, that you really want to follow me, that you want to leave everything.'
 
@@ -253,9 +253,9 @@ If we allow those little temptations to take over a little bit; we give in to th
 
 If we find ourselves thinking apostolically all the time, that's a very good sign. How can I get in contact with more people? How can I make the means of formation or the corporate apostolic works more effective?
 
-How can I reach more people? How can I think out of the box in this funny situation that maybe God has placed us in?
+How can I reach more people? How can I think out of the box in this funny situation that maybe, God has placed us in?
 
-*A rio ro alto garanto a pescadores*. When the rivers are in flood, the fishermen have a boom time, because the fish come to the surface.
+*A rio ro alto garanto a pescadores*. \[*A rio revuelto, ganancia de pescadores*.\] When the rivers are in flood, the fishermen have a boom time, because the fish come to the surface.
 
 If we are all the time thinking of others, thinking of the apostolate, how to bring things forward, that is very healthy.
 

@@ -7,7 +7,7 @@ prev_slug: prince-of-peace
 prev_title: "Prince of Peace"
 next_slug: professional-prestige
 next_title: "Professional Prestige"
-related: [{"slug": "charity", "title": "Charity"}, {"slug": "judgments-charity", "title": "Judgments (Charity)"}, {"slug": "self-denial", "title": "Self-Denial"}, {"slug": "the-good-samaritan", "title": "The Good Samaritan"}, {"slug": "lukewarmness", "title": "Lukewarmness"}]
+related: [{"slug": "charity", "title": "Charity"}, {"slug": "judgments-charity", "title": "Judgments (Charity)"}, {"slug": "self-denial", "title": "Self-Denial"}, {"slug": "the-good-samaritan", "title": "The Good Samaritan"}, {"slug": "fire-on-earth", "title": "Fire On Earth"}]
 ---
 
 By Fr. Conor Donnelly

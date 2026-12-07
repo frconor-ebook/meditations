@@ -631,12 +631,12 @@
         "score": 0.9105
       },
       {
-        "slug": "christmas-day-2025",
-        "score": 0.908
+        "slug": "our-lady-of-loreto",
+        "score": 0.9082
       },
       {
-        "slug": "our-lady-of-loreto",
-        "score": 0.9067
+        "slug": "christmas-day-2025",
+        "score": 0.908
       },
       {
         "slug": "the-magnificat",
@@ -2233,6 +2233,10 @@
         "score": 0.8998
       },
       {
+        "slug": "lukewarmness",
+        "score": 0.8991
+      },
+      {
         "slug": "the-sanctification-of-calumnies",
         "score": 0.8957
       },
@@ -2243,10 +2247,6 @@
       {
         "slug": "the-parable-of-the-rich-young-man",
         "score": 0.8935
-      },
-      {
-        "slug": "true-prayer",
-        "score": 0.8933
       }
     ],
     "defending-the-family": [
@@ -3079,10 +3079,6 @@
         "score": 0.9184
       },
       {
-        "slug": "lukewarmness",
-        "score": 0.917
-      },
-      {
         "slug": "the-parable-of-the-talents",
         "score": 0.9167
       },
@@ -3097,6 +3093,10 @@
       {
         "slug": "pro-active-love",
         "score": 0.9148
+      },
+      {
+        "slug": "lukewarmness",
+        "score": 0.9133
       }
     ],
     "first-thoughts-and-emotions": [
@@ -3155,16 +3155,16 @@
         "score": 0.9085
       },
       {
+        "slug": "lukewarmness",
+        "score": 0.9065
+      },
+      {
         "slug": "optimism",
         "score": 0.9059
       },
       {
         "slug": "the-paralytic-at-capharnaum-confession",
         "score": 0.9043
-      },
-      {
-        "slug": "increase-my-faith",
-        "score": 0.903
       }
     ],
     "forgiveness": [
@@ -4903,16 +4903,16 @@
     ],
     "interior-struggle": [
       {
+        "slug": "lukewarmness",
+        "score": 0.9175
+      },
+      {
         "slug": "the-narrow-gate",
         "score": 0.9174
       },
       {
         "slug": "perseverance",
         "score": 0.9148
-      },
-      {
-        "slug": "lukewarmness",
-        "score": 0.9124
       },
       {
         "slug": "study",
@@ -5505,12 +5505,12 @@
         "score": 0.9182
       },
       {
-        "slug": "lukewarmness",
-        "score": 0.9141
-      },
-      {
         "slug": "the-storm-on-the-lake",
         "score": 0.9135
+      },
+      {
+        "slug": "humility-relying-on-god",
+        "score": 0.9131
       }
     ],
     "life-of-faith": [
@@ -6025,36 +6025,36 @@
     ],
     "lukewarmness": [
       {
-        "slug": "the-canonization-of-st-josemaria-escriva",
-        "score": 0.9226
-      },
-      {
         "slug": "souls-of-prayer",
-        "score": 0.9215
+        "score": 0.9254
       },
       {
-        "slug": "the-archangels",
-        "score": 0.9191
+        "slug": "the-canonization-of-st-josemaria-escriva",
+        "score": 0.9184
       },
       {
         "slug": "perseverance",
-        "score": 0.917
+        "score": 0.9182
       },
       {
-        "slug": "fire-on-earth",
-        "score": 0.917
+        "slug": "the-archangels",
+        "score": 0.9179
+      },
+      {
+        "slug": "interior-struggle",
+        "score": 0.9175
       },
       {
         "slug": "on-apostolate",
-        "score": 0.9161
+        "score": 0.9146
       },
       {
-        "slug": "pro-active-love",
-        "score": 0.9157
+        "slug": "fire-on-earth",
+        "score": 0.9133
       },
       {
-        "slug": "life-of-childhood",
-        "score": 0.9141
+        "slug": "zeal-for-holiness-through-marriage",
+        "score": 0.9124
       }
     ],
     "magnanimity": [
@@ -6883,16 +6883,16 @@
         "score": 0.9034
       },
       {
+        "slug": "our-lady-of-loreto",
+        "score": 0.896
+      },
+      {
         "slug": "the-son-of-the-carpenter",
         "score": 0.8954
       },
       {
         "slug": "heart-in-the-family",
         "score": 0.8951
-      },
-      {
-        "slug": "our-lady-of-loreto",
-        "score": 0.8947
       },
       {
         "slug": "the-prophecy-of-simeon",
@@ -7039,8 +7039,8 @@
         "score": 0.9164
       },
       {
-        "slug": "lukewarmness",
-        "score": 0.9161
+        "slug": "fire-on-earth",
+        "score": 0.9151
       }
     ],
     "on-creation": [
@@ -7624,35 +7624,35 @@
     "our-lady-of-loreto": [
       {
         "slug": "the-feast-of-the-holy-family",
-        "score": 0.9067
+        "score": 0.91
       },
       {
         "slug": "at-st-josephs-side",
-        "score": 0.9067
+        "score": 0.9082
       },
       {
         "slug": "heart-in-the-family",
-        "score": 0.9038
+        "score": 0.906
       },
       {
         "slug": "the-immaculate-conception",
-        "score": 0.901
-      },
-      {
-        "slug": "naturalness-and-simplicity",
-        "score": 0.8947
-      },
-      {
-        "slug": "preparing-to-receive-jesus",
-        "score": 0.8944
+        "score": 0.9023
       },
       {
         "slug": "the-grandfather",
-        "score": 0.8923
+        "score": 0.8961
+      },
+      {
+        "slug": "naturalness-and-simplicity",
+        "score": 0.896
       },
       {
         "slug": "the-magnificat",
-        "score": 0.8922
+        "score": 0.8946
+      },
+      {
+        "slug": "childrena-gift-of-god",
+        "score": 0.8935
       }
     ],
     "our-lady-of-lourdes": [
@@ -8527,12 +8527,12 @@
         "score": 0.9182
       },
       {
-        "slug": "magnanimity",
-        "score": 0.9176
+        "slug": "lukewarmness",
+        "score": 0.9182
       },
       {
-        "slug": "lukewarmness",
-        "score": 0.917
+        "slug": "magnanimity",
+        "score": 0.9176
       },
       {
         "slug": "the-faith-of-abraham",
@@ -9033,10 +9033,6 @@
         "score": 0.9158
       },
       {
-        "slug": "lukewarmness",
-        "score": 0.9157
-      },
-      {
         "slug": "fire-on-earth",
         "score": 0.9148
       },
@@ -9046,6 +9042,10 @@
       },
       {
         "slug": "cheerfulness",
+        "score": 0.9145
+      },
+      {
+        "slug": "obedience",
         "score": 0.9145
       }
     ],
@@ -9505,12 +9505,12 @@
         "score": 0.9012
       },
       {
-        "slug": "spirit-of-service",
-        "score": 0.8973
+        "slug": "lukewarmness",
+        "score": 0.9003
       },
       {
-        "slug": "lukewarmness",
-        "score": 0.8943
+        "slug": "spirit-of-service",
+        "score": 0.8973
       },
       {
         "slug": "a-cup-of-cold-water",
@@ -9935,12 +9935,12 @@
     ],
     "souls-of-prayer": [
       {
-        "slug": "the-archangels",
-        "score": 0.9218
+        "slug": "lukewarmness",
+        "score": 0.9254
       },
       {
-        "slug": "lukewarmness",
-        "score": 0.9215
+        "slug": "the-archangels",
+        "score": 0.9218
       },
       {
         "slug": "the-canonization-of-st-josemaria-escriva",
@@ -12339,12 +12339,12 @@
         "score": 0.9002
       },
       {
-        "slug": "lukewarmness",
-        "score": 0.9002
-      },
-      {
         "slug": "personal-prayer",
         "score": 0.8998
+      },
+      {
+        "slug": "lukewarmness",
+        "score": 0.8997
       }
     ],
     "taking-the-bread": [
@@ -12456,7 +12456,7 @@
       },
       {
         "slug": "lukewarmness",
-        "score": 0.885
+        "score": 0.8971
       },
       {
         "slug": "the-eucharist-and-love",
@@ -12747,12 +12747,12 @@
         "score": 0.9055
       },
       {
-        "slug": "the-father-in-the-work",
-        "score": 0.9013
+        "slug": "lukewarmness",
+        "score": 0.9022
       },
       {
-        "slug": "lukewarmness",
-        "score": 0.8995
+        "slug": "the-father-in-the-work",
+        "score": 0.9013
       }
     ],
     "the-anniversary-of-the-first-holy-communion-of-st-josemaria": [
@@ -13076,7 +13076,7 @@
       },
       {
         "slug": "lukewarmness",
-        "score": 0.9191
+        "score": 0.9179
       },
       {
         "slug": "the-canonization-of-st-josemaria-escriva",
@@ -13713,16 +13713,16 @@
         "score": 0.9291
       },
       {
-        "slug": "lukewarmness",
-        "score": 0.9226
-      },
-      {
         "slug": "on-apostolate",
         "score": 0.9192
       },
       {
         "slug": "souls-of-prayer",
         "score": 0.919
+      },
+      {
+        "slug": "lukewarmness",
+        "score": 0.9184
       },
       {
         "slug": "childrena-gift-of-god",
@@ -14825,8 +14825,8 @@
         "score": 0.887
       },
       {
-        "slug": "the-fourth-sunday-of-st-joseph-2026",
-        "score": 0.8812
+        "slug": "lukewarmness",
+        "score": 0.8819
       }
     ],
     "the-feast-of-the-holy-family": [
@@ -17741,16 +17741,16 @@
         "score": 0.9161
       },
       {
+        "slug": "lukewarmness",
+        "score": 0.9124
+      },
+      {
         "slug": "friendship-with-jesus",
         "score": 0.9122
       },
       {
         "slug": "god-has-captured-me-with-his-love",
         "score": 0.9119
-      },
-      {
-        "slug": "souls-of-prayer",
-        "score": 0.9117
       }
     ],
     "the-paralytic-at-capharnaum-confession": [
@@ -20767,12 +20767,12 @@
         "score": 0.9143
       },
       {
-        "slug": "lukewarmness",
-        "score": 0.9139
-      },
-      {
         "slug": "unity-of-life",
         "score": 0.9126
+      },
+      {
+        "slug": "lukewarmness",
+        "score": 0.9124
       },
       {
         "slug": "obedience",
