@@ -8,7 +8,7 @@ prev_slug: our-lady-of-fatima
 prev_title: "Our Lady of Fatima"
 next_slug: our-lady-of-loreto
 next_title: "Our Lady of Loreto"
-related: [{"slug": "the-immaculate-conception", "title": "The Immaculate Conception"}, {"slug": "finding-jesus", "title": "Finding Jesus"}, {"slug": "the-immaculate-conception-dec-8", "title": "The Immaculate Conception (Dec. 8)"}, {"slug": "the-joy-of-the-journey-to-bethlehem", "title": "The Joy of the Journey to Bethlehem"}, {"slug": "the-vocation-of-our-lady", "title": "The Vocation of Our Lady"}]
+related: [{"slug": "the-immaculate-conception", "title": "The Immaculate Conception"}, {"slug": "the-immaculate-conception-dec-8", "title": "The Immaculate Conception (Dec. 8)"}, {"slug": "the-joy-of-the-journey-to-bethlehem", "title": "The Joy of the Journey to Bethlehem"}, {"slug": "finding-jesus", "title": "Finding Jesus"}, {"slug": "the-apostolate-of-confession", "title": "The Apostolate of Confession"}]
 ---
 
 By Fr. Conor Donnelly
@@ -27,7 +27,7 @@ After the miraculous cure of his uncle, Bernardo, this Indian farmer brought to 
 
 Devotion to Our Lady of Guadalupe began at the outset of evangelization in that country when there were still very few Christians in Mexico. Around this time, Our Lady had appeared to Juan Diego and sent him to the Bishop to express her desire for that church to be built.
 
-In that first apparition, Our Lady said to him, "Since I am truly your merciful Mother, and that of all men, I will grant everyone who visits this sanctuary the fruit of my affection, my compassionate attention, my help and salvation. I will hear your cries of distress, so as to cure all your sufferings and ills" (Antonio Valeriano, *Nican Mopohua*).
+In that first apparition, Our Lady said to him, "Since I am truly your merciful Mother, and that of all men, I will grant everyone who visits this sanctuary the fruit of my affection, my compassionate attention, my help and salvation. I will hear your cries of distress so as to cure all your sufferings and ills" (Antonio Valeriano, *Nican Mopohua*).
 
 The message that Our Lady addressed to Juan Diego could well be addressed to all Christians. "I, who am your Mother, stand before you. You remain always under the shelter of my protection. Be aware of how fortunate you are to have access to my motherly care at all times."
 
@@ -45,7 +45,7 @@ St. John Paul II said, "Our Lady of Guadalupe continues to be a great sign of Ch
 
 Our Lady's efficacious intercession has always prepared the way for the work of evangelization of nations. We can't even imagine carrying out the apostolate of friendship and confidence without the help of Our Lady.
 
-Therefore, when the Vicar of Christ on earth, the Pope, calls all the faithful to participate in a new evangelization of the world, it is logical that we look to the intercession of Our Lady, so that she will "show to us, who belong to the Church, the best way to carry out this awesome task we are entrusted with." We could ask her for the grace "to dedicate ourselves with renewed missionary zeal to this great undertaking," said Pope John Paul (*ibid*.).
+Therefore, when the Vicar of Christ on earth, the Pope, calls all the faithful to participate in a new evangelization of the world, it is logical that we look to the intercession of Our Lady, so that she will "show us, who belong to the Church, the best way to carry out this awesome task we are entrusted with." We could ask her for the grace "to dedicate ourselves with renewed missionary zeal to this great undertaking," said Pope John Paul (*ibid*.).
 
 She will show us the most effective way of drawing our friends closer to God, since she herself will prepare them to receive the grace of God fruitfully. She's the one who prepares the souls of our friends, as she prepares for all apostolate.
 
@@ -109,7 +109,7 @@ Business trips and recreational expeditions can no less be opportunities for spr
 
 "There are countless occasions on which the laity can exercise an apostolate of evangelization and sanctification" (Vatican II, *Apostolicam actuositatem*, Point 6). Family ties, sickness, friendly social visits to the homes of our friends, sending Christmas cards and letters to newspapers can all provide good opportunities for doing apostolate.
 
-Each one of us must be able to say with St. Thérèse of Lisieux: "Until the consummation of the world, while there are still souls to save, I will not be able to rest" (St. Thérèse of Lisieux, Complete Works).
+Each one of us must be able to say with St. Thérèse of Lisieux: "Until the consummation of the world, while there are still souls to save, I will not be able to rest" (St. Thérèse of Lisieux, *Complete Works*).
 
 We too live among souls still longing to be saved though they may not yet be aware of it. We encounter them in our own homes, at our places of work, and in our own neighborhood.
 
@@ -123,7 +123,7 @@ Our Lord grants supernatural effectiveness to all our words and deeds in a way t
 
 Today we ask Our Lady of Guadalupe to show herself to be Our Compassionate Mother.
 
-Mary, may you help us to proclaim the Gospel through our behavior and in our everyday actions. And you, the Patroness of the Unborn, may you help all of us in all circumstances to be, as St. Pope John Paul II asked in his encyclical The Gospel of Life (*Evangelium Vitae*), that we would be unconditionally pro-life. What an important witness that is in all areas of society in modern times.
+Mary, may you help us to proclaim the Gospel through our behavior and in our everyday actions. And you, the Patroness of the Unborn, may you help all of us in all circumstances to be, as St. Pope John Paul II asked in his encyclical "The Gospel of Life" (*Evangelium Vitae*), that we would be unconditionally pro-life. What an important witness that is in all areas of society in modern times.
 
 Mary, may we make every effort to understand other people by sharing in their joys and in whatever may be sources of anxiety in their lives. Only by making an effort to live all the human virtues will we be able to draw our friends towards living the fullness of supernatural life, beginning here and now.
 
@@ -159,7 +159,9 @@ We could ask ourselves: Can others find God through our cheerful disposition? Ar
 
 Whoever lived near Our Lady during her life would somehow have participated in the immense joy and ineffable peace that filled her soul. One writer says every aspect of her bearing reflected "the richness and beauty with which God exalted her. God kept her free from all sin. The love of God, the Holy Spirit, dwelt in her in a continuous fashion.
 
-"Other invocations from the Litany allude to the direct result of her most intimate relationship with the Holy Trinity: 'Mother most amiable, Mother most admirable, Virgin most prudent, Virgin most powerful, Virgin most faithful\...' Our joy is constantly renewed with her help, when we keep her before our eyes and look to her with reverence and affection. Even if a tiny bit of her grandeur were to take place in our soul and beautify it, how great would our joy be!" (Franz Maria Moschner, *Mystical Rose*).
+"Other invocations from the Litany allude to the direct result of her most intimate relationship with the Holy Trinity: 'Mother most amiable, Mother most admirable, Virgin most prudent, Virgin most powerful, Virgin most faithful\...'
+
+"Our joy is constantly renewed with her help, when we keep her before our eyes and look to her with reverence and affection. Even if a tiny bit of her grandeur were to take place in our soul and beautify it, how great would our joy be!" (Franz Maria Moschner, *Mystical Rose*).
 
 We can easily imagine why those who knew her look forward to being with her. Neighbors, relatives, and friends must often have come to her house. No one would ever have heard her complaint or even a hint of a pessimistic tone issue from her lips. Her only concern would have been to serve other people and to help make life more pleasant for them.
 
