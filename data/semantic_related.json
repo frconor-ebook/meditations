@@ -177,36 +177,36 @@
     ],
     "advent-season": [
       {
-        "slug": "purity-of-the-heart",
-        "score": 0.906
+        "slug": "the-joy-of-the-journey-to-bethlehem",
+        "score": 0.91
+      },
+      {
+        "slug": "the-beauty-of-the-manger",
+        "score": 0.9041
+      },
+      {
+        "slug": "the-last-day-of-the-liturgical-year-vigilance",
+        "score": 0.9003
       },
       {
         "slug": "reading-the-signs",
-        "score": 0.9059
+        "score": 0.9003
+      },
+      {
+        "slug": "at-st-josephs-side",
+        "score": 0.8998
+      },
+      {
+        "slug": "spiritual-childhood",
+        "score": 0.8993
       },
       {
         "slug": "preparing-to-receive-jesus",
-        "score": 0.9042
+        "score": 0.8984
       },
       {
         "slug": "st-john-the-baptist",
-        "score": 0.9006
-      },
-      {
-        "slug": "waiting-for-the-lord",
-        "score": 0.8991
-      },
-      {
-        "slug": "the-immaculate-conception",
-        "score": 0.8979
-      },
-      {
-        "slug": "examination-of-conscience",
-        "score": 0.8976
-      },
-      {
-        "slug": "childrena-gift-of-god",
-        "score": 0.8959
+        "score": 0.8969
       }
     ],
     "afterwards-you-will-understand": [
@@ -1217,16 +1217,16 @@
         "score": 0.9136
       },
       {
+        "slug": "the-joy-of-the-journey-to-bethlehem",
+        "score": 0.9131
+      },
+      {
         "slug": "self-denial",
         "score": 0.9123
       },
       {
         "slug": "life-of-childhood",
         "score": 0.9118
-      },
-      {
-        "slug": "humility-relying-on-god",
-        "score": 0.9115
       }
     ],
     "children-of-god": [
@@ -1452,7 +1452,7 @@
       },
       {
         "slug": "the-joy-of-the-journey-to-bethlehem",
-        "score": 0.9134
+        "score": 0.9147
       },
       {
         "slug": "increase-my-faith",
@@ -1587,6 +1587,10 @@
         "score": 0.9084
       },
       {
+        "slug": "the-joy-of-the-journey-to-bethlehem",
+        "score": 0.9081
+      },
+      {
         "slug": "at-st-josephs-side",
         "score": 0.908
       },
@@ -1597,10 +1601,6 @@
       {
         "slug": "christmas",
         "score": 0.905
-      },
-      {
-        "slug": "the-joy-of-the-journey-to-bethlehem",
-        "score": 0.9047
       }
     ],
     "christs-eternal-priesthood": [
@@ -2558,7 +2558,7 @@
     "easter-joy": [
       {
         "slug": "the-joy-of-the-journey-to-bethlehem",
-        "score": 0.9121
+        "score": 0.9123
       },
       {
         "slug": "cheerfulness",
@@ -3487,16 +3487,16 @@
         "score": 0.9096
       },
       {
+        "slug": "the-joy-of-the-journey-to-bethlehem",
+        "score": 0.9073
+      },
+      {
         "slug": "love-for-the-cross",
         "score": 0.9055
       },
       {
         "slug": "on-hope",
         "score": 0.9024
-      },
-      {
-        "slug": "the-joy-of-the-journey-to-bethlehem",
-        "score": 0.9019
       },
       {
         "slug": "perseverance",
@@ -4843,10 +4843,6 @@
         "score": 0.8774
       },
       {
-        "slug": "touching-god-in-prayer",
-        "score": 0.8737
-      },
-      {
         "slug": "st-thomas",
         "score": 0.8727
       },
@@ -4865,6 +4861,10 @@
       {
         "slug": "the-feast-of-the-holy-innocents-2025",
         "score": 0.8656
+      },
+      {
+        "slug": "increase-my-faith",
+        "score": 0.8653
       }
     ],
     "interior-peace": [
@@ -4897,8 +4897,8 @@
         "score": 0.8858
       },
       {
-        "slug": "the-eucharist-and-love",
-        "score": 0.8761
+        "slug": "touching-god-in-prayer",
+        "score": 0.8836
       }
     ],
     "interior-struggle": [
@@ -7598,7 +7598,7 @@
       },
       {
         "slug": "the-joy-of-the-journey-to-bethlehem",
-        "score": 0.8802
+        "score": 0.8814
       },
       {
         "slug": "finding-jesus",
@@ -8017,15 +8017,15 @@
         "score": 0.8725
       },
       {
+        "slug": "the-joy-of-the-journey-to-bethlehem",
+        "score": 0.87
+      },
+      {
         "slug": "our-lady-comforter-of-the-afflicted",
         "score": 0.8672
       },
       {
         "slug": "christmas-day-2025",
-        "score": 0.8666
-      },
-      {
-        "slug": "the-joy-of-the-journey-to-bethlehem",
         "score": 0.8666
       }
     ],
@@ -10091,16 +10091,16 @@
         "score": 0.9019
       },
       {
-        "slug": "life-of-childhood",
-        "score": 0.8966
+        "slug": "advent-season",
+        "score": 0.8993
       },
       {
         "slug": "the-joy-of-the-journey-to-bethlehem",
-        "score": 0.8954
+        "score": 0.8982
       },
       {
-        "slug": "your-one-and-only-father",
-        "score": 0.8921
+        "slug": "life-of-childhood",
+        "score": 0.8966
       }
     ],
     "spiritual-direction": [
@@ -10163,12 +10163,12 @@
         "score": 0.8825
       },
       {
-        "slug": "appreciating-the-gift",
-        "score": 0.8736
+        "slug": "touching-god-in-prayer",
+        "score": 0.8756
       },
       {
-        "slug": "a-mystery-to-be-lived",
-        "score": 0.8706
+        "slug": "appreciating-the-gift",
+        "score": 0.8736
       }
     ],
     "st-andrew": [
@@ -11983,16 +11983,16 @@
         "score": 0.8959
       },
       {
+        "slug": "touching-god-in-prayer",
+        "score": 0.8937
+      },
+      {
         "slug": "interior-peace",
         "score": 0.8874
       },
       {
         "slug": "the-eucharistfaith-and-hope",
         "score": 0.8829
-      },
-      {
-        "slug": "touching-god-in-prayer",
-        "score": 0.8816
       },
       {
         "slug": "when-i-am-weak-then-i-am-strong",
@@ -13041,12 +13041,12 @@
         "score": 0.9155
       },
       {
-        "slug": "the-joy-of-the-journey-to-bethlehem",
-        "score": 0.9136
-      },
-      {
         "slug": "the-magnificat",
         "score": 0.9127
+      },
+      {
+        "slug": "the-joy-of-the-journey-to-bethlehem",
+        "score": 0.9119
       },
       {
         "slug": "the-beatitudes",
@@ -13437,6 +13437,10 @@
     ],
     "the-beauty-of-the-manger": [
       {
+        "slug": "advent-season",
+        "score": 0.9041
+      },
+      {
         "slug": "christmas-day-2025",
         "score": 0.8917
       },
@@ -13463,10 +13467,6 @@
       {
         "slug": "the-magnificat",
         "score": 0.8717
-      },
-      {
-        "slug": "spiritual-childhood",
-        "score": 0.87
       }
     ],
     "the-bent-over-woman": [
@@ -14627,6 +14627,10 @@
     ],
     "the-eucharistfaith-and-hope": [
       {
+        "slug": "touching-god-in-prayer",
+        "score": 0.9257
+      },
+      {
         "slug": "the-eucharist-and-love",
         "score": 0.9174
       },
@@ -14653,10 +14657,6 @@
       {
         "slug": "a-mystery-to-be-lived",
         "score": 0.8873
-      },
-      {
-        "slug": "touching-god-in-prayer",
-        "score": 0.8847
       }
     ],
     "the-exaltation-of-the-holy-cross": [
@@ -16430,35 +16430,35 @@
     "the-joy-of-the-journey-to-bethlehem": [
       {
         "slug": "the-magnificat",
-        "score": 0.9137
-      },
-      {
-        "slug": "the-apostolate-of-the-home",
-        "score": 0.9136
+        "score": 0.916
       },
       {
         "slug": "christ-the-light",
-        "score": 0.9134
-      },
-      {
-        "slug": "easter-joy",
-        "score": 0.9121
+        "score": 0.9147
       },
       {
         "slug": "cheerfulness",
-        "score": 0.9049
+        "score": 0.9131
+      },
+      {
+        "slug": "easter-joy",
+        "score": 0.9123
+      },
+      {
+        "slug": "the-apostolate-of-the-home",
+        "score": 0.9119
+      },
+      {
+        "slug": "advent-season",
+        "score": 0.91
       },
       {
         "slug": "christmas-day-2025",
-        "score": 0.9047
-      },
-      {
-        "slug": "passionately-loving-the-world",
-        "score": 0.9022
+        "score": 0.9081
       },
       {
         "slug": "from-tabor-to-calvary",
-        "score": 0.9019
+        "score": 0.9073
       }
     ],
     "the-king-of-hearts": [
@@ -16786,7 +16786,7 @@
       },
       {
         "slug": "the-joy-of-the-journey-to-bethlehem",
-        "score": 0.9137
+        "score": 0.916
       },
       {
         "slug": "the-apostolate-of-the-home",
@@ -18021,8 +18021,8 @@
         "score": 0.8812
       },
       {
-        "slug": "rectitude-of-intention",
-        "score": 0.88
+        "slug": "the-joy-of-the-journey-to-bethlehem",
+        "score": 0.8811
       }
     ],
     "the-presentation-of-our-lord": [
@@ -19931,36 +19931,36 @@
     ],
     "touching-god-in-prayer": [
       {
-        "slug": "knowing-god-through-mary",
-        "score": 0.8899
-      },
-      {
-        "slug": "inestimable-gift",
-        "score": 0.887
-      },
-      {
-        "slug": "a-mystery-to-be-lived",
-        "score": 0.8869
-      },
-      {
-        "slug": "appreciating-the-gift",
-        "score": 0.8848
-      },
-      {
-        "slug": "even-the-hairs-of-your-head",
-        "score": 0.8848
-      },
-      {
         "slug": "the-eucharistfaith-and-hope",
-        "score": 0.8847
-      },
-      {
-        "slug": "rediscover-the-gift",
-        "score": 0.8821
+        "score": 0.9257
       },
       {
         "slug": "st-therese-of-lisieux",
-        "score": 0.8816
+        "score": 0.8937
+      },
+      {
+        "slug": "the-eucharist-and-love",
+        "score": 0.8887
+      },
+      {
+        "slug": "when-i-am-weak-then-i-am-strong",
+        "score": 0.8867
+      },
+      {
+        "slug": "interior-peace",
+        "score": 0.8836
+      },
+      {
+        "slug": "spiritual-receptivity",
+        "score": 0.8756
+      },
+      {
+        "slug": "taking-the-bread",
+        "score": 0.8626
+      },
+      {
+        "slug": "the-universal-call-to-contemplation",
+        "score": 0.8578
       }
     ],
     "transformation-through-prayer": [
@@ -20555,6 +20555,10 @@
         "score": 0.8929
       },
       {
+        "slug": "touching-god-in-prayer",
+        "score": 0.8867
+      },
+      {
         "slug": "the-eucharist-and-love",
         "score": 0.8821
       },
@@ -20569,10 +20573,6 @@
       {
         "slug": "true-and-false-freedom",
         "score": 0.8673
-      },
-      {
-        "slug": "the-power-of-the-beatitudes",
-        "score": 0.8601
       }
     ],
     "where-is-your-heart": [

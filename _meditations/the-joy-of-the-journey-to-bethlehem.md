@@ -2,13 +2,13 @@
 layout: homily
 title: "The Joy of the Journey to Bethlehem"
 description: "\"These things I have spoken to you, so that my joy may be in you, and your joy may be fulfilled\" (John 15:11). We are coming again into a period of..."
-reading_time: 24
+reading_time: 25
 tags: ["Advent & Christmas"]
 prev_slug: the-infinity-of-littleness
 prev_title: "The Infinity of Littleness"
 next_slug: the-king-of-hearts
 next_title: "The King of Hearts"
-related: [{"slug": "the-magnificat", "title": "The Magnificat"}, {"slug": "the-apostolate-of-the-home", "title": "The Apostolate of the Home"}, {"slug": "christ-the-light", "title": "Christ the Light"}, {"slug": "easter-joy", "title": "Easter Joy"}, {"slug": "cheerfulness", "title": "Cheerfulness"}]
+related: [{"slug": "the-magnificat", "title": "The Magnificat"}, {"slug": "christ-the-light", "title": "Christ the Light"}, {"slug": "cheerfulness", "title": "Cheerfulness"}, {"slug": "easter-joy", "title": "Easter Joy"}, {"slug": "the-apostolate-of-the-home", "title": "The Apostolate of the Home"}]
 ---
 
 By Fr. Conor Donnelly
@@ -21,7 +21,7 @@ By Fr. Conor Donnelly
 
 "These things I have spoken to you, so that my joy may be in you, and your joy may be fulfilled" (John 15:11). We are coming again into a period of particular joy as we prepare to accompany the Holy Family on their journey to Bethlehem very shortly.
 
-There were challenges, there were difficulties, and there were all sorts of ups and downs, but there was also a profound joy, a joy that comes from fulfilling the will of God, when we know that everything is in the right place; were doing the right thing. God is with us in all sorts of moments. It's the consequence of our *divine filiation*, of being little children being led along by the hand of God.
+There were challenges, there were difficulties, and there were all sorts of ups and downs, but there was also a profound joy, a joy that comes from fulfilling the will of God, when we know that everything is in the right place; we're doing the right thing. God is with us in all sorts of moments. It's the consequence of our *divine filiation*, of being little children being led along by the hand of God.
 
 The Psalm says, "Delight in the Lord, and he will give you the requests of your heart" (Ps. 37:4).
 
@@ -53,7 +53,7 @@ We find our true joys in the things of God that last to eternity. We're prepared
 
 When the Father was in Kampala and he had to be told by Father Albert that Father Luijino Miungi had passed away, it was just after lunch, the start of the visit. Don Álvaro said when he told those things to the Father, the Father sort of moved away. He said, "No." He didn't want to hear that piece of bad news.
 
-And then they prayed, they said a *Response*, and at the get-together, the Father says, "When we hear these pieces of difficult news, we're sad a little bit, but only for a while, and then very quickly we recover our joy because we accept the will of God, *Fiat voluntas tua. Fiat adimpleatur.* May the most lovable will of God be fulfilled, be exalted above all things."
+And then they prayed, they said a *Response*, and at the get-together, the Father says, "When we hear these pieces of difficult news, we're sad a little bit, but only for a while, and then very quickly we recover our joy because we accept the will of God, *Fiat voluntas tua. Fiat, adimpleatur.* May the most lovable will of God be fulfilled, be exalted above all things."
 
 That helps us to recover our peace and our joy. "Be glad and rejoice, for your reward is very great in heaven, for so they persecuted the prophets that were before you" (Matt. 5:12).
 
@@ -89,7 +89,7 @@ Jesus Urteaga in the *Mundo Christiano* one time told about a certain occasion i
 
 When the student answered, he said, "I'm tired." And our Father said, "My son, I've been going against the grain for the past fifty years."
 
-In spite of that going against the grain or hardship or difficulty or contradiction, we find a reason to smile. *In laetitia, nulla dies sine cruce!* \[In joy, no day without a cross!\] (Josemaría Escrivá, *Christ Is Passing By,* Point 176; *Friends of God*, Point 216).
+In spite of that "going against the grain" or hardship or difficulty or contradiction, we find a reason to smile. *In laetitia, nulla dies sine cruce!* \[In joy, no day without a cross!\] (Josemaría Escrivá, *Christ Is Passing By,* Point 176; *Friends of God*, Point 216).
 
 Ours is a smiling asceticism. And our Father had this infectious joy that he passed on to so many other people.
 
@@ -111,7 +111,7 @@ In *The Forge,* we're told: "With crystal clarity, I saw the formula, the secret
 
 We find that very frequently in the life of Our Lady and St. Joseph. That journey to Bethlehem that we're called to walk along each year---accompanying them---is an opportunity for us to learn those lessons. In spite of their tiredness or their contradictions or leaving things behind, or uncertainty, or the risk, they go forward along this pilgrimage.
 
-John Paul II liked to call the vocation of Our Lady a pilgrimage of faith (John Paul II, *General Audience*, March 21, 2001; Vatican II, *Lumen gentium*, Point 58), and the journey to Bethlehem is like a model, a piece of that pilgrimage of faith, going forward in hope and joy, not getting put off by anything.
+John Paul II liked to call the vocation of Our Lady a "pilgrimage of faith" (John Paul II, *General Audience*, March 21, 2001; Vatican II, *Lumen gentium*, Point 58), and the journey to Bethlehem is like a model, a piece of that pilgrimage of faith, going forward in hope and joy, not getting put off by anything.
 
 "You should make sure," said our Father in *The Forge,* "that wherever you are, there is good humor---that cheerfulness---which is born of an interior life" (J. Escrivá, *The Forge,* Point 151).
 
@@ -119,7 +119,7 @@ Hopefully, nothing can take away that cheerfulness. "Always rejoice in the Lord,
 
 "My children, we should always look on the bright side of things. What seems most overwhelming in life is not really so dark, so unbearable. If you get down to specifics, you will not draw pessimistic conclusions" (John C. Portavella, *The Little Manual for Spiritual Growth*).
 
-Fulton Sheen liked to say, "The greatest joys in life are purchased at the cost of some sacrifice. No one ever enjoys good reading, good music, or good art without a certain amount of \[study and effort. Neither can one enjoy love without a certain amount of\] self-denial.
+Fulton Sheen liked to say, "The greatest joys in life are purchased at the cost of some sacrifice. No one ever enjoys good reading, good music, or good art without a certain amount of self-denial.
 
 "It is not that love by its nature demands suffering, for there is no suffering in Divine Love. But whenever love is imperfect, or whenever a body is associated with a soul, there must be suffering, for such is the cost of love's purification.
 
@@ -127,7 +127,7 @@ Fulton Sheen liked to say, "The greatest joys in life are purchased at the cost 
 
 "The Blessed Virgin passed from one level of love, which was for her Divine Son, to the higher level of love for all whom he would redeem, by willing his Passion and Death at the marriage feast of Cana" (Fulton J. Sheen, *Three to Get Married*).
 
-The Holy Father has given us this document, *The Joy of the Gospel*. He says, "The joy of the Gospel fills the hearts and lives of all who encounter Jesus. ... I wish to encourage the Christian faithful to embark upon a new chapter of evangelization marked by this joy" (Pope Francis, Apostolic Exhortation, *Evangelii gaudium*, Point 1, November 24, 2013).
+The Holy Father has given us this document, *The Joy of the Gospel*. He says, "The joy of the Gospel fills the hearts and lives of all who encounter Jesus. ... I wish to encourage the Christian faithful to embark upon a new chapter of evangelization marked by this joy" (Francis, Apostolic Exhortation, *Evangelii gaudium*, Point 1, November 24, 2013).
 
 People in the world are looking for something. They're looking for things. They're looking for answers---answers to the questions of "Where am I going? Where have I come from? What is my life all about?"
 
@@ -151,7 +151,7 @@ A numerary told me once how they were in hospital for an investigation of a canc
 
 One of them, I think, was a supernumerary. Talking one day, they said, "Do you feel any apprehension, any worry, any difficulty, any anxiety?" And the person said, "No, I'm totally relaxed, totally peaceful."
 
-And he said, "I feel the same way, I have no care in the world. It doesn't matter what's happening with my health. I'm just totally in the hands of God."
+And he said, "I feel exactly the same way, I have no care in the world. It doesn't matter what's happening with my health. I'm just totally in the hands of God."
 
 Joy is the mark and the fruit of our charity. To be with Christ is a source of joy. Hopefully, we find joy in our norms, in our *plan of life*, in our prayer, in our spiritual greeting, in our Rosary, in the time we spend with Our Lord each day, in our Mass. We come there with, maybe, our concerns or worries, to place them on the paten and then to forget about them ourselves. We leave them there.
 
@@ -193,9 +193,9 @@ Joy means reference to others. It means we forget about ourselves. We solve all 
 
 If we're all wound up in ourselves and what we have to do and things that we're not managing to achieve, of course that will lead to a certain lack of joy and seriousness. We get a great joy from serving God, whatever our situation.
 
-When we went to visit Luis de Moya, stuck in a wheelchair for thirty years, he can hardly move his head, he communicated a certain joy. "Our effectiveness," he says, "is mysteriously tied up to our unity to the Father"(Luis de Moya, *Life Is Worth Living*)---our effectiveness, and necessarily also, our joy, because it's a joy of serving, of being useful, of knowing that nothing is ever lost, that my life and whatever aspect it may take is one of incense going up to God in every moment of my being.
+When we went to visit Luis de Moya, stuck in a wheelchair for thirty years, he can hardly move his head, he communicated a certain joy. "Our effectiveness," he says, "is mysteriously tied up to our unity to the Father" (Luis de Moya, *Life Is Worth Living*)---our effectiveness, and necessarily also, our joy, because it's a joy of serving, of being useful, of knowing that nothing is ever lost, that my life and whatever aspect it may take is one of incense going up to God in every moment of my being.
 
-The joy of my self-surrender, when I renew that self-surrender by consulting this or that, or by leaving something I've received on the desk of the director, getting my expense account in on time---so many other ways where we live that joy of our self-surrender in family life---being on time, contributing to the get-togethers, fulfilling our job, looking after our duties and knowing what they are.
+The joy of my self-surrender, when I renew that self-surrender by consulting this or that, or by leaving something I've received on the desk of the director, getting my expense account in on time---so many other ways where we live that joy of our self-surrender---in family life, being on time, contributing to the get-togethers, fulfilling our job, looking after our duties and knowing what they are.
 
 When we live this spirit, Our Lord gives us consolations, the consolations of our life. And our Father had a phrase that he used in talking about the consolations that God would give him---*consolacines que solo tu puedes dar*, consolations that only you can give---profound joy of soul and happiness that this world cannot give.
 
@@ -219,7 +219,11 @@ My heart is at home where it should be in the things of my vocation, in the thin
 
 Lord, may you help me to make a lot of resolutions, to have a lot of joy, because we are with God. As we come to face this period of more intense family life and fraternity, and maybe annual courses and other things, we could try to stir up that joy a little more---a special joy that our Father wants us to have in our family around the time of Christmas and Advent, where we come together a little bit more and, maybe, appreciate the great things we have in the family life that God has given to us.
 
-"Joy has its roots in the shape of a cross," our Father told us (J. Escrivá, *The Forge*, Point 28). *In laetitia, nulla dies sine cruce! Lux in cruce, gaudium in cruce, requies in cruce.* Joy comes from the cross, accepting this particular cross that God has wanted to send us.
+"Joy has its roots in the shape of a cross," our Father told us (J. Escrivá, *The Forge*, Point 28).
+
+*In laetitia, nulla dies sine cruce! (ibid*., *Christ Is Passing By*, Point 176*).*
+
+*Lux in cruce, gaudium in cruce, requies in cruce* (John Paul II, *Homily on the Canonization of St. Josemaría de Balaguer*, Point 4, October 6, 2002). Joy comes from the cross, accepting this particular cross that God has wanted to send us.
 
 There's a lot to be learned from accompanying the Holy Family as they learn about the decree of Caesar Augustus (Luke 2:1). Maybe they talked about it at home and they tried to find out, What should we do? Our Lady is nine months pregnant. Journeys are dangerous.
 
@@ -233,7 +237,7 @@ Our role is to follow them very closely, to learn how to practice this virtue in
 
 Mary, you are empty of self and therefore are "full of grace" (Luke 1:28) and full of joy. Teach me to empty myself, teach me to be humble, not to think myself indispensable, not to think myself important. Teach me real abandonment, teach me to let go of myself in order to cling tightly to you.
 
-Your presence in my life is a cause for gladness and rejoicing. You are the cause of our joy because a mother's presence is always a source of joy and peace. You are "our life, our sweetness, and our hope" (Prayer, *Hail, Holy Queen*).
+Your presence in my life is cause for gladness and rejoicing. You are the cause of our joy because a mother's presence is always a source of joy and peace. You are "our life, our sweetness, and our hope" (Prayer, *Hail, Holy Queen*).
 
 Intercede for us so that we may become joyful bringers of the good news to all souls. "Good tidings of great joy" (Luke 2:10).
 
