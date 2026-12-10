@@ -8,7 +8,7 @@ prev_slug: the-imagination-and-interior-mortification
 prev_title: "The Imagination and Interior Mortification"
 next_slug: the-immaculate-conception-dec-8
 next_title: "The Immaculate Conception (Dec. 8)"
-related: [{"slug": "the-immaculate-conception-dec-8", "title": "The Immaculate Conception (Dec. 8)"}, {"slug": "the-nativity-of-our-lady", "title": "The Nativity of Our Lady"}, {"slug": "prince-of-peace", "title": "Prince of Peace"}, {"slug": "the-magnificat", "title": "The Magnificat"}, {"slug": "purity-of-the-heart", "title": "Purity of the Heart"}]
+related: [{"slug": "the-immaculate-conception-dec-8", "title": "The Immaculate Conception (Dec. 8)"}, {"slug": "the-nativity-of-our-lady", "title": "The Nativity of Our Lady"}, {"slug": "purity-of-the-heart", "title": "Purity of the Heart"}, {"slug": "prince-of-peace", "title": "Prince of Peace"}, {"slug": "the-magnificat", "title": "The Magnificat"}]
 ---
 
 By Fr. Conor Donnelly

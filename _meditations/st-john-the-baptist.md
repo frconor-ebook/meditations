@@ -8,7 +8,7 @@ prev_slug: st-john-paul-ii
 prev_title: "St. John Paul II"
 next_slug: st-josemaria-escriva-feast-june-26th
 next_title: "St. Josemar\u00eda Escriv\u00e1 (Feast, June 26th)"
-related: [{"slug": "reading-the-signs", "title": "Reading the Signs"}, {"slug": "st-andrew", "title": "St. Andrew"}, {"slug": "the-birth-of-st-john-the-baptist", "title": "The Birth of St. John the Baptist"}, {"slug": "preparing-to-receive-jesus", "title": "Preparing to Receive Jesus"}, {"slug": "purity-of-the-heart", "title": "Purity of the Heart"}]
+related: [{"slug": "reading-the-signs", "title": "Reading the Signs"}, {"slug": "st-andrew", "title": "St. Andrew"}, {"slug": "the-birth-of-st-john-the-baptist", "title": "The Birth of St. John the Baptist"}, {"slug": "purity-of-the-heart", "title": "Purity of the Heart"}, {"slug": "preparing-to-receive-jesus", "title": "Preparing to Receive Jesus"}]
 ---
 
 By Fr. Conor Donnelly

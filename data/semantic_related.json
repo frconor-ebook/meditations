@@ -201,12 +201,12 @@
         "score": 0.8993
       },
       {
-        "slug": "preparing-to-receive-jesus",
-        "score": 0.8984
+        "slug": "purity-of-the-heart",
+        "score": 0.8991
       },
       {
-        "slug": "st-john-the-baptist",
-        "score": 0.8969
+        "slug": "preparing-to-receive-jesus",
+        "score": 0.8984
       }
     ],
     "afterwards-you-will-understand": [
@@ -763,10 +763,6 @@
         "score": 0.8921
       },
       {
-        "slug": "purity-of-the-heart",
-        "score": 0.8917
-      },
-      {
         "slug": "rectitude-of-intention",
         "score": 0.8916
       },
@@ -781,6 +777,10 @@
       {
         "slug": "salt-and-light",
         "score": 0.89
+      },
+      {
+        "slug": "purity-of-the-heart",
+        "score": 0.8898
       },
       {
         "slug": "the-parable-of-the-weeds",
@@ -2897,12 +2897,12 @@
     ],
     "examination-of-conscience": [
       {
-        "slug": "reading-the-signs",
-        "score": 0.9259
+        "slug": "purity-of-the-heart",
+        "score": 0.9272
       },
       {
-        "slug": "purity-of-the-heart",
-        "score": 0.9251
+        "slug": "reading-the-signs",
+        "score": 0.9259
       },
       {
         "slug": "preparing-to-receive-jesus",
@@ -3997,6 +3997,10 @@
         "score": 0.9097
       },
       {
+        "slug": "purity-of-the-heart",
+        "score": 0.9089
+      },
+      {
         "slug": "the-truth-will-make-you-free",
         "score": 0.9086
       },
@@ -4007,10 +4011,6 @@
       {
         "slug": "waiting-for-the-lord",
         "score": 0.9078
-      },
-      {
-        "slug": "purity-of-the-heart",
-        "score": 0.9075
       },
       {
         "slug": "heaven-and-vigilance",
@@ -4099,6 +4099,10 @@
         "score": 0.9146
       },
       {
+        "slug": "purity-of-the-heart",
+        "score": 0.9113
+      },
+      {
         "slug": "st-monica",
         "score": 0.9112
       },
@@ -4113,10 +4117,6 @@
       {
         "slug": "life-of-childhood",
         "score": 0.9093
-      },
-      {
-        "slug": "purity-of-the-heart",
-        "score": 0.9091
       }
     ],
     "hearts-on-fire": [
@@ -4296,7 +4296,7 @@
       },
       {
         "slug": "purity-of-the-heart",
-        "score": 0.94
+        "score": 0.9386
       },
       {
         "slug": "guarding-our-sight",
@@ -8758,7 +8758,7 @@
       },
       {
         "slug": "purity-of-the-heart",
-        "score": 0.9138
+        "score": 0.9154
       },
       {
         "slug": "cheerfulness",
@@ -8920,7 +8920,7 @@
       },
       {
         "slug": "purity-of-the-heart",
-        "score": 0.922
+        "score": 0.9236
       },
       {
         "slug": "st-john-the-baptist",
@@ -8978,7 +8978,7 @@
       },
       {
         "slug": "purity-of-the-heart",
-        "score": 0.8952
+        "score": 0.8955
       }
     ],
     "prince-of-peace": [
@@ -9120,35 +9120,35 @@
     "purity-of-the-heart": [
       {
         "slug": "holy-purity",
-        "score": 0.94
+        "score": 0.9386
       },
       {
         "slug": "examination-of-conscience",
-        "score": 0.9251
+        "score": 0.9272
       },
       {
         "slug": "preparing-to-receive-jesus",
-        "score": 0.922
+        "score": 0.9236
       },
       {
         "slug": "st-nicholas-of-bari",
-        "score": 0.9202
+        "score": 0.9213
       },
       {
         "slug": "st-john-the-baptist",
-        "score": 0.9179
+        "score": 0.92
       },
       {
         "slug": "the-immaculate-conception-dec-8",
-        "score": 0.9152
+        "score": 0.9167
       },
       {
         "slug": "poverty-and-detachment",
-        "score": 0.9138
+        "score": 0.9154
       },
       {
-        "slug": "the-feast-of-the-holy-innocents-2025",
-        "score": 0.912
+        "slug": "reading-the-signs",
+        "score": 0.9144
       }
     ],
     "raise-the-world": [
@@ -9211,12 +9211,12 @@
         "score": 0.9061
       },
       {
-        "slug": "on-hope",
-        "score": 0.9053
+        "slug": "purity-of-the-heart",
+        "score": 0.9056
       },
       {
-        "slug": "the-parable-of-the-rich-young-man",
-        "score": 0.9046
+        "slug": "on-hope",
+        "score": 0.9053
       }
     ],
     "reading-the-signs": [
@@ -9241,12 +9241,12 @@
         "score": 0.9153
       },
       {
-        "slug": "preparing-to-receive-jesus",
-        "score": 0.9129
+        "slug": "purity-of-the-heart",
+        "score": 0.9144
       },
       {
-        "slug": "purity-of-the-heart",
-        "score": 0.9113
+        "slug": "preparing-to-receive-jesus",
+        "score": 0.9129
       },
       {
         "slug": "the-last-day-of-the-liturgical-year-vigilance",
@@ -9747,12 +9747,12 @@
         "score": 0.8413
       },
       {
-        "slug": "purity-of-the-heart",
-        "score": 0.8346
-      },
-      {
         "slug": "the-adoration-of-the-kings",
         "score": 0.8339
+      },
+      {
+        "slug": "purity-of-the-heart",
+        "score": 0.8326
       },
       {
         "slug": "finding-jesus",
@@ -10967,12 +10967,12 @@
         "score": 0.9214
       },
       {
-        "slug": "preparing-to-receive-jesus",
-        "score": 0.918
+        "slug": "purity-of-the-heart",
+        "score": 0.92
       },
       {
-        "slug": "purity-of-the-heart",
-        "score": 0.9179
+        "slug": "preparing-to-receive-jesus",
+        "score": 0.918
       },
       {
         "slug": "examination-of-conscience",
@@ -11538,7 +11538,7 @@
       },
       {
         "slug": "purity-of-the-heart",
-        "score": 0.9202
+        "score": 0.9213
       },
       {
         "slug": "preparing-to-receive-jesus",
@@ -11864,7 +11864,7 @@
       },
       {
         "slug": "purity-of-the-heart",
-        "score": 0.8916
+        "score": 0.891
       },
       {
         "slug": "the-sanctification-of-calumnies",
@@ -13462,7 +13462,7 @@
       },
       {
         "slug": "purity-of-the-heart",
-        "score": 0.8776
+        "score": 0.8777
       },
       {
         "slug": "the-magnificat",
@@ -13624,7 +13624,7 @@
       },
       {
         "slug": "purity-of-the-heart",
-        "score": 0.9042
+        "score": 0.9044
       },
       {
         "slug": "the-truth-will-make-you-free",
@@ -14546,7 +14546,7 @@
       },
       {
         "slug": "purity-of-the-heart",
-        "score": 0.8895
+        "score": 0.8894
       },
       {
         "slug": "the-solemnity-of-all-saints-2026",
@@ -14870,7 +14870,7 @@
       },
       {
         "slug": "purity-of-the-heart",
-        "score": 0.912
+        "score": 0.9124
       },
       {
         "slug": "christmas-day-2025",
@@ -16174,7 +16174,7 @@
       },
       {
         "slug": "purity-of-the-heart",
-        "score": 0.8964
+        "score": 0.8969
       },
       {
         "slug": "the-last-day-of-the-liturgical-year-vigilance",
@@ -16199,16 +16199,16 @@
         "score": 0.9164
       },
       {
+        "slug": "purity-of-the-heart",
+        "score": 0.9121
+      },
+      {
         "slug": "prince-of-peace",
         "score": 0.9114
       },
       {
         "slug": "the-magnificat",
         "score": 0.9105
-      },
-      {
-        "slug": "purity-of-the-heart",
-        "score": 0.9095
       },
       {
         "slug": "preparing-to-receive-jesus",
@@ -16230,7 +16230,7 @@
       },
       {
         "slug": "purity-of-the-heart",
-        "score": 0.9152
+        "score": 0.9167
       },
       {
         "slug": "the-magnificat",
@@ -18184,7 +18184,7 @@
       },
       {
         "slug": "purity-of-the-heart",
-        "score": 0.899
+        "score": 0.8988
       },
       {
         "slug": "the-immaculate-conception",
@@ -20518,7 +20518,7 @@
       },
       {
         "slug": "purity-of-the-heart",
-        "score": 0.9098
+        "score": 0.9114
       },
       {
         "slug": "examination-of-conscience",

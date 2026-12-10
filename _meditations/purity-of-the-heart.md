@@ -73,7 +73,7 @@ Cleanliness of the heart is a prerequisite for an effective apostolate, because 
 
 They can get very excited about worldly things, material things, sporting things. But among all the aims of our lives, there's only one which is truly necessary.
 
-That's why the Mystery of the Incarnation, as it comes around again every year, is a great opportunity for us to focus on what is really important, and to remind ourselves that the thing that is truly necessary is to reach the goal which God has set for us: to attain to heaven by living our own individual Christian vocation to the full, in the place where God has placed us.
+That's why the mystery of the Incarnation, as it comes around again every year, is a great opportunity for us to focus on what is really important, and to remind ourselves that the thing that is truly necessary is to reach the goal which God has set for us: to attain to heaven by living our own individual Christian vocation to the full, in the place where God has placed us.
 
 In order to achieve that, we have to be ready to lose everything else, to clear away anything that would obstruct our way.
 
@@ -85,7 +85,7 @@ The virtue of purity of heart is like having wings, wings that help us to fly ve
 
 We have to keep ourselves in good shape, be aware of the things that can cause problems, take care of those wings.
 
-I saw a photograph of a KLM jumbo jet one time being transported along the canals of Amsterdam. It was an unusual photograph to see this huge jumbo in the middle of a housing estate. It was able to be like that because they had cut off the wings. It was being decommissioned. It had finished its hours of flying, and it was being transported to become a restaurant.
+I saw a photograph of a KLM jumbo jet one time being transported through the canals of Amsterdam. It was an unusual photograph to see this huge jumbo in the middle of a housing estate. It was able to be like that because they had cut off the wings. It was being decommissioned. It had finished its hours of flying, and it was being transported to become a restaurant.
 
 But there was something a little bit sad about the picture, because you had this huge jumbo jet that had flown thousands of people all over the world, thousands of miles, and now it wasn't going to fly anymore. That's a machine that's been created to fly.
 
@@ -111,7 +111,7 @@ Very often they may not be anything of any great importance, but mere whims, or 
 
 St. Augustine says, "Observe how the sea comes in through any leaky places in the hull, and little by little fills the hold of the boat. Unless it is expelled, the ship goes down. ... Imitate the sailors: their hands never rest until they have bailed her out thoroughly; let yours never rest from doing good.
 
-"In spite of everything, however, the bottom of the ship will fill with water again, because the weak points of our human nature are always there; and you will have to man the pumps again" (St. Augustine, *Sermon 16*).
+"In spite of everything, however, the bottom of the ship will fill with water again, because the weak points of our human nature are always there; and you will have to man the pumps again" (Augustine, *Sermon 16*).
 
 This is one of the reasons given for frequent Confession. The Church has always recommended frequent Confession every week or every two weeks, in order to bail out all the little things, all the garbage that may have seeped in, all the muck that can be there, so as we work in a constant way of keeping the ship afloat.
 
@@ -135,7 +135,7 @@ We're told that the pure of heart shall see God. "Blessed are the clean of heart
 
 But how wonderful that is, that young people and old people and not-so-young people can see God in the things that happen in this life, in the things that happen to them, the ups and downs of life, the successes, the failures, the catastrophes, the tragedies, the things that work out and things that don't. It's a wonderful thing to be able to see God.
 
-St. Leo the Great says, "'The pure in heart shall see God' (Matt. 5:8). It is with good reason that the beatitude of seeing God is promised to the pure in heart. A life that is defiled can never contemplate the splendor of true Light, because the very same thing which is the joy of pure souls will be the punishment of those that are defiled" (St. Leo the Great, *Sermon 95, On the Beatitudes*).
+St. Leo the Great says, "'The pure in heart shall see God' (Matt. 5:8). It is with good reason that the beatitude of seeing God is promised to the pure in heart. A life that is defiled can never contemplate the splendor of true Light, because the very same thing which is the joy of pure souls will be the punishment of those that are defiled" (Leo the Great, *Sermon 95, On the Beatitudes*).
 
 If our hearts are pure, they will know how to recognize Christ in the intimacy of silent prayer.
 
