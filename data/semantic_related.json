@@ -1707,36 +1707,36 @@
     ],
     "come-lord-jesus": [
       {
-        "slug": "in-expectation-of-our-lord",
-        "score": 0.9487
-      },
-      {
-        "slug": "waiting-for-jesus",
-        "score": 0.9218
-      },
-      {
-        "slug": "christmas",
-        "score": 0.9196
-      },
-      {
         "slug": "watchfulness",
-        "score": 0.9089
+        "score": 0.9389
       },
       {
-        "slug": "the-annunciation-advent",
-        "score": 0.906
+        "slug": "the-imagination-and-interior-mortification",
+        "score": 0.8933
       },
       {
-        "slug": "the-shepherds-and-peace",
-        "score": 0.9043
+        "slug": "spiritual-childhood",
+        "score": 0.8802
       },
       {
-        "slug": "st-john",
-        "score": 0.9031
+        "slug": "the-infinite-love-of-god",
+        "score": 0.8794
       },
       {
-        "slug": "the-light-streaming-from-bethlehem",
-        "score": 0.9027
+        "slug": "do-not-be-afraid",
+        "score": 0.8792
+      },
+      {
+        "slug": "with-the-readiness-of-lovevigilance",
+        "score": 0.8769
+      },
+      {
+        "slug": "waiting-for-the-lord",
+        "score": 0.8767
+      },
+      {
+        "slug": "our-sins-our-confession",
+        "score": 0.873
       }
     ],
     "conjugal-love": [
@@ -4699,10 +4699,6 @@
     ],
     "in-expectation-of-our-lord": [
       {
-        "slug": "come-lord-jesus",
-        "score": 0.9487
-      },
-      {
         "slug": "the-annunciation-advent",
         "score": 0.9329
       },
@@ -4729,6 +4725,10 @@
       {
         "slug": "the-last-day-of-the-year-dec-31",
         "score": 0.9184
+      },
+      {
+        "slug": "patience-in-adversity",
+        "score": 0.9179
       }
     ],
     "in-the-heart-of-joseph-and-mary": [
@@ -14945,6 +14945,10 @@
         "score": 0.8748
       },
       {
+        "slug": "come-lord-jesus",
+        "score": 0.8726
+      },
+      {
         "slug": "where-is-your-heart",
         "score": 0.8684
       },
@@ -14959,10 +14963,6 @@
       {
         "slug": "salt-that-has-lost-its-savor",
         "score": 0.8636
-      },
-      {
-        "slug": "finding-jesus",
-        "score": 0.8625
       }
     ],
     "the-first-disciples": [
@@ -16181,12 +16181,12 @@
         "score": 0.8933
       },
       {
-        "slug": "examination-of-conscience",
-        "score": 0.8931
+        "slug": "come-lord-jesus",
+        "score": 0.8933
       },
       {
-        "slug": "imagination-the-madwoman",
-        "score": 0.89
+        "slug": "examination-of-conscience",
+        "score": 0.8931
       }
     ],
     "the-immaculate-conception": [
@@ -20509,6 +20509,10 @@
     ],
     "watchfulness": [
       {
+        "slug": "come-lord-jesus",
+        "score": 0.9389
+      },
+      {
         "slug": "the-imagination-and-interior-mortification",
         "score": 0.9283
       },
@@ -20523,10 +20527,6 @@
       {
         "slug": "examination-of-conscience",
         "score": 0.9095
-      },
-      {
-        "slug": "come-lord-jesus",
-        "score": 0.9089
       },
       {
         "slug": "with-the-readiness-of-lovevigilance",
