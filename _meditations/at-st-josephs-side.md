@@ -27,9 +27,9 @@ Among the Hebrews, we have the added circumstance of belonging to the chosen peo
 
 Joseph, like Mary, was "of the house and family of David" (Luke 2:4), of whom would be born the Messiah, according to God's promise.
 
-In the Book of Samuel, we are told, "When your days are fulfilled, and you lie down with your fathers, I will raise up your offspring after you, who shall come forth from your body, and I shall establish his kingdom. He shall build a house for my name, and I will establish the throne of his kingdom forever" (2 Sam. 7:12-13).
+In the Book of Samuel we are told, "When your days are fulfilled, and you lie down with your fathers, I will raise up your offspring after you, who shall come forth from your body, and I shall establish his kingdom. He shall build a house for my name, and I will establish the throne of his kingdom forever" (2 Sam. 7:12-13).
 
-St. Ambrose comments that Jesus, who was a descendant of David through Mary, was registered in the royal house through Joseph, "since he who came into the world ought to be registered according to the custom of the world" (St. Ambrose, *Commentary on the Gospel of St. Luke)*.
+St. Ambrose comments that Jesus, who was a descendant of David through Mary, was registered in the royal house through Joseph, "since he who came into the world ought to be registered according to the custom of the world" (Ambrose, *Commentary on the Gospel of St. Luke)*.
 
 It would be Joseph's responsibility to name the Word Incarnate, in accordance with the instructions given him by the angel: "You shall call his name Jesus" (Matt. 1:21).
 
@@ -49,11 +49,11 @@ So, at Joseph's side, we can learn a lot about fidelity to our calling, the spec
 
 The worldly mission of Joseph was to head the Holy Family. His whole glory and happiness lay in his knowing how to understand what God wanted of him and in his having faithfully carried it out to the end.
 
-Today in our prayer, let us contemplate Joseph at the side of the Blessed Virgin, who is with child and soon to give birth to her only begotten Son. Let us resolve to spend the time of Christmas at St. Joseph's side, a place as unnoticed as it is privileged.
+Today in our prayer let us contemplate Joseph at the side of the Blessed Virgin, who is with child and soon to give birth to her only begotten Son. Let us resolve to spend the time of Christmas at St. Joseph's side, a place as unnoticed as it is privileged.
 
 In his Commentary on the Holy Rosary, St. Josemaría says, "How good Joseph is! He treats me like a son. He even forgives me if I take the Child in my arms and spend hour after hour saying loving things to him!" (Josemaría Escrivá, *The Holy Rosary*, Third Joyful Mystery).
 
-St. Augustine says that Joseph "not only claims the name of father, but he has a greater claim to it than any other" (St. Augustine, *Sermon 51,26*).
+St. Augustine says that Joseph "not only claims the name of father, but he has a greater claim to it than any other" (Augustine, *Sermon 51,26*).
 
 "How was he a father?" he says. "All the more effectively, the more chaste the paternity. Some thought that he was the father of Our Lord Jesus Christ in the same way as other fathers, who beget sons of the flesh and do not receive them only as the fruit of a spiritual love. This is why St. Luke says: 'he was thought to be the father of Jesus' (Luke 3:23). Why only thought to be? Because thought and human judgment refer to what is usual among men. And Our Lord was not born of Joseph's seed. Yet of the piety and love of Joseph a son---who was the Son of God---was born to him of the Virgin Mary" (*ibid*.).
 
@@ -67,7 +67,7 @@ What kind of relationship would Joseph have had with Jesus? "Joseph loved Jesus 
 
 "So the neighbors in Nazareth would call Jesus both *faber* and *fabri filiu*s: the craftsman and the son of the craftsman (Mark 6:3; Matt. 13:55). Jesus worked in Joseph's workshop and by Joseph's side. What sort of a man must Joseph have been, and how must grace have been active in him, that he was able to carry out the task of bringing up the Son of God!" (J. Escrivá, *Christ Is Passing By*, Point 55).
 
-At Joseph's side, we can learn to look a little closer at the souls that God has entrusted to us---our children---to examine our conscience and see how we are fulfilling our role in transmitting virtue, in forming children along the pathway that God has called them, so that they can respond to their Christian vocation, their professional vocation, maybe, their marriage vocation, in the way that God wants, so that we keep that goal of our marriage and of our family ever present before our mind and in our prayer.
+At Joseph's side, we can learn to look a little closer at the souls that God has entrusted to us---our children---to examine our conscience and see how we are fulfilling our role in transmitting virtue, in forming children along the pathway that God has called them, so that they can respond to their Christian vocation, their professional vocation, maybe their marriage vocation, in the way that God wants, so that we keep that goal of our marriage and of our family ever present before our mind and in our prayer.
 
 As we move towards Bethlehem, it's a great moment to consider our mission in relation to the mission of St. Joseph.
 
@@ -93,7 +93,9 @@ As parents, we can make resolutions to serve in a deeper way, to create that fam
 
 First and foremost, we have to try and live like great human beings, so that our children see what that means. We go to Joseph so that he can teach us to live side by side with Jesus and Mary.
 
-In a homily that he gave at Midnight Mass one time in 1978, John Paul II said, "Weariness fills men's hearts and makes them sleep, as the shepherds slept nearby in the fields of Bethlehem. What happened in that stable, in that cavern of rock, has a dimension of profound intimacy. It is something that only happens between a Mother and a child about to be born. No one else is present. Even Joseph, the carpenter of Nazareth, remains outside as a silent witness. She alone is fully aware of her Motherhood. And only she sees the Child's face when he utters his first cry. The birth of Christ is, before all else, her mystery, her great day. It is the Mother's festival" (John Paul II, *Homily*, Dec. 24, 1978).
+In a homily that he gave at Midnight Mass one time in 1978, John Paul II said, "Weariness fills men's hearts and makes them sleep, as the shepherds slept nearby in the fields of Bethlehem. What happened in that stable, in that cavern of rock, has a dimension of profound intimacy.
+
+"It is something that only happens between a Mother and a child about to be born. No one else is present. Even Joseph, the carpenter of Nazareth, remains outside as a silent witness. She alone is fully aware of her Motherhood. And only she sees the Child's face when he utters his first cry. The birth of Christ is, before all else, her mystery, her great day. It is the Mother's festival" (John Paul II, *Homily*, Dec. 24, 1978).
 
 And only she truly grasped the meaning of this mystery of Christ's birth and the Redemption. Between Mary and Jesus, there exists an absolutely unique and special relationship shared by no one else---not even Joseph by himself, who, in the Pope's words, is only "a silent witness."
 
@@ -101,9 +103,9 @@ Joseph, full of admiration, unspeaking and respectful, contemplates the Child an
 
 Nevertheless, the mystery which Joseph contemplated imposed on him certain limits which he would never cross.
 
-One writer says that with Mary, it is different "because the great event concerned, above all else, the Mother and her Son. Joseph was to participate shortly afterwards, when the profound and mysterious relationship had already been established between Jesus and His Mother. Initially, Joseph's participation in the mystery had come about through the knowledge given him by the angel's revelation of the mission he was to carry out for these two exceptional people" (Federico Suarez, *Joseph of Nazareth*).
+One writer says that with Mary, it is different "because the great event concerned, above all else, the Mother and her Son. Joseph was to participate shortly afterwards, when the profound and mysterious relationship had already been established between Jesus and his Mother. Initially, Joseph's participation in the mystery had come about through the knowledge given him by the angel's revelation of the mission he was to carry out for these two exceptional people" (Federico Suarez, *Joseph of Nazareth*).
 
-St. Joseph was present later when the shepherds arrived. That same writer says, "He saw them approach the stable, timid and curious, to see for themselves the 'babe wrapped in swaddling clothes'" (Luke 2:12).
+St. Joseph was present later when the shepherds arrived. That same writer says, "He saw them approach the stable, timid and curious, to see for themselves the 'babe wrapped in swaddling clothes' (Luke 2:12).
 
 "He heard them explain to Mary about the apparition of the heavenly messenger who had told them about the birth of the Savior in Bethlehem, and about the sign by which they would recognize him, describing how a multitude of angels had gathered with this first herald envoy, glorifying God and promising peace on earth to men of goodwill.
 
@@ -117,7 +119,7 @@ How important it is to try and have a crib in our home where we bring small chil
 
 John Paul II liked to say that we go "to the great spiritual mysteries through physical signs and symbols" (John Paul II, *Theology of the Body: Human Love in the Divine Plan*; *Catechism of the Catholic Church*, Point 1146). The figures of the crib are important signs and symbols.
 
-From the very start, St. Joseph grasped the fact that his whole reason for living was this Child, precisely because He was a Child, and as such, in need of help and protection, as Mary was too, for God Himself had commissioned him to take her into his home and to give her protection.
+From the very start St. Joseph grasped the fact that his whole reason for living was this Child, precisely because He was a Child, and as such, in need of help and protection, as Mary was too, for God Himself had commissioned him to take her into his home and to give her protection.
 
 Every father can contemplate his marriage vocation as a husband, as a father, in looking at Joseph, and perhaps go deeper in that specific vocation that God has given him, aware of the graces that God has given him in each different situation---of how he has to try and be, as St. Paul says, "all things to all men" (1 Cor. 9:22)---all things to each child at different stages of their development, sometimes communicating, sometimes being silent, sometimes giving heroic examples of virtue, so that the child learns what it means to be a great human being.
 
@@ -129,25 +131,27 @@ That's why the Church has always paid him great tribute and been fervent in his 
 
 St. Teresa of Ávila \[St. Josemaría\] called him "the Master of the interior life" (J. Escrivá, *The Forge*, Point 554). How appropriate during these hours and days that we go a little closer to that Master. Take him by the hand. Ask him to lead us through these days to see things that we haven't seen before. He's "our father and lord" (*ibid*., Point 553). He'll have things to point out to us. We can ask the Holy Patriarch for many things.
 
-Pope Benedict on one occasion said, "In these last days of Advent, the liturgy invites us to contemplate in a special way the Virgin Mary and St. Joseph, who lived with unique intensity a time of waiting and preparation for the birth of Jesus.
+Pope Benedict on one occasion said, "In these last days of Advent, the liturgy invites us to contemplate in a special way the Virgin Mary and St. Joseph, who lived with unique intensity the time of waiting and preparation for the birth of Jesus.
 
 "Today I want to direct our gaze towards the figure of St. Joseph. One who gives the most importance to the adoptive father of Jesus is the Evangelist Matthew, emphasizing that thanks to him, the child was legally introduced into the lineage of David, fulfilling the Scriptures in which the Messiah was prophesied as the 'Son of David.'
 
-"But the role of Joseph could not be reduced to this legal aspect. He was the model of a righteous man, a 'just' man (Matt. 1:19) who, in perfect harmony with his spouse, welcomed the Son of God-made man and watched over his human growth.
+"But," he says, "the role of Joseph could not be reduced to this legal aspect. He was the model of a righteous man, a 'just' man (Matt. 1:19) who, in perfect harmony with his spouse, welcomed the Son of God-made man and watched over his human growth.
 
-"Hence, during these days that precede Christmas, it's particularly fitting to establish a kind of spiritual dialogue with St. Joseph, so that he helps us live to the fullest this mystery of faith" (Pope Benedict XVI, *Angelus*, Dec. 18, 2005).
+"Hence, during these days that precede Christmas, it's particularly fitting to establish a kind of spiritual dialogue with St. Joseph, so that he helps us live to the fullest this mystery of faith" (Benedict XVI, *Angelus*, Dec. 18, 2005).
 
 John Paul II left a wonderful meditation dedicated to St. Joseph. It's called *Redemptoris Custos* ("The Custodian of the Redeemer"). It's on the Internet---very useful reading during these days.
 
-In that document, "among the many aspects that he emphasized, he dedicates a particular importance to the silence of St. Joseph. His silence is permeated with the contemplation of the mystery of God, in an attitude of total availability to the divine will." (*ibid*.).
+In that document, "among the many aspects that he emphasized, he dedicates a particular importance to the silence of St. Joseph. His silence is permeated with the contemplation of the mystery of God, in an attitude of total availability to the divine will" (*ibid*.).
 
 Go here. Go there. Do this. Do that. St. Joseph, help us to have that same spirit of availability, during these days, to do whatever is necessary to be available in the home, to give that example.
 
-He says, "The silence of St. Joseph does not demonstrate an empty interior, but rather the fullness of faith that he carries in his heart and that guides each of his thoughts and actions. A silence through which Joseph, together with Mary, guard the word of God, known through Scripture comparing it continually to the events of the life of Jesus; a silence interwoven with constant prayer, a prayer of blessing of the Lord, of adoration of his holy will and a boundless confidence in his providence."
+He says, "The silence of St. Joseph does not demonstrate an empty interior, but rather the fullness of faith that he carries in his heart and that guides each of his thoughts and actions.
+
+"A silence through which Joseph, together with Mary, guard the word of God, known through Scripture comparing it continually to the events of the life of Jesus; a silence interwoven with constant prayer, a prayer of blessing of the Lord, of adoration of his holy will and a boundless confidence in his providence."
 
 "It's not exaggerated," he says, "to say that Jesus will learn---on a human level---precisely from father Joseph, this intense interior life, which is the condition of authentic righteousness, the 'interior righteousness,' which one day he will teach to his disciples.
 
-"We could allow ourselves these days to be infected by the silence of Joseph. We live in a world that may often be a bit too noisy, not as favorable to recollection as it might be, to listening to the voice of God. As we prepare for Christmas, we can try to cultivate that interior recollection for us to receive and keep the Christ Child in our lives" (*ibid*.).
+"We could allow ourselves these days to be infected by the silence of Joseph. We live in a world that may often be a bit too noisy, not as favorable to recollection as it might be, to listening to the voice of God. As we prepare for Christmas, we can try to cultivate that interior recollection for us to receive and keep the Christ Child in our lives" (*cf*. *ibid*.).
 
 We keep looking at Joseph. He has so many things to tell us---a model of all the virtues. All the time, the journey to Bethlehem is moving on. It's a dynamic thing; it's changing all the time. And this just man\...with his initiative, his responsibility, his fortitude, is solving all the problems. He's foreseeing them.
 
@@ -157,9 +161,9 @@ We're told in *The Forge,* "There are many good reasons to honor St. Joseph, and
 
 "And he respected---he loved!---God's freedom. God made his choice: not only his choice of Our Lady the Virgin as his Mother, but also his choice of St. Joseph as the husband of Mary" (J. Escrivá, *The Forge*, Point 552).
 
-St, Joseph, may you pray for all of our loved ones, for all those around us who need our help. We also need your help.
+St. Joseph, may you pray for all of our loved ones, for all those around us who need our help. We also need your help.
 
-We know that the Holy Patriarch, together with Our Lady, will always hear our prayers. Today we can ask him to make us simple of heart, so that we will know how to show our love for the Child Jesus, just as he did.
+We know that the Holy Patriarch, together with Our Lady, will always hear our prayers. Today we can ask him to make us simple of heart so that we will know how to show our love for the Child Jesus, just as he did.
 
 *I thank you, my God, for the good resolutions, affections, and inspirations that you have communicated to me during this meditation. I ask your help to put them into practice. My Immaculate Mother, Saint Joseph, my father and lord, my guardian angel, intercede for me.*
 
