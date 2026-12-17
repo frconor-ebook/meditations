@@ -8,7 +8,7 @@ prev_slug: forgiveness
 prev_title: "Forgiveness"
 next_slug: forming-saints-in-the-domestic-church-easter
 next_title: "Forming Saints in the Domestic Church (Easter)"
-related: [{"slug": "the-faith-of-abraham", "title": "The Faith of Abraham"}, {"slug": "the-beatitudes", "title": "The Beatitudes"}, {"slug": "preparing-for-retreat", "title": "Preparing for Retreat"}, {"slug": "the-apostolate-of-the-home", "title": "The Apostolate of the Home"}, {"slug": "forming-saints-in-the-domestic-church-the-cross", "title": "Forming Saints in the Domestic Church (The Cross)"}]
+related: [{"slug": "the-faith-of-abraham", "title": "The Faith of Abraham"}, {"slug": "the-beatitudes", "title": "The Beatitudes"}, {"slug": "preparing-for-retreat", "title": "Preparing for Retreat"}, {"slug": "forming-saints-in-the-domestic-church-the-cross", "title": "Forming Saints in the Domestic Church (The Cross)"}, {"slug": "the-apostolate-of-the-home", "title": "The Apostolate of the Home"}]
 ---
 
 By Fr. Conor Donnelly

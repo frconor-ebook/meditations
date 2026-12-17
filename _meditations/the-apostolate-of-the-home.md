@@ -171,7 +171,7 @@ With our calling, God gives us all the grace that's necessary to carry out our m
 
 John Paul II liked to say, "The future of humanity passes through the family" (*cf*. John Paul II, Apostolic Exhortation, *Familiaris consortio*, Point 86, November 22, 1981).
 
-The family is the school of the soul, the school of virtue (*cf*. *ibid*., Point 42 and *Address*, October 28, 1979; *Catechism of the Catholic Church*, Point 1666), the school of love, "the sanctuary of life" (John Paul II, Encyclical, Encyclical, *Centesimus annus,*May 1, 1991). We have to promote a "culture of life" (*ibid*., Encyclical, *Evangelium vitae*, Points 77, 95, March 25, 1995).
+The family is the school of the soul, the school of virtue (*cf*. *ibid*., Point 42 and *Address*, October 28, 1979; *Catechism of the Catholic Church*, Point 1666), the school of love, "the sanctuary of life" (John Paul II, Encyclical, *Centesimus annus,*May 1, 1991). We have to promote a "culture of life" (*ibid*., Encyclical, *Evangelium vitae*, Points 77, 95, March 25, 1995).
 
 First and foremost, we have to try and live all these things in the particular home that God has given to us, cooperating generously in the plans of God, sacrificing ourselves, realizing that everyone has a heart.
 
@@ -219,7 +219,7 @@ But we have the answers. We have the solutions. God is with us. We know the way 
 
 The spirit of Opus Dei is a great motor for the future and all the family formation that we need.
 
-We can ask Our Lady, Queen of the Family, Queen of our home, that she might help us to be more effective in this business of this particular apostolate that God has given us to do, and that we might use these particular days and hours very effectively to be a greater motor in that whole apostolate.
+We can ask Our Lady, Queen of the family, Queen of our home, that she might help us to be more effective in this business of this particular apostolate that God has given us to do, and that we might use these particular days and hours very effectively to be a greater motor in that whole apostolate.
 
 *I thank you, my God, for the good resolutions, affections, and inspirations that you have communicated to me during this meditation. I ask your help to put them into practice. My Immaculate Mother, Saint Joseph, my father and lord, my guardian angel, intercede for me.*
 
