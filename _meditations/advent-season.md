@@ -8,7 +8,7 @@ prev_slug: abandonment
 prev_title: "Abandonment"
 next_slug: afterwards-you-will-understand
 next_title: "Afterwards You Will Understand"
-related: [{"slug": "the-joy-of-the-journey-to-bethlehem", "title": "The Joy of the Journey to Bethlehem"}, {"slug": "the-beauty-of-the-manger", "title": "The Beauty of the Manger"}, {"slug": "the-last-day-of-the-liturgical-year-vigilance", "title": "The Last Day of the Liturgical Year (Vigilance)"}, {"slug": "reading-the-signs", "title": "Reading the Signs"}, {"slug": "at-st-josephs-side", "title": "At St. Joseph\u2019s Side"}]
+related: [{"slug": "the-joy-of-the-journey-to-bethlehem", "title": "The Joy of the Journey to Bethlehem"}, {"slug": "the-beauty-of-the-manger", "title": "The Beauty of the Manger"}, {"slug": "spiritual-childhood", "title": "Spiritual Childhood"}, {"slug": "the-last-day-of-the-liturgical-year-vigilance", "title": "The Last Day of the Liturgical Year (Vigilance)"}, {"slug": "reading-the-signs", "title": "Reading the Signs"}]
 ---
 
 

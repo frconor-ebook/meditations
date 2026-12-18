@@ -8,7 +8,7 @@ prev_slug: spirit-of-service
 prev_title: "Spirit of Service"
 next_slug: spiritual-direction
 next_title: "Spiritual Direction"
-related: [{"slug": "do-not-be-afraid", "title": "Do Not Be Afraid"}, {"slug": "children-of-god", "title": "Children of God"}, {"slug": "prince-of-peace", "title": "Prince of Peace"}, {"slug": "learning-to-ask", "title": "Learning to Ask"}, {"slug": "christmas-day-2025", "title": "Christmas Day, 2025"}]
+related: [{"slug": "children-of-god", "title": "Children of God"}, {"slug": "do-not-be-afraid", "title": "Do Not Be Afraid"}, {"slug": "prince-of-peace", "title": "Prince of Peace"}, {"slug": "learning-to-ask", "title": "Learning to Ask"}, {"slug": "christmas-day-2025", "title": "Christmas Day, 2025"}]
 ---
 
 By Fr. Conor Donnelly
@@ -49,7 +49,7 @@ The little child began to explore the apartment going into this room and that ro
 
 She said, "Well, if I make one move for the door, he'll come running."
 
-Children are very aware that on their own, they're nothing. A small child is in constant need of his parents. And he knows it.
+Children are very aware that on their own, they're nothing. A small child is in constant need of his parents, and he knows it.
 
 A child is fundamentally a being in need, and that's what a Christian should be before his Father God: a being in total need. That's what Jesus was in the stable in Bethlehem.
 
@@ -105,7 +105,7 @@ In a family, the father explains the great big world to his little one. The chil
 
 The child knows that when his father is there, nothing can go wrong and nothing bad can happen to him. The child's soul and mind are open to his father's voice without fear or distrust.
 
-The little one knows that even though others may deceive him, when he goes home, his father will never be unfriendly or hostile because he understands.
+The little one knows that even though others may deceive him, when he goes home, his father will never be unfriendly or hostile, because he understands.
 
 Children are not unduly sensitive to the fear of ridicule which paralyzes so many undertakings. Nor do they tend to be inordinately concerned about that false respect born of pride and the apprehensive dread of what others may think.
 
@@ -123,7 +123,7 @@ Another consequence of spiritual childhood is the gentle virtue of meekness. St.
 
 Etymologically, a person is 'docile' when they are disposed and prepared to be taught. This is how the Christian should be when faced with the mysteries of God and the things that refer to Him, keeping the mind open to a correct formation and always full of desire to know the truth.
 
-The person with an 'adult' soul assumes that he knows many things but in reality he may be ignorant.
+The person with an 'adult' soul assumes that he knows many things but in reality, he may be ignorant.
 
 He thinks he knows, but has in fact not penetrated beyond external appearances, and has failed to get to the bottom of things in such a way that what is true could have a direct influence on his actions.
 
@@ -131,9 +131,9 @@ When God looks at such a person, He sees him totally lacking in awareness of rea
 
 It would be wonderful if, someday, having finally become children, we were to grasp the true meaning of things as familiar to Christians as the *Our Father*, or of really taking part in the Holy Mass, or of sanctifying each day's work, or of seeing in the people around us souls that must be saved, or of so many other things that too often we may take for granted.
 
-Let us learn to be children in the sight of God. In *Christ Is Passing By*, St. Josemaría says, "And we learn all this through contact with Mary.
+Let us learn to be children in the sight of God. In *Christ Is Passing By*, St. Josemaría says, "And we learn all this through contact with Mary. Because Mary is our mother, devotion to her teaches us to be authentic sons: to love truly, without limit; to be simple, without the complications which come from selfishly thinking only about ourselves; to be happy, knowing that nothing can destroy our hope.
 
-"Because Mary is our mother, devotion to her teaches us to be authentic sons: to love truly, without limit; to be simple, without the complications which come from selfishly thinking only about ourselves; to be happy, knowing that nothing can destroy our hope. The beginning of the way, at the end of which you will find yourself completely carried away by love for Jesus, is a trusting love for Mary" (J. Escrivá, *Christ Is Passing By*, Point 143).
+"The beginning of the way, at the end of which you will find yourself completely carried away by love for Jesus, is a trusting love for Mary" (J. Escrivá, *Christ Is Passing By*, Point 143).
 
 Pope St. John Paul says, "When a man forgets his eternal destiny, and when the horizons of his life are limited by his earthly existence, he is content with a fictitious peace, with a mere outward appearance of tranquility. All he asks is the illusory security of attaining the greatest possible material well-being with the least effort.
 
@@ -141,7 +141,7 @@ Pope St. John Paul says, "When a man forgets his eternal destiny, and when the h
 
 "You must never be content with these substitutes for peace, for their fruit produces the most bitter disillusionment. Christ emphasized this when he said to his disciples shortly before his ascension into heaven: 'Peace I leave with you, my peace I give you. Not as the world gives do I give to you' (John 14:27).
 
-"Thus, there are two kinds of peace: that which men can make for themselves alone, and that which is the gift of God; ... that which is imposed by force of arms, and that which is born in the heart.
+"Thus," he says, "there are two kinds of peace: that which men can make for themselves alone, and that which is the gift of God; ... that which is imposed by force of arms, and that which is born in the heart.
 
 "The former is fragile and insecure; it can be called a mere appearance of peace, because it's founded on fear and mistrust. The latter, on the contrary, is a strong and durable peace, and being founded on justice and love, it permeates the heart. It is a gift God gives to those who love his Law (Ps. 119:165)" (John Paul II, *Address*, March 24, 1986).
 

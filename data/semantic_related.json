@@ -185,6 +185,10 @@
         "score": 0.9041
       },
       {
+        "slug": "spiritual-childhood",
+        "score": 0.9019
+      },
+      {
         "slug": "the-last-day-of-the-liturgical-year-vigilance",
         "score": 0.9003
       },
@@ -195,10 +199,6 @@
       {
         "slug": "at-st-josephs-side",
         "score": 0.9
-      },
-      {
-        "slug": "spiritual-childhood",
-        "score": 0.8993
       },
       {
         "slug": "purity-of-the-heart",
@@ -1251,12 +1251,12 @@
         "score": 0.9221
       },
       {
-        "slug": "your-one-and-only-father",
-        "score": 0.9155
+        "slug": "spiritual-childhood",
+        "score": 0.9165
       },
       {
-        "slug": "spiritual-childhood",
-        "score": 0.9129
+        "slug": "your-one-and-only-father",
+        "score": 0.9155
       },
       {
         "slug": "education-in-social-virtues",
@@ -1716,7 +1716,7 @@
       },
       {
         "slug": "spiritual-childhood",
-        "score": 0.8802
+        "score": 0.8814
       },
       {
         "slug": "the-infinite-love-of-god",
@@ -2426,7 +2426,7 @@
       },
       {
         "slug": "spiritual-childhood",
-        "score": 0.9143
+        "score": 0.9152
       },
       {
         "slug": "crises-be-not-afraid",
@@ -5433,16 +5433,16 @@
         "score": 0.9148
       },
       {
+        "slug": "spiritual-childhood",
+        "score": 0.9083
+      },
+      {
         "slug": "against-all-hope",
         "score": 0.9082
       },
       {
         "slug": "understanding",
         "score": 0.9079
-      },
-      {
-        "slug": "education-in-social-virtues",
-        "score": 0.9065
       }
     ],
     "lent-christs-death-on-the-cross": [
@@ -8999,12 +8999,12 @@
         "score": 0.9105
       },
       {
-        "slug": "preparing-to-receive-jesus",
-        "score": 0.9087
+        "slug": "spiritual-childhood",
+        "score": 0.91
       },
       {
-        "slug": "spiritual-childhood",
-        "score": 0.9083
+        "slug": "preparing-to-receive-jesus",
+        "score": 0.9087
       },
       {
         "slug": "do-not-be-afraid",
@@ -10071,36 +10071,36 @@
     ],
     "spiritual-childhood": [
       {
-        "slug": "do-not-be-afraid",
-        "score": 0.9143
+        "slug": "children-of-god",
+        "score": 0.9165
       },
       {
-        "slug": "children-of-god",
-        "score": 0.9129
+        "slug": "do-not-be-afraid",
+        "score": 0.9152
       },
       {
         "slug": "prince-of-peace",
-        "score": 0.9083
+        "score": 0.91
       },
       {
         "slug": "learning-to-ask",
-        "score": 0.9055
+        "score": 0.9083
       },
       {
         "slug": "christmas-day-2025",
-        "score": 0.9019
+        "score": 0.9044
       },
       {
         "slug": "advent-season",
-        "score": 0.8993
-      },
-      {
-        "slug": "the-joy-of-the-journey-to-bethlehem",
-        "score": 0.8982
+        "score": 0.9019
       },
       {
         "slug": "life-of-childhood",
-        "score": 0.8966
+        "score": 0.8991
+      },
+      {
+        "slug": "the-joy-of-the-journey-to-bethlehem",
+        "score": 0.8977
       }
     ],
     "spiritual-direction": [
@@ -18013,12 +18013,12 @@
         "score": 0.8824
       },
       {
-        "slug": "the-miracle-at-cana",
-        "score": 0.8813
+        "slug": "spiritual-childhood",
+        "score": 0.882
       },
       {
-        "slug": "spiritual-childhood",
-        "score": 0.8812
+        "slug": "the-miracle-at-cana",
+        "score": 0.8813
       },
       {
         "slug": "the-joy-of-the-journey-to-bethlehem",
