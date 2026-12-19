@@ -8,7 +8,7 @@ prev_slug: on-temperance
 prev_title: "On Temperance"
 next_slug: optimism
 next_title: "Optimism"
-related: [{"slug": "the-dignity-of-work", "title": "The Dignity of Work"}, {"slug": "st-joseph-the-worker", "title": "St. Joseph the Worker"}, {"slug": "love-for-our-vocation", "title": "Love for Our Vocation"}, {"slug": "humility", "title": "Humility"}, {"slug": "little-duties", "title": "Little Duties"}]
+related: [{"slug": "the-dignity-of-work", "title": "The Dignity of Work"}, {"slug": "st-joseph-the-worker", "title": "St. Joseph the Worker"}, {"slug": "humility", "title": "Humility"}, {"slug": "little-duties", "title": "Little Duties"}, {"slug": "little-things", "title": "Little Things"}]
 ---
 
 By Fr. Conor Donnelly

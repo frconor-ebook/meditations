@@ -8,7 +8,7 @@ prev_slug: good-friday-of-the-lords-passion
 prev_title: "Good Friday of the Lord\u2019s Passion"
 next_slug: great-mothers
 next_title: "Great Mothers"
-related: [{"slug": "the-anniversary-of-pope-franciss-election", "title": "The Anniversary of Pope Francis\u2019s Election"}, {"slug": "enlarging-the-heart", "title": "Enlarging the Heart"}, {"slug": "love-for-our-vocation", "title": "Love for Our Vocation"}, {"slug": "cross-rejection", "title": "Cross Rejection"}, {"slug": "christmas", "title": "Christmas"}]
+related: [{"slug": "the-anniversary-of-pope-franciss-election", "title": "The Anniversary of Pope Francis\u2019s Election"}, {"slug": "enlarging-the-heart", "title": "Enlarging the Heart"}, {"slug": "cross-rejection", "title": "Cross Rejection"}, {"slug": "christmas", "title": "Christmas"}, {"slug": "fraternity-in-the-work", "title": "Fraternity in the Work"}]
 ---
 
 By Fr. Conor Donnelly

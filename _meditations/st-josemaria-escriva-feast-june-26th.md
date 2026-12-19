@@ -8,7 +8,7 @@ prev_slug: st-john-the-baptist
 prev_title: "St. John the Baptist"
 next_slug: st-joseph-and-the-treasure-of-silence
 next_title: "St. Joseph and The Treasure of Silence"
-related: [{"slug": "fathers-day", "title": "Father\u2019s Day"}, {"slug": "divine-filiation", "title": "Divine Filiation"}, {"slug": "love-for-our-vocation", "title": "Love for Our Vocation"}, {"slug": "fraternity-in-the-work", "title": "Fraternity in the Work"}, {"slug": "generosity", "title": "Generosity"}]
+related: [{"slug": "fathers-day", "title": "Father\u2019s Day"}, {"slug": "divine-filiation", "title": "Divine Filiation"}, {"slug": "fraternity-in-the-work", "title": "Fraternity in the Work"}, {"slug": "generosity", "title": "Generosity"}, {"slug": "humility", "title": "Humility"}]
 ---
 
 By Fr. Conor Donnelly

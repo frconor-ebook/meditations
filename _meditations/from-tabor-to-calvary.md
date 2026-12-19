@@ -8,7 +8,7 @@ prev_slug: friendship-with-jesus
 prev_title: "Friendship with Jesus"
 next_slug: fruits-of-the-holy-spirit
 next_title: "Fruits of the Holy Spirit"
-related: [{"slug": "placing-the-cross-on-the-summit-of-all-human-activities", "title": "Placing the Cross on the Summit of All Human Activities"}, {"slug": "the-transfiguration", "title": "The Transfiguration"}, {"slug": "cheerfulness", "title": "Cheerfulness"}, {"slug": "the-joy-of-the-journey-to-bethlehem", "title": "The Joy of the Journey to Bethlehem"}, {"slug": "love-for-the-cross", "title": "Love for the Cross"}]
+related: [{"slug": "placing-the-cross-on-the-summit-of-all-human-activities", "title": "Placing the Cross on the Summit of All Human Activities"}, {"slug": "the-transfiguration", "title": "The Transfiguration"}, {"slug": "love-for-our-vocation", "title": "Love for Our Vocation"}, {"slug": "cheerfulness", "title": "Cheerfulness"}, {"slug": "the-joy-of-the-journey-to-bethlehem", "title": "The Joy of the Journey to Bethlehem"}]
 ---
 
 By Fr. Conor Donnelly

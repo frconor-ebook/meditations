@@ -8,7 +8,7 @@ prev_slug: fraternal-correction
 prev_title: "Fraternal Correction"
 next_slug: freedom
 next_title: "Freedom"
-related: [{"slug": "humility", "title": "Humility"}, {"slug": "aunt-carmen", "title": "Aunt Carmen"}, {"slug": "the-father-in-the-work", "title": "The Father in the Work"}, {"slug": "love-for-our-vocation", "title": "Love for Our Vocation"}, {"slug": "passion-for-unity", "title": "Passion for Unity"}]
+related: [{"slug": "humility", "title": "Humility"}, {"slug": "aunt-carmen", "title": "Aunt Carmen"}, {"slug": "the-father-in-the-work", "title": "The Father in the Work"}, {"slug": "passion-for-unity", "title": "Passion for Unity"}, {"slug": "in-the-heart-of-joseph-and-mary", "title": "In the Heart of Joseph and Mary"}]
 ---
 
 By Fr. Conor Donnelly

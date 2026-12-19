@@ -8,7 +8,7 @@ prev_slug: the-dignity-of-man
 prev_title: "The Dignity of Man"
 next_slug: the-end-of-life
 next_title: "The End of Life"
-related: [{"slug": "on-work", "title": "On Work"}, {"slug": "st-joseph-the-worker", "title": "St. Joseph the Worker"}, {"slug": "helping-to-do-good", "title": "Helping To Do Good"}, {"slug": "much-will-be-demanded-responsibility", "title": "Much Will Be Demanded: Responsibility"}, {"slug": "love-for-our-vocation", "title": "Love for Our Vocation"}]
+related: [{"slug": "on-work", "title": "On Work"}, {"slug": "st-joseph-the-worker", "title": "St. Joseph the Worker"}, {"slug": "helping-to-do-good", "title": "Helping To Do Good"}, {"slug": "much-will-be-demanded-responsibility", "title": "Much Will Be Demanded: Responsibility"}, {"slug": "the-son-of-the-carpenter", "title": "The Son of the Carpenter"}]
 ---
 
 By Fr. Conor Donnelly

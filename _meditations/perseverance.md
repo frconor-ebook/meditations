@@ -8,7 +8,7 @@ prev_slug: pentecost-sunday
 prev_title: "Pentecost Sunday"
 next_slug: personal-prayer
 next_title: "Personal Prayer"
-related: [{"slug": "optimism", "title": "Optimism"}, {"slug": "fidelity-in-marriage", "title": "Fidelity in Marriage"}, {"slug": "on-hope", "title": "On Hope"}, {"slug": "increase-my-faith", "title": "Increase My Faith"}, {"slug": "correspondence-to-grace", "title": "Correspondence to Grace"}]
+related: [{"slug": "optimism", "title": "Optimism"}, {"slug": "love-for-our-vocation", "title": "Love for Our Vocation"}, {"slug": "fidelity-in-marriage", "title": "Fidelity in Marriage"}, {"slug": "on-hope", "title": "On Hope"}, {"slug": "increase-my-faith", "title": "Increase My Faith"}]
 ---
 
 By Fr. Conor Donnelly

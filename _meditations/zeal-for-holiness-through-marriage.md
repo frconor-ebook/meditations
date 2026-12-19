@@ -8,7 +8,7 @@ prev_slug: zacchaeus
 prev_title: "Zacchaeus"
 next_slug: til-death-do-us-part
 next_title: "\u2018Til Death Do Us Part"
-related: [{"slug": "fidelity-in-marriage", "title": "Fidelity in Marriage"}, {"slug": "childrena-gift-of-god", "title": "Children\u2014A Gift of God"}, {"slug": "charity", "title": "Charity"}, {"slug": "heart-in-the-family", "title": "Heart in the Family"}, {"slug": "love-for-the-cross", "title": "Love for the Cross"}]
+related: [{"slug": "fidelity-in-marriage", "title": "Fidelity in Marriage"}, {"slug": "childrena-gift-of-god", "title": "Children\u2014A Gift of God"}, {"slug": "love-for-our-vocation", "title": "Love for Our Vocation"}, {"slug": "charity", "title": "Charity"}, {"slug": "heart-in-the-family", "title": "Heart in the Family"}]
 ---
 
 By Fr. Conor Donnelly

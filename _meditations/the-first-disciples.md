@@ -8,7 +8,7 @@ prev_slug: the-first-commandment
 prev_title: "The First Commandment"
 next_slug: the-first-martyrs-of-the-church-of-rome
 next_title: "The First Martyrs of the Church of Rome"
-related: [{"slug": "the-apostolate", "title": "The Apostolate"}, {"slug": "self-emptying-and-st-joseph", "title": "Self-emptying and St. Joseph"}, {"slug": "st-josephs-holiness-in-ordinary-life", "title": "St. Joseph\u2019s Holiness in Ordinary Life"}, {"slug": "st-joseph-and-the-setbacks-of-life", "title": "St. Joseph and the Setbacks of Life"}, {"slug": "love-for-our-vocation", "title": "Love for Our Vocation"}]
+related: [{"slug": "the-apostolate", "title": "The Apostolate"}, {"slug": "self-emptying-and-st-joseph", "title": "Self-emptying and St. Joseph"}, {"slug": "st-josephs-holiness-in-ordinary-life", "title": "St. Joseph\u2019s Holiness in Ordinary Life"}, {"slug": "st-joseph-and-the-setbacks-of-life", "title": "St. Joseph and the Setbacks of Life"}, {"slug": "blessed-guadalupe-ortiz-de-landazuri", "title": "Blessed Guadalupe Ortiz de Land\u00e1zuri"}]
 ---
 
 By Fr. Conor Donnelly

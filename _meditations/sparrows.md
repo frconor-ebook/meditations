@@ -8,7 +8,7 @@ prev_slug: souls-of-prayer
 prev_title: "Souls of Prayer"
 next_slug: spirit-and-life
 next_title: "Spirit and Life"
-related: [{"slug": "understanding", "title": "Understanding"}, {"slug": "children-of-god", "title": "Children of God"}, {"slug": "the-paralytic-and-his-friends", "title": "The Paralytic and His Friends"}, {"slug": "obedience", "title": "Obedience"}, {"slug": "the-grain-of-wheat", "title": "The Grain of Wheat"}]
+related: [{"slug": "understanding", "title": "Understanding"}, {"slug": "children-of-god", "title": "Children of God"}, {"slug": "the-paralytic-and-his-friends", "title": "The Paralytic and His Friends"}, {"slug": "love-for-our-vocation", "title": "Love for Our Vocation"}, {"slug": "obedience", "title": "Obedience"}]
 ---
 
 By Fr. Conor Donnelly

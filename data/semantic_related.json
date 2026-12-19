@@ -511,8 +511,8 @@
         "score": 0.9098
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9098
+        "slug": "the-daughter-of-jairus",
+        "score": 0.9074
       }
     ],
     "apart-from-me-you-can-do-nothing": [
@@ -919,8 +919,8 @@
         "score": 0.9155
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9153
+        "slug": "aunt-carmen",
+        "score": 0.9145
       }
     ],
     "blessed-are-the-merciful": [
@@ -1009,10 +1009,6 @@
         "score": 0.9163
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9146
-      },
-      {
         "slug": "enlarging-the-heart",
         "score": 0.9133
       },
@@ -1022,6 +1018,10 @@
       },
       {
         "slug": "the-apostolate",
+        "score": 0.9125
+      },
+      {
+        "slug": "friendship-with-jesus",
         "score": 0.9125
       }
     ],
@@ -1469,6 +1469,10 @@
     ],
     "christian-identity": [
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.9035
+      },
+      {
         "slug": "on-formation",
         "score": 0.9008
       },
@@ -1495,10 +1499,6 @@
       {
         "slug": "spirit-of-service",
         "score": 0.898
-      },
-      {
-        "slug": "salt-and-light",
-        "score": 0.8969
       }
     ],
     "christian-virtues": [
@@ -1859,6 +1859,10 @@
         "score": 0.9036
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.8988
+      },
+      {
         "slug": "taking-advantage-of-the-means-of-formation",
         "score": 0.8982
       },
@@ -1869,10 +1873,6 @@
       {
         "slug": "our-father-god",
         "score": 0.8962
-      },
-      {
-        "slug": "with-the-readiness-of-lovevigilance",
-        "score": 0.8934
       }
     ],
     "contrition": [
@@ -2139,12 +2139,12 @@
         "score": 0.9232
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9229
-      },
-      {
         "slug": "easter-faith",
         "score": 0.9212
+      },
+      {
+        "slug": "little-duties",
+        "score": 0.9196
       }
     ],
     "daily-mass": [
@@ -2225,6 +2225,10 @@
         "score": 0.9019
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.9012
+      },
+      {
         "slug": "zeal-for-holiness-through-marriage",
         "score": 0.9012
       },
@@ -2243,10 +2247,6 @@
       {
         "slug": "rectitude-of-intention",
         "score": 0.8936
-      },
-      {
-        "slug": "the-parable-of-the-rich-young-man",
-        "score": 0.8935
       }
     ],
     "defending-the-family": [
@@ -2289,10 +2289,6 @@
         "score": 0.9263
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9247
-      },
-      {
         "slug": "the-annunciation",
         "score": 0.9215
       },
@@ -2315,6 +2311,10 @@
       {
         "slug": "st-joseph-the-worker",
         "score": 0.9105
+      },
+      {
+        "slug": "st-joseph-in-the-incarnation-pope-francis",
+        "score": 0.9103
       }
     ],
     "divine-filiation": [
@@ -2343,12 +2343,12 @@
         "score": 0.9294
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9284
-      },
-      {
         "slug": "easter-faith",
         "score": 0.9282
+      },
+      {
+        "slug": "on-work",
+        "score": 0.9256
       }
     ],
     "divine-intimacies": [
@@ -3023,12 +3023,12 @@
         "score": 0.9091
       },
       {
-        "slug": "charity",
-        "score": 0.9067
+        "slug": "love-for-our-vocation",
+        "score": 0.9071
       },
       {
-        "slug": "conjugal-love",
-        "score": 0.906
+        "slug": "charity",
+        "score": 0.9067
       }
     ],
     "finding-jesus": [
@@ -3351,10 +3351,6 @@
         "score": 0.9346
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9329
-      },
-      {
         "slug": "passion-for-unity",
         "score": 0.9312
       },
@@ -3369,6 +3365,10 @@
       {
         "slug": "fraternal-correction",
         "score": 0.929
+      },
+      {
+        "slug": "fathers-day",
+        "score": 0.9272
       }
     ],
     "freedom": [
@@ -3483,6 +3483,10 @@
         "score": 0.9198
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.91
+      },
+      {
         "slug": "cheerfulness",
         "score": 0.9096
       },
@@ -3501,10 +3505,6 @@
       {
         "slug": "perseverance",
         "score": 0.9008
-      },
-      {
-        "slug": "increase-my-faith",
-        "score": 0.899
       }
     ],
     "fruits-of-the-holy-spirit": [
@@ -3581,10 +3581,6 @@
         "score": 0.9484
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9321
-      },
-      {
         "slug": "st-josemaria-escriva-feast-june-26th",
         "score": 0.9291
       },
@@ -3607,6 +3603,10 @@
       {
         "slug": "divine-filiation",
         "score": 0.9232
+      },
+      {
+        "slug": "on-work",
+        "score": 0.923
       }
     ],
     "generosity-in-correspondence": [
@@ -3623,6 +3623,10 @@
         "score": 0.9147
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.9129
+      },
+      {
         "slug": "perseverance",
         "score": 0.9125
       },
@@ -3637,10 +3641,6 @@
       {
         "slug": "god-has-captured-me-with-his-love",
         "score": 0.9118
-      },
-      {
-        "slug": "the-grain-of-wheat",
-        "score": 0.911
       }
     ],
     "generosity-towards-god": [
@@ -3707,8 +3707,8 @@
         "score": 0.9118
       },
       {
-        "slug": "preparing-for-retreat",
-        "score": 0.908
+        "slug": "love-for-our-vocation",
+        "score": 0.9101
       }
     ],
     "god-of-consolation": [
@@ -3857,10 +3857,6 @@
         "score": 0.9313
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9263
-      },
-      {
         "slug": "cross-rejection",
         "score": 0.9251
       },
@@ -3879,6 +3875,10 @@
       {
         "slug": "st-john",
         "score": 0.9193
+      },
+      {
+        "slug": "st-josemaria-escriva-feast-june-26th",
+        "score": 0.9192
       }
     ],
     "great-mothers": [
@@ -4451,12 +4451,12 @@
         "score": 0.9341
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9338
-      },
-      {
         "slug": "in-the-heart-of-joseph-and-mary",
         "score": 0.9329
+      },
+      {
+        "slug": "you-are-nothing",
+        "score": 0.9322
       }
     ],
     "humility-lent": [
@@ -5501,16 +5501,16 @@
         "score": 0.9211
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.9195
+      },
+      {
         "slug": "souls-of-prayer",
         "score": 0.9182
       },
       {
         "slug": "the-storm-on-the-lake",
         "score": 0.9135
-      },
-      {
-        "slug": "humility-relying-on-god",
-        "score": 0.9131
       }
     ],
     "life-of-faith": [
@@ -5603,16 +5603,16 @@
         "score": 0.9288
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9248
-      },
-      {
         "slug": "enlarging-the-heart",
         "score": 0.9228
       },
       {
         "slug": "friendship-and-confidence",
         "score": 0.9211
+      },
+      {
+        "slug": "helping-to-do-good",
+        "score": 0.9203
       }
     ],
     "little-things": [
@@ -5633,10 +5633,6 @@
         "score": 0.9279
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9215
-      },
-      {
         "slug": "blessed-alvaro-del-portillo",
         "score": 0.9201
       },
@@ -5647,6 +5643,10 @@
       {
         "slug": "in-the-heart-of-joseph-and-mary",
         "score": 0.9199
+      },
+      {
+        "slug": "generosity",
+        "score": 0.9184
       }
     ],
     "looking-up-to-heaven": [
@@ -5719,36 +5719,36 @@
     ],
     "love-for-our-vocation": [
       {
-        "slug": "on-work",
-        "score": 0.9376
+        "slug": "the-parable-of-the-treasure-and-the-pearl",
+        "score": 0.928
       },
       {
-        "slug": "st-josemaria-escriva-feast-june-26th",
-        "score": 0.9349
+        "slug": "zeal-for-holiness-through-marriage",
+        "score": 0.9246
       },
       {
-        "slug": "humility",
-        "score": 0.9338
+        "slug": "perseverance",
+        "score": 0.9218
       },
       {
-        "slug": "fraternity-in-the-work",
-        "score": 0.9329
+        "slug": "lukewarmness",
+        "score": 0.921
       },
       {
-        "slug": "generosity",
-        "score": 0.9321
+        "slug": "life-of-childhood",
+        "score": 0.9195
       },
       {
-        "slug": "divine-filiation",
-        "score": 0.9284
+        "slug": "passionately-loving-the-world",
+        "score": 0.916
       },
       {
-        "slug": "gratitude-for-pope-benedict-xvi",
-        "score": 0.9263
+        "slug": "the-grain-of-wheat",
+        "score": 0.9156
       },
       {
-        "slug": "little-duties",
-        "score": 0.9248
+        "slug": "pro-active-love",
+        "score": 0.9154
       }
     ],
     "love-for-peter": [
@@ -6011,22 +6011,26 @@
         "score": 0.8943
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.8939
+      },
+      {
         "slug": "the-paralytic-and-his-friends",
         "score": 0.8904
       },
       {
         "slug": "god-has-captured-me-with-his-love",
         "score": 0.8886
-      },
-      {
-        "slug": "hearts-on-fire",
-        "score": 0.8875
       }
     ],
     "lukewarmness": [
       {
         "slug": "souls-of-prayer",
         "score": 0.9254
+      },
+      {
+        "slug": "love-for-our-vocation",
+        "score": 0.921
       },
       {
         "slug": "the-canonization-of-st-josemaria-escriva",
@@ -6051,10 +6055,6 @@
       {
         "slug": "fire-on-earth",
         "score": 0.9133
-      },
-      {
-        "slug": "zeal-for-holiness-through-marriage",
-        "score": 0.9124
       }
     ],
     "magnanimity": [
@@ -6933,12 +6933,12 @@
         "score": 0.9159
       },
       {
-        "slug": "pro-active-love",
-        "score": 0.9145
+        "slug": "love-for-our-vocation",
+        "score": 0.9153
       },
       {
-        "slug": "charity",
-        "score": 0.9142
+        "slug": "pro-active-love",
+        "score": 0.9145
       }
     ],
     "obedience-in-bethlehem": [
@@ -7095,6 +7095,10 @@
         "score": 0.908
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.9075
+      },
+      {
         "slug": "the-good-use-of-time",
         "score": 0.9054
       },
@@ -7105,10 +7109,6 @@
       {
         "slug": "seed-and-grace",
         "score": 0.904
-      },
-      {
-        "slug": "god-has-captured-me-with-his-love",
-        "score": 0.9023
       }
     ],
     "on-grace-supernatural-life-and-confession": [
@@ -7257,10 +7257,6 @@
         "score": 0.9407
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9376
-      },
-      {
         "slug": "humility",
         "score": 0.9312
       },
@@ -7279,6 +7275,10 @@
       {
         "slug": "fathers-day",
         "score": 0.9248
+      },
+      {
+        "slug": "st-josemaria-escriva-feast-june-26th",
+        "score": 0.9235
       }
     ],
     "optimism": [
@@ -7341,12 +7341,12 @@
         "score": 0.9132
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9129
-      },
-      {
         "slug": "little-duties",
         "score": 0.911
+      },
+      {
+        "slug": "generosity",
+        "score": 0.9103
       }
     ],
     "our-father-god": [
@@ -7695,6 +7695,10 @@
         "score": 0.9224
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.8977
+      },
+      {
         "slug": "the-grandfather",
         "score": 0.8917
       },
@@ -7717,10 +7721,6 @@
       {
         "slug": "generosity-in-correspondence",
         "score": 0.889
-      },
-      {
-        "slug": "perseverance",
-        "score": 0.8886
       }
     ],
     "our-lady-of-peace": [
@@ -8187,16 +8187,16 @@
         "score": 0.9184
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9164
-      },
-      {
         "slug": "easter-faith",
         "score": 0.9157
       },
       {
         "slug": "mothers-day",
         "score": 0.9148
+      },
+      {
+        "slug": "the-visitation-of-our-lady",
+        "score": 0.9144
       }
     ],
     "our-sins-our-confession": [
@@ -8327,11 +8327,11 @@
         "score": 0.9202
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9165
+        "slug": "friendship-with-jesus",
+        "score": 0.9163
       },
       {
-        "slug": "friendship-with-jesus",
+        "slug": "enlarging-the-heart",
         "score": 0.9163
       }
     ],
@@ -8511,6 +8511,10 @@
         "score": 0.9263
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.9218
+      },
+      {
         "slug": "fidelity-in-marriage",
         "score": 0.9213
       },
@@ -8533,10 +8537,6 @@
       {
         "slug": "magnanimity",
         "score": 0.9176
-      },
-      {
-        "slug": "the-faith-of-abraham",
-        "score": 0.9153
       }
     ],
     "personal-prayer": [
@@ -8769,12 +8769,12 @@
         "score": 0.9112
       },
       {
-        "slug": "obedience",
-        "score": 0.91
+        "slug": "love-for-our-vocation",
+        "score": 0.911
       },
       {
-        "slug": "the-end-of-life",
-        "score": 0.9092
+        "slug": "obedience",
+        "score": 0.91
       }
     ],
     "pray-for-the-dead": [
@@ -9033,6 +9033,10 @@
         "score": 0.9158
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.9154
+      },
+      {
         "slug": "fire-on-earth",
         "score": 0.9148
       },
@@ -9042,10 +9046,6 @@
       },
       {
         "slug": "cheerfulness",
-        "score": 0.9145
-      },
-      {
-        "slug": "obedience",
         "score": 0.9145
       }
     ],
@@ -9067,6 +9067,10 @@
         "score": 0.9133
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.9121
+      },
+      {
         "slug": "on-apostolate",
         "score": 0.9119
       },
@@ -9077,10 +9081,6 @@
       {
         "slug": "humility-relying-on-god",
         "score": 0.9106
-      },
-      {
-        "slug": "rectitude-of-intention",
-        "score": 0.9098
       }
     ],
     "purity-of-soul": [
@@ -9165,6 +9165,10 @@
         "score": 0.9028
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.9023
+      },
+      {
         "slug": "on-formation",
         "score": 0.9001
       },
@@ -9179,10 +9183,6 @@
       {
         "slug": "obedience",
         "score": 0.8971
-      },
-      {
-        "slug": "launch-out-into-the-deep",
-        "score": 0.8957
       }
     ],
     "reading-of-the-gospels-to-get-to-know-jesus-christ": [
@@ -9981,6 +9981,10 @@
         "score": 0.886
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.8842
+      },
+      {
         "slug": "obedience",
         "score": 0.8825
       },
@@ -9994,10 +9998,6 @@
       },
       {
         "slug": "charity",
-        "score": 0.8806
-      },
-      {
-        "slug": "the-love-of-god",
         "score": 0.8806
       }
     ],
@@ -10639,12 +10639,12 @@
         "score": 0.9008
       },
       {
-        "slug": "on-apostolate",
-        "score": 0.9
+        "slug": "love-for-our-vocation",
+        "score": 0.9004
       },
       {
-        "slug": "apart-from-me-you-can-do-nothing",
-        "score": 0.8995
+        "slug": "on-apostolate",
+        "score": 0.9
       }
     ],
     "st-james-2026": [
@@ -10737,16 +10737,16 @@
         "score": 0.9193
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9192
-      },
-      {
         "slug": "enlarging-the-heart",
         "score": 0.9191
       },
       {
         "slug": "the-passion-of-st-john-the-baptist",
         "score": 0.9183
+      },
+      {
+        "slug": "fraternity-in-the-work",
+        "score": 0.9155
       }
     ],
     "st-john-2025-ed": [
@@ -10757,6 +10757,10 @@
       {
         "slug": "st-john-the-baptist",
         "score": 0.8959
+      },
+      {
+        "slug": "love-for-our-vocation",
+        "score": 0.8943
       },
       {
         "slug": "discerning-ones-vocation",
@@ -10776,10 +10780,6 @@
       },
       {
         "slug": "the-birth-of-st-john-the-baptist",
-        "score": 0.8851
-      },
-      {
-        "slug": "st-thomas",
         "score": 0.8851
       }
     ],
@@ -10809,12 +10809,12 @@
         "score": 0.9086
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9051
-      },
-      {
         "slug": "enlarging-the-heart",
         "score": 0.9046
+      },
+      {
+        "slug": "conscience-the-light-of-the-soul",
+        "score": 0.9032
       }
     ],
     "st-john-henry-newman-on-the-laity": [
@@ -10997,10 +10997,6 @@
         "score": 0.9372
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9349
-      },
-      {
         "slug": "fraternity-in-the-work",
         "score": 0.9301
       },
@@ -11019,6 +11015,10 @@
       {
         "slug": "blessed-alvaro-del-portillo",
         "score": 0.9227
+      },
+      {
+        "slug": "the-father-in-the-work",
+        "score": 0.9206
       }
     ],
     "st-joseph-and-the-setbacks-of-life": [
@@ -11439,6 +11439,10 @@
         "score": 0.9014
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.9004
+      },
+      {
         "slug": "the-parable-of-the-rich-young-man",
         "score": 0.8968
       },
@@ -11457,10 +11461,6 @@
       {
         "slug": "the-paralytic-and-his-friends",
         "score": 0.8929
-      },
-      {
-        "slug": "fishers-of-men",
-        "score": 0.8921
       }
     ],
     "st-matthias": [
@@ -11477,6 +11477,10 @@
         "score": 0.9012
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.8991
+      },
+      {
         "slug": "st-philip-and-st-james",
         "score": 0.8976
       },
@@ -11491,10 +11495,6 @@
       {
         "slug": "st-matthew",
         "score": 0.8967
-      },
-      {
-        "slug": "judas",
-        "score": 0.8963
       }
     ],
     "st-monica": [
@@ -12127,10 +12127,6 @@
         "score": 0.9145
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9139
-      },
-      {
         "slug": "st-catherine-of-siena",
         "score": 0.9117
       },
@@ -12141,6 +12137,10 @@
       {
         "slug": "humility",
         "score": 0.9091
+      },
+      {
+        "slug": "gratitude-for-pope-benedict-xvi",
+        "score": 0.9088
       }
     ],
     "st-thomas-more-and-st-john-fisher-2026": [
@@ -12327,6 +12327,10 @@
         "score": 0.904
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.9036
+      },
+      {
         "slug": "life-of-childhood",
         "score": 0.9021
       },
@@ -12341,10 +12345,6 @@
       {
         "slug": "personal-prayer",
         "score": 0.8998
-      },
-      {
-        "slug": "lukewarmness",
-        "score": 0.8997
       }
     ],
     "taking-the-bread": [
@@ -12743,16 +12743,16 @@
         "score": 0.9066
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.9064
+      },
+      {
         "slug": "the-anniversary-of-the-women-of-the-prelature",
         "score": 0.9055
       },
       {
         "slug": "lukewarmness",
         "score": 0.9022
-      },
-      {
-        "slug": "the-father-in-the-work",
-        "score": 0.9013
       }
     ],
     "the-anniversary-of-the-first-holy-communion-of-st-josemaria": [
@@ -12887,8 +12887,8 @@
         "score": 0.899
       },
       {
-        "slug": "the-saints-day-of-the-prelate",
-        "score": 0.8962
+        "slug": "love-for-our-vocation",
+        "score": 0.8983
       }
     ],
     "the-annunciation": [
@@ -13563,12 +13563,12 @@
         "score": 0.8998
       },
       {
-        "slug": "the-paralytic-and-his-friends",
-        "score": 0.8963
+        "slug": "love-for-our-vocation",
+        "score": 0.8993
       },
       {
-        "slug": "the-canonization-of-st-josemaria-escriva",
-        "score": 0.8956
+        "slug": "the-paralytic-and-his-friends",
+        "score": 0.8963
       }
     ],
     "the-birthday-of-the-prelate-don-fernando": [
@@ -14439,10 +14439,6 @@
         "score": 0.9213
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9192
-      },
-      {
         "slug": "the-son-of-the-carpenter",
         "score": 0.9188
       },
@@ -14453,6 +14449,10 @@
       {
         "slug": "the-temple-tax",
         "score": 0.9169
+      },
+      {
+        "slug": "our-ladys-fidelity",
+        "score": 0.9166
       }
     ],
     "the-end-of-life": [
@@ -14791,8 +14791,8 @@
         "score": 0.9252
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9243
+        "slug": "blessed-alvaro-del-portillo",
+        "score": 0.9228
       }
     ],
     "the-feast-of-the-archangels-2026": [
@@ -14983,10 +14983,6 @@
         "score": 0.9224
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9217
-      },
-      {
         "slug": "blessed-guadalupe-ortiz-de-landazuri",
         "score": 0.9203
       },
@@ -14997,6 +14993,10 @@
       {
         "slug": "our-lady-of-lourdes",
         "score": 0.9175
+      },
+      {
+        "slug": "preparing-for-retreat",
+        "score": 0.9165
       }
     ],
     "the-first-martyrs-of-the-church-of-rome": [
@@ -15085,6 +15085,10 @@
         "score": 0.911
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.9099
+      },
+      {
         "slug": "egypt-and-the-holy-family",
         "score": 0.9077
       },
@@ -15095,10 +15099,6 @@
       {
         "slug": "discerning-ones-vocation",
         "score": 0.9017
-      },
-      {
-        "slug": "st-joseph-the-family-man",
-        "score": 0.8972
       }
     ],
     "the-friend-of-sinners": [
@@ -15539,11 +15539,15 @@
         "score": 0.9127
       },
       {
-        "slug": "making-good-decisions-or-the-virtue-of-prudence",
-        "score": 0.9112
+        "slug": "love-for-our-vocation",
+        "score": 0.9123
       }
     ],
     "the-grain-of-wheat": [
+      {
+        "slug": "love-for-our-vocation",
+        "score": 0.9156
+      },
       {
         "slug": "the-parable-of-the-weeds",
         "score": 0.9142
@@ -15571,10 +15575,6 @@
       {
         "slug": "the-good-samaritan",
         "score": 0.9032
-      },
-      {
-        "slug": "on-hope",
-        "score": 0.9023
       }
     ],
     "the-grandeur-of-man": [
@@ -16755,16 +16755,16 @@
         "score": 0.9034
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.9032
+      },
+      {
         "slug": "the-parable-of-the-rich-young-man",
         "score": 0.9028
       },
       {
         "slug": "rectitude-of-intention",
         "score": 0.9025
-      },
-      {
-        "slug": "the-exaltation-of-the-holy-cross",
-        "score": 0.9015
       }
     ],
     "the-magnificat": [
@@ -16967,8 +16967,8 @@
         "score": 0.9065
       },
       {
-        "slug": "the-apostolate",
-        "score": 0.9056
+        "slug": "love-for-our-vocation",
+        "score": 0.9057
       }
     ],
     "the-mother-of-fair-love": [
@@ -16989,10 +16989,6 @@
         "score": 0.9174
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9169
-      },
-      {
         "slug": "clean-of-heart",
         "score": 0.9163
       },
@@ -17003,6 +16999,10 @@
       {
         "slug": "little-duties",
         "score": 0.9118
+      },
+      {
+        "slug": "humility",
+        "score": 0.9115
       }
     ],
     "the-multiplication-of-the-loaves-and-fish": [
@@ -17435,16 +17435,16 @@
         "score": 0.915
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.9146
+      },
+      {
         "slug": "the-end-of-life",
         "score": 0.9137
       },
       {
         "slug": "the-parable-of-the-rich-man-and-lazarus",
         "score": 0.9131
-      },
-      {
-        "slug": "st-nicholas-of-bari",
-        "score": 0.913
       }
     ],
     "the-parable-of-the-sower": [
@@ -17533,10 +17533,6 @@
         "score": 0.9206
       },
       {
-        "slug": "love-for-our-vocation",
-        "score": 0.9179
-      },
-      {
         "slug": "st-josemaria-escriva-feast-june-26th",
         "score": 0.9163
       },
@@ -17547,6 +17543,10 @@
       {
         "slug": "the-parable-of-the-wedding-feast",
         "score": 0.9153
+      },
+      {
+        "slug": "the-parable-of-the-talents",
+        "score": 0.9152
       }
     ],
     "the-parable-of-the-ten-virgins-2026": [
@@ -17585,16 +17585,16 @@
     ],
     "the-parable-of-the-treasure-and-the-pearl": [
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.928
+      },
+      {
         "slug": "the-parable-of-the-rich-young-man",
         "score": 0.9167
       },
       {
         "slug": "the-parable-of-the-talents",
         "score": 0.899
-      },
-      {
-        "slug": "love-for-our-vocation",
-        "score": 0.8971
       },
       {
         "slug": "the-parable-of-the-sower",
@@ -17741,16 +17741,16 @@
         "score": 0.9161
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.9135
+      },
+      {
         "slug": "lukewarmness",
         "score": 0.9124
       },
       {
         "slug": "friendship-with-jesus",
         "score": 0.9122
-      },
-      {
-        "slug": "god-has-captured-me-with-his-love",
-        "score": 0.9119
       }
     ],
     "the-paralytic-at-capharnaum-confession": [
@@ -17817,7 +17817,7 @@
         "score": 0.9175
       },
       {
-        "slug": "love-for-our-vocation",
+        "slug": "st-teresa-benedicta-of-the-cross-edith-stein",
         "score": 0.9163
       }
     ],
@@ -18081,16 +18081,16 @@
         "score": 0.9036
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.902
+      },
+      {
         "slug": "the-one-who-gives-us-jesus",
         "score": 0.9005
       },
       {
         "slug": "love-for-the-cross",
         "score": 0.8982
-      },
-      {
-        "slug": "the-mass",
-        "score": 0.8977
       }
     ],
     "the-prodigal-son": [
@@ -19449,8 +19449,8 @@
         "score": 0.8905
       },
       {
-        "slug": "our-lady-mother-of-mercy",
-        "score": 0.8832
+        "slug": "love-for-our-vocation",
+        "score": 0.8861
       }
     ],
     "the-war-with-temptation": [
@@ -20321,6 +20321,10 @@
         "score": 0.9073
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.9021
+      },
+      {
         "slug": "study",
         "score": 0.9008
       },
@@ -20331,10 +20335,6 @@
       {
         "slug": "humility-of-instruments",
         "score": 0.8987
-      },
-      {
-        "slug": "charity",
-        "score": 0.8985
       }
     ],
     "vigilance-and-the-rosary": [
@@ -20755,6 +20755,10 @@
         "score": 0.9271
       },
       {
+        "slug": "love-for-our-vocation",
+        "score": 0.9246
+      },
+      {
         "slug": "charity",
         "score": 0.9185
       },
@@ -20773,10 +20777,6 @@
       {
         "slug": "lukewarmness",
         "score": 0.9124
-      },
-      {
-        "slug": "obedience",
-        "score": 0.9123
       }
     ]
   }

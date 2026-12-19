@@ -8,7 +8,7 @@ prev_slug: st-matthew
 prev_title: "St. Matthew"
 next_slug: st-monica
 next_title: "St. Monica"
-related: [{"slug": "the-miraculous-catch-of-fish", "title": "The Miraculous Catch of Fish"}, {"slug": "on-apostolate", "title": "On Apostolate"}, {"slug": "the-ascension", "title": "The Ascension"}, {"slug": "st-philip-and-st-james", "title": "St. Philip and St. James"}, {"slug": "st-james", "title": "St. James"}]
+related: [{"slug": "the-miraculous-catch-of-fish", "title": "The Miraculous Catch of Fish"}, {"slug": "on-apostolate", "title": "On Apostolate"}, {"slug": "the-ascension", "title": "The Ascension"}, {"slug": "love-for-our-vocation", "title": "Love for Our Vocation"}, {"slug": "st-philip-and-st-james", "title": "St. Philip and St. James"}]
 ---
 
 By Fr. Conor Donnelly

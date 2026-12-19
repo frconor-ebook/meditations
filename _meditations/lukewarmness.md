@@ -8,7 +8,7 @@ prev_slug: loyalty
 prev_title: "Loyalty"
 next_slug: magnanimity
 next_title: "Magnanimity"
-related: [{"slug": "souls-of-prayer", "title": "Souls of Prayer"}, {"slug": "the-canonization-of-st-josemaria-escriva", "title": "The Canonization of St. Josemar\u00eda Escriv\u00e1"}, {"slug": "perseverance", "title": "Perseverance"}, {"slug": "the-archangels", "title": "The Archangels"}, {"slug": "interior-struggle", "title": "Interior Struggle"}]
+related: [{"slug": "souls-of-prayer", "title": "Souls of Prayer"}, {"slug": "love-for-our-vocation", "title": "Love for Our Vocation"}, {"slug": "the-canonization-of-st-josemaria-escriva", "title": "The Canonization of St. Josemar\u00eda Escriv\u00e1"}, {"slug": "perseverance", "title": "Perseverance"}, {"slug": "the-archangels", "title": "The Archangels"}]
 ---
 
 By Fr. Conor Donnelly

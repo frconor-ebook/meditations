@@ -7,7 +7,7 @@ prev_slug: christ-the-light
 prev_title: "Christ the Light"
 next_slug: christian-virtues
 next_title: "Christian Virtues"
-related: [{"slug": "on-formation", "title": "On Formation"}, {"slug": "on-hope", "title": "On Hope"}, {"slug": "education-in-social-virtues", "title": "Education In Social Virtues"}, {"slug": "rectitude-of-intention", "title": "Rectitude of Intention"}, {"slug": "learning-to-ask", "title": "Learning to Ask"}]
+related: [{"slug": "love-for-our-vocation", "title": "Love for Our Vocation"}, {"slug": "on-formation", "title": "On Formation"}, {"slug": "on-hope", "title": "On Hope"}, {"slug": "education-in-social-virtues", "title": "Education In Social Virtues"}, {"slug": "rectitude-of-intention", "title": "Rectitude of Intention"}]
 ---
 
 By Fr. Conor Donnelly
