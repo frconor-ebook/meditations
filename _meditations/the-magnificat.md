@@ -8,7 +8,7 @@ prev_slug: the-love-of-god
 prev_title: "The Love of God"
 next_slug: the-martyrdom-of-st-john-the-baptist
 next_title: "The Martyrdom of St. John the Baptist"
-related: [{"slug": "the-feast-of-the-holy-family", "title": "The Feast of the Holy Family"}, {"slug": "humility-relying-on-god", "title": "Humility: Relying on God"}, {"slug": "humility-of-instruments", "title": "Humility of Instruments"}, {"slug": "passionately-loving-the-world", "title": "Passionately Loving the World"}, {"slug": "the-joy-of-the-journey-to-bethlehem", "title": "The Joy of the Journey to Bethlehem"}]
+related: [{"slug": "the-feast-of-the-holy-family", "title": "The Feast of the Holy Family"}, {"slug": "humility-of-instruments", "title": "Humility of Instruments"}, {"slug": "humility-relying-on-god", "title": "Humility: Relying on God"}, {"slug": "passionately-loving-the-world", "title": "Passionately Loving the World"}, {"slug": "the-joy-of-the-journey-to-bethlehem", "title": "The Joy of the Journey to Bethlehem"}]
 ---
 
 By Fr. Conor Donnelly
@@ -29,9 +29,9 @@ We could ask Our Lord that our spirit might always rejoice in God Our Savior---a
 
 The Holy Family, along that journey---they had a lot of discomforts. It was a beautiful journey---beautiful to look at, but not so beautiful to be on and participate in. It had its discomforts and its challenges.
 
-Joseph must have had his concerns when they were deciphering the plans of God to leave their home and all the preparations and all the people who could have afforded them some type of support, to leave everything and everybody and go off into the night. Joseph must have had to think about 'what if.'
+Joseph must have had his concerns when they were deciphering the plans of God to leave their home and all the preparations and all the people who could have afforded them some type of support, to leave everything and everybody and go off into the night.
 
-What if things go wrong? What if things don't work out? He had to be ready for all eventualities.
+Joseph must have had to think about 'what if.' What if things go wrong? What if things don't work out? He had to be ready for all eventualities.
 
 In the rural place in Ireland where my mother was from, she used to say there was a local remedy for women who went over their time in their pregnancy. They would put her into a horse and cart, and later over a very bad Murham road for a few hours, and it always worked. The woman went into labor and delivered.
 
@@ -85,7 +85,7 @@ For three days, she looked high up and low down for the baby Jesus. Then one mor
 
 She said, 'You know, I've been attending recollections in Opus Dei for many years and I keep hearing the message that we have to find God in the ordinary things of every day. When I saw the baby Jesus sitting on top of the washing I thought, really, the Holy Spirit is working overtime to give me this message.
 
-'But then I began to wonder how on earth the baby Jesus got into the washing machine. It took me another few days to work it out--- that my son must have put the baby Jesus into the pocket of his trousers. The trousers went to the washing, and out came baby Jesus in the washing.'
+'But then I began to wonder how on earth the baby Jesus got into the washing machine. It took me another few days to work it out--- that my son must have put the baby Jesus into the pocket of his trousers. The trousers went to the wash, and out came baby Jesus in the washing.'
 
 The Holy Spirit can be speaking to us in all the ordinary moments.
 

@@ -644,7 +644,7 @@
       },
       {
         "slug": "the-magnificat",
-        "score": 0.9041
+        "score": 0.9052
       },
       {
         "slug": "the-feast-of-the-holy-family",
@@ -1571,15 +1571,15 @@
     ],
     "christmas-day-2025": [
       {
+        "slug": "the-magnificat",
+        "score": 0.91
+      },
+      {
         "slug": "christ-the-light",
         "score": 0.9096
       },
       {
         "slug": "do-not-be-afraid",
-        "score": 0.9088
-      },
-      {
-        "slug": "the-magnificat",
         "score": 0.9088
       },
       {
@@ -4500,7 +4500,7 @@
       },
       {
         "slug": "the-magnificat",
-        "score": 0.9214
+        "score": 0.9224
       },
       {
         "slug": "spirit-of-service",
@@ -4534,7 +4534,7 @@
       },
       {
         "slug": "the-magnificat",
-        "score": 0.9218
+        "score": 0.9204
       },
       {
         "slug": "you-are-nothing",
@@ -6088,7 +6088,7 @@
       },
       {
         "slug": "the-magnificat",
-        "score": 0.9069
+        "score": 0.9057
       }
     ],
     "making-a-more-just-world": [
@@ -7648,7 +7648,7 @@
       },
       {
         "slug": "the-magnificat",
-        "score": 0.8946
+        "score": 0.8944
       },
       {
         "slug": "childrena-gift-of-god",
@@ -8366,7 +8366,7 @@
       },
       {
         "slug": "the-magnificat",
-        "score": 0.9178
+        "score": 0.918
       }
     ],
     "patience": [
@@ -10984,7 +10984,7 @@
       },
       {
         "slug": "the-magnificat",
-        "score": 0.9092
+        "score": 0.9094
       }
     ],
     "st-josemaria-escriva-feast-june-26th": [
@@ -13037,12 +13037,12 @@
         "score": 0.9195
       },
       {
-        "slug": "forming-saints-in-the-domestic-church-bethany",
-        "score": 0.9154
+        "slug": "the-magnificat",
+        "score": 0.9156
       },
       {
-        "slug": "the-magnificat",
-        "score": 0.9147
+        "slug": "forming-saints-in-the-domestic-church-bethany",
+        "score": 0.9154
       },
       {
         "slug": "the-joy-of-the-journey-to-bethlehem",
@@ -13466,7 +13466,7 @@
       },
       {
         "slug": "the-magnificat",
-        "score": 0.8717
+        "score": 0.8722
       }
     ],
     "the-bent-over-woman": [
@@ -14832,7 +14832,7 @@
     "the-feast-of-the-holy-family": [
       {
         "slug": "the-magnificat",
-        "score": 0.9287
+        "score": 0.9284
       },
       {
         "slug": "the-apostolate-of-the-home",
@@ -15626,7 +15626,7 @@
       },
       {
         "slug": "the-magnificat",
-        "score": 0.9095
+        "score": 0.9102
       },
       {
         "slug": "life-of-childhood",
@@ -16208,7 +16208,7 @@
       },
       {
         "slug": "the-magnificat",
-        "score": 0.9105
+        "score": 0.9107
       },
       {
         "slug": "preparing-to-receive-jesus",
@@ -16234,7 +16234,7 @@
       },
       {
         "slug": "the-magnificat",
-        "score": 0.9108
+        "score": 0.9105
       },
       {
         "slug": "preparing-to-receive-jesus",
@@ -16430,7 +16430,7 @@
     "the-joy-of-the-journey-to-bethlehem": [
       {
         "slug": "the-magnificat",
-        "score": 0.916
+        "score": 0.9171
       },
       {
         "slug": "christ-the-light",
@@ -16770,34 +16770,34 @@
     "the-magnificat": [
       {
         "slug": "the-feast-of-the-holy-family",
-        "score": 0.9287
-      },
-      {
-        "slug": "humility-relying-on-god",
-        "score": 0.9218
+        "score": 0.9284
       },
       {
         "slug": "humility-of-instruments",
-        "score": 0.9214
+        "score": 0.9224
+      },
+      {
+        "slug": "humility-relying-on-god",
+        "score": 0.9204
       },
       {
         "slug": "passionately-loving-the-world",
-        "score": 0.9178
+        "score": 0.918
       },
       {
         "slug": "the-joy-of-the-journey-to-bethlehem",
-        "score": 0.916
+        "score": 0.9171
       },
       {
         "slug": "the-apostolate-of-the-home",
-        "score": 0.9147
-      },
-      {
-        "slug": "the-immaculate-conception-dec-8",
-        "score": 0.9108
+        "score": 0.9156
       },
       {
         "slug": "the-immaculate-conception",
+        "score": 0.9107
+      },
+      {
+        "slug": "the-immaculate-conception-dec-8",
         "score": 0.9105
       }
     ],
