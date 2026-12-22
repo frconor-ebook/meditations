@@ -8,7 +8,7 @@ prev_slug: meekness
 prev_title: "Meekness"
 next_slug: mental-prayer-after-edward-leen
 next_title: "Mental Prayer (after Edward Leen)"
-related: [{"slug": "waiting-for-jesus", "title": "Waiting for Jesus"}, {"slug": "the-syrophoenician-woman", "title": "The Syrophoenician Woman"}, {"slug": "the-mass-and-personal-self-surrender", "title": "The Mass and Personal Self-Surrender"}, {"slug": "the-gift-of-understanding", "title": "The Gift of Understanding"}, {"slug": "peter-and-prayer", "title": "Peter and Prayer"}]
+related: [{"slug": "the-syrophoenician-woman", "title": "The Syrophoenician Woman"}, {"slug": "the-mass-and-personal-self-surrender", "title": "The Mass and Personal Self-Surrender"}, {"slug": "the-gift-of-understanding", "title": "The Gift of Understanding"}, {"slug": "peter-and-prayer", "title": "Peter and Prayer"}, {"slug": "the-sacred-humanity-of-jesus", "title": "The Sacred Humanity of Jesus"}]
 ---
 
 By Fr. Conor Donnelly

@@ -8,7 +8,7 @@ prev_slug: st-joseph-and-the-setbacks-of-life
 prev_title: "St. Joseph and the Setbacks of Life"
 next_slug: st-joseph-the-worker
 next_title: "St. Joseph the Worker"
-related: [{"slug": "st-joseph-the-family-man", "title": "St. Joseph, The Family Man"}, {"slug": "the-creative-courage-of-st-joseph", "title": "The Creative Courage of St. Joseph"}, {"slug": "waiting-for-jesus", "title": "Waiting for Jesus"}, {"slug": "st-joseph-and-the-setbacks-of-life", "title": "St. Joseph and the Setbacks of Life"}, {"slug": "st-josephs-holiness-in-ordinary-life", "title": "St. Joseph\u2019s Holiness in Ordinary Life"}]
+related: [{"slug": "st-joseph-the-family-man", "title": "St. Joseph, The Family Man"}, {"slug": "the-creative-courage-of-st-joseph", "title": "The Creative Courage of St. Joseph"}, {"slug": "st-joseph-and-the-setbacks-of-life", "title": "St. Joseph and the Setbacks of Life"}, {"slug": "st-josephs-holiness-in-ordinary-life", "title": "St. Joseph\u2019s Holiness in Ordinary Life"}, {"slug": "the-decree-of-caesar-augustus-and-the-journey-to-bethlehem", "title": "The Decree of Caesar Augustus and The Journey to Bethlehem"}]
 ---
 
 By Fr. Conor Donnelly

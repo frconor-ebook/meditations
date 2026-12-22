@@ -8,7 +8,7 @@ prev_slug: clean-of-heart
 prev_title: "Clean of Heart"
 next_slug: conjugal-love
 next_title: "Conjugal Love"
-related: [{"slug": "watchfulness", "title": "Watchfulness"}, {"slug": "the-imagination-and-interior-mortification", "title": "The Imagination and Interior Mortification"}, {"slug": "spiritual-childhood", "title": "Spiritual Childhood"}, {"slug": "the-infinite-love-of-god", "title": "The Infinite Love of God"}, {"slug": "do-not-be-afraid", "title": "Do Not Be Afraid"}]
+related: [{"slug": "watchfulness", "title": "Watchfulness"}, {"slug": "the-imagination-and-interior-mortification", "title": "The Imagination and Interior Mortification"}, {"slug": "waiting-for-jesus", "title": "Waiting for Jesus"}, {"slug": "spiritual-childhood", "title": "Spiritual Childhood"}, {"slug": "the-infinite-love-of-god", "title": "The Infinite Love of God"}]
 ---
 
 By Fr. Conor Donnelly

@@ -8,7 +8,7 @@ prev_slug: the-last-day-of-the-liturgical-year-vigilance
 prev_title: "The Last Day of the Liturgical Year (Vigilance)"
 next_slug: the-last-things
 next_title: "The Last Things"
-related: [{"slug": "making-up-for-lost-time", "title": "Making Up for Lost Time"}, {"slug": "the-parable-of-the-ten-virgins", "title": "The Parable of the Ten Virgins"}, {"slug": "christmas", "title": "Christmas"}, {"slug": "the-holy-innocents", "title": "The Holy Innocents"}, {"slug": "waiting-for-jesus", "title": "Waiting for Jesus"}]
+related: [{"slug": "making-up-for-lost-time", "title": "Making Up for Lost Time"}, {"slug": "the-parable-of-the-ten-virgins", "title": "The Parable of the Ten Virgins"}, {"slug": "christmas", "title": "Christmas"}, {"slug": "the-holy-innocents", "title": "The Holy Innocents"}, {"slug": "mary-mother-of-god", "title": "Mary, Mother of God"}]
 ---
 
 By Fr. Conor Donnelly

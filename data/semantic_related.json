@@ -619,12 +619,12 @@
     ],
     "at-st-josephs-side": [
       {
-        "slug": "st-joseph-in-the-incarnation-pope-francis",
-        "score": 0.9216
+        "slug": "waiting-for-jesus",
+        "score": 0.9264
       },
       {
-        "slug": "waiting-for-jesus",
-        "score": 0.9198
+        "slug": "st-joseph-in-the-incarnation-pope-francis",
+        "score": 0.9216
       },
       {
         "slug": "the-second-sunday-of-st-joseph-2026",
@@ -1221,12 +1221,12 @@
         "score": 0.9131
       },
       {
-        "slug": "self-denial",
-        "score": 0.9123
+        "slug": "poverty-and-detachment",
+        "score": 0.913
       },
       {
-        "slug": "life-of-childhood",
-        "score": 0.9118
+        "slug": "self-denial",
+        "score": 0.9123
       }
     ],
     "children-of-god": [
@@ -1537,10 +1537,6 @@
     ],
     "christmas": [
       {
-        "slug": "waiting-for-jesus",
-        "score": 0.9562
-      },
-      {
         "slug": "the-shepherds-and-peace",
         "score": 0.9536
       },
@@ -1567,6 +1563,10 @@
       {
         "slug": "simeon-and-anna",
         "score": 0.9281
+      },
+      {
+        "slug": "in-expectation-of-our-lord",
+        "score": 0.928
       }
     ],
     "christmas-day-2025": [
@@ -1599,7 +1599,7 @@
         "score": 0.906
       },
       {
-        "slug": "christmas",
+        "slug": "waiting-for-jesus",
         "score": 0.905
       }
     ],
@@ -1715,6 +1715,10 @@
         "score": 0.8933
       },
       {
+        "slug": "waiting-for-jesus",
+        "score": 0.8836
+      },
+      {
         "slug": "spiritual-childhood",
         "score": 0.8814
       },
@@ -1733,10 +1737,6 @@
       {
         "slug": "waiting-for-the-lord",
         "score": 0.8767
-      },
-      {
-        "slug": "our-sins-our-confession",
-        "score": 0.873
       }
     ],
     "conjugal-love": [
@@ -4703,10 +4703,6 @@
         "score": 0.9329
       },
       {
-        "slug": "waiting-for-jesus",
-        "score": 0.9283
-      },
-      {
         "slug": "christmas",
         "score": 0.928
       },
@@ -4729,6 +4725,10 @@
       {
         "slug": "patience-in-adversity",
         "score": 0.9179
+      },
+      {
+        "slug": "the-decree-of-caesar-augustus-and-the-journey-to-bethlehem",
+        "score": 0.9176
       }
     ],
     "in-the-heart-of-joseph-and-mary": [
@@ -6535,10 +6535,6 @@
     ],
     "mental-prayer": [
       {
-        "slug": "waiting-for-jesus",
-        "score": 0.9251
-      },
-      {
         "slug": "the-syrophoenician-woman",
         "score": 0.9165
       },
@@ -6565,6 +6561,10 @@
       {
         "slug": "fathers-day",
         "score": 0.9112
+      },
+      {
+        "slug": "the-eternal-high-priest",
+        "score": 0.9111
       }
     ],
     "mental-prayer-after-edward-leen": [
@@ -8746,35 +8746,35 @@
     "poverty-and-detachment": [
       {
         "slug": "st-nicholas-of-bari",
-        "score": 0.9399
+        "score": 0.941
       },
       {
         "slug": "the-parable-of-the-rich-young-man",
-        "score": 0.9296
+        "score": 0.9303
       },
       {
         "slug": "st-francis-of-assisi",
-        "score": 0.9271
+        "score": 0.9286
       },
       {
         "slug": "purity-of-the-heart",
-        "score": 0.9154
-      },
-      {
-        "slug": "cheerfulness",
-        "score": 0.9113
-      },
-      {
-        "slug": "the-parable-of-the-talents",
-        "score": 0.9112
+        "score": 0.9156
       },
       {
         "slug": "love-for-our-vocation",
-        "score": 0.911
+        "score": 0.914
+      },
+      {
+        "slug": "cheerfulness",
+        "score": 0.913
+      },
+      {
+        "slug": "the-parable-of-the-talents",
+        "score": 0.9129
       },
       {
         "slug": "obedience",
-        "score": 0.91
+        "score": 0.9124
       }
     ],
     "pray-for-the-dead": [
@@ -9144,7 +9144,7 @@
       },
       {
         "slug": "poverty-and-detachment",
-        "score": 0.9154
+        "score": 0.9156
       },
       {
         "slug": "reading-the-signs",
@@ -9208,7 +9208,7 @@
       },
       {
         "slug": "poverty-and-detachment",
-        "score": 0.9061
+        "score": 0.9069
       },
       {
         "slug": "purity-of-the-heart",
@@ -9407,11 +9407,11 @@
         "score": 0.9153
       },
       {
-        "slug": "st-nicholas-of-bari",
-        "score": 0.9089
+        "slug": "poverty-and-detachment",
+        "score": 0.9104
       },
       {
-        "slug": "poverty-and-detachment",
+        "slug": "st-nicholas-of-bari",
         "score": 0.9089
       },
       {
@@ -10514,7 +10514,7 @@
     "st-francis-of-assisi": [
       {
         "slug": "poverty-and-detachment",
-        "score": 0.9271
+        "score": 0.9286
       },
       {
         "slug": "humility-relying-on-god",
@@ -10559,10 +10559,6 @@
         "score": 0.901
       },
       {
-        "slug": "waiting-for-jesus",
-        "score": 0.9009
-      },
-      {
         "slug": "the-passion-of-st-john-the-baptist",
         "score": 0.8999
       },
@@ -10577,6 +10573,10 @@
       {
         "slug": "the-holy-innocents",
         "score": 0.8971
+      },
+      {
+        "slug": "the-epiphany",
+        "score": 0.8953
       }
     ],
     "st-gabriel": [
@@ -10729,10 +10729,6 @@
         "score": 0.9252
       },
       {
-        "slug": "waiting-for-jesus",
-        "score": 0.9196
-      },
-      {
         "slug": "gratitude-for-pope-benedict-xvi",
         "score": 0.9193
       },
@@ -10747,6 +10743,10 @@
       {
         "slug": "fraternity-in-the-work",
         "score": 0.9155
+      },
+      {
+        "slug": "obedience-in-bethlehem",
+        "score": 0.9147
       }
     ],
     "st-john-2025-ed": [
@@ -11073,10 +11073,6 @@
         "score": 0.9023
       },
       {
-        "slug": "waiting-for-jesus",
-        "score": 0.9015
-      },
-      {
         "slug": "mary-mother-of-god",
         "score": 0.901
       },
@@ -11087,6 +11083,10 @@
       {
         "slug": "christmas",
         "score": 0.8957
+      },
+      {
+        "slug": "the-light-streaming-from-bethlehem",
+        "score": 0.893
       }
     ],
     "st-joseph-in-the-incarnation-pope-francis": [
@@ -11097,10 +11097,6 @@
       {
         "slug": "the-creative-courage-of-st-joseph",
         "score": 0.9442
-      },
-      {
-        "slug": "waiting-for-jesus",
-        "score": 0.9381
       },
       {
         "slug": "st-joseph-and-the-setbacks-of-life",
@@ -11121,6 +11117,10 @@
       {
         "slug": "the-epiphany",
         "score": 0.9228
+      },
+      {
+        "slug": "at-st-josephs-side",
+        "score": 0.9216
       }
     ],
     "st-joseph-the-family-man": [
@@ -11534,7 +11534,7 @@
     "st-nicholas-of-bari": [
       {
         "slug": "poverty-and-detachment",
-        "score": 0.9399
+        "score": 0.941
       },
       {
         "slug": "purity-of-the-heart",
@@ -12955,8 +12955,8 @@
         "score": 0.9269
       },
       {
-        "slug": "waiting-for-jesus",
-        "score": 0.9224
+        "slug": "mary-mother-of-god",
+        "score": 0.9211
       }
     ],
     "the-apostolate": [
@@ -13461,12 +13461,12 @@
         "score": 0.8786
       },
       {
-        "slug": "purity-of-the-heart",
-        "score": 0.8777
+        "slug": "waiting-for-jesus",
+        "score": 0.8778
       },
       {
-        "slug": "the-magnificat",
-        "score": 0.8722
+        "slug": "purity-of-the-heart",
+        "score": 0.8777
       }
     ],
     "the-bent-over-woman": [
@@ -14125,16 +14125,16 @@
         "score": 0.8995
       },
       {
+        "slug": "poverty-and-detachment",
+        "score": 0.8979
+      },
+      {
         "slug": "temptation",
         "score": 0.897
       },
       {
         "slug": "ash-wednesday",
         "score": 0.8964
-      },
-      {
-        "slug": "poverty-and-detachment",
-        "score": 0.896
       },
       {
         "slug": "the-curing-of-the-man-with-an-unclean-spirit",
@@ -14167,10 +14167,6 @@
         "score": 0.9147
       },
       {
-        "slug": "waiting-for-jesus",
-        "score": 0.9145
-      },
-      {
         "slug": "the-decree-of-caesar-augustus-and-the-journey-to-bethlehem",
         "score": 0.9109
       },
@@ -14181,6 +14177,10 @@
       {
         "slug": "the-last-day-of-the-year-dec-31",
         "score": 0.9108
+      },
+      {
+        "slug": "anchored-in-hope",
+        "score": 0.9074
       }
     ],
     "the-day-of-joy": [
@@ -14223,10 +14223,6 @@
         "score": 0.9466
       },
       {
-        "slug": "waiting-for-jesus",
-        "score": 0.9389
-      },
-      {
         "slug": "st-joseph-in-the-incarnation-pope-francis",
         "score": 0.9319
       },
@@ -14249,6 +14245,10 @@
       {
         "slug": "simeon-and-anna",
         "score": 0.918
+      },
+      {
+        "slug": "the-holy-innocents",
+        "score": 0.9176
       }
     ],
     "the-dedication-of-the-basilica-of-st-john-lateran-2026": [
@@ -14495,10 +14495,6 @@
         "score": 0.9344
       },
       {
-        "slug": "waiting-for-jesus",
-        "score": 0.9252
-      },
-      {
         "slug": "st-joseph-in-the-incarnation-pope-francis",
         "score": 0.9228
       },
@@ -14521,6 +14517,10 @@
       {
         "slug": "the-baptism-of-jesus",
         "score": 0.9182
+      },
+      {
+        "slug": "the-creative-courage-of-st-joseph",
+        "score": 0.9181
       }
     ],
     "the-epiphany-of-our-lord-2027-edition": [
@@ -16547,10 +16547,6 @@
         "score": 0.921
       },
       {
-        "slug": "waiting-for-jesus",
-        "score": 0.9209
-      },
-      {
         "slug": "mary-mother-of-god",
         "score": 0.9209
       },
@@ -16561,6 +16557,10 @@
       {
         "slug": "the-epiphany",
         "score": 0.9179
+      },
+      {
+        "slug": "the-shepherds-and-peace",
+        "score": 0.9178
       }
     ],
     "the-last-things": [
@@ -16641,10 +16641,6 @@
         "score": 0.9254
       },
       {
-        "slug": "waiting-for-jesus",
-        "score": 0.9224
-      },
-      {
         "slug": "the-mystery-of-the-incarnation",
         "score": 0.9206
       },
@@ -16663,6 +16659,10 @@
       {
         "slug": "the-shepherds-and-peace",
         "score": 0.9163
+      },
+      {
+        "slug": "in-expectation-of-our-lord",
+        "score": 0.9162
       }
     ],
     "the-lords-day": [
@@ -17416,7 +17416,7 @@
     "the-parable-of-the-rich-young-man": [
       {
         "slug": "poverty-and-detachment",
-        "score": 0.9296
+        "score": 0.9303
       },
       {
         "slug": "rich-before-god",
@@ -18617,10 +18617,6 @@
         "score": 0.9162
       },
       {
-        "slug": "waiting-for-jesus",
-        "score": 0.9157
-      },
-      {
         "slug": "the-epiphany",
         "score": 0.9146
       },
@@ -18635,6 +18631,10 @@
       {
         "slug": "gratitude-for-pope-benedict-xvi",
         "score": 0.9115
+      },
+      {
+        "slug": "the-creative-courage-of-st-joseph",
+        "score": 0.9089
       }
     ],
     "the-seat-of-honor": [
@@ -18813,10 +18813,6 @@
         "score": 0.9536
       },
       {
-        "slug": "waiting-for-jesus",
-        "score": 0.9405
-      },
-      {
         "slug": "obedience-in-bethlehem",
         "score": 0.9266
       },
@@ -18839,6 +18835,10 @@
       {
         "slug": "simeon-and-anna",
         "score": 0.9184
+      },
+      {
+        "slug": "the-last-day-of-the-year-dec-31",
+        "score": 0.9178
       }
     ],
     "the-sixth-sunday-of-st-joseph-2026": [
@@ -19611,16 +19611,16 @@
         "score": 0.9077
       },
       {
-        "slug": "waiting-for-jesus",
-        "score": 0.907
-      },
-      {
         "slug": "st-joseph-in-the-incarnation-pope-francis",
         "score": 0.9069
       },
       {
         "slug": "christmas",
         "score": 0.9055
+      },
+      {
+        "slug": "patience",
+        "score": 0.9044
       }
     ],
     "the-will-of-god": [
@@ -20407,36 +20407,36 @@
     ],
     "waiting-for-jesus": [
       {
-        "slug": "christmas",
-        "score": 0.9562
+        "slug": "at-st-josephs-side",
+        "score": 0.9264
       },
       {
-        "slug": "the-shepherds-and-peace",
-        "score": 0.9405
+        "slug": "watchfulness",
+        "score": 0.9197
       },
       {
-        "slug": "the-decree-of-caesar-augustus-and-the-journey-to-bethlehem",
-        "score": 0.9389
+        "slug": "christmas-day-2025",
+        "score": 0.905
       },
       {
-        "slug": "st-joseph-in-the-incarnation-pope-francis",
-        "score": 0.9381
+        "slug": "advent-season",
+        "score": 0.8976
       },
       {
-        "slug": "in-expectation-of-our-lord",
-        "score": 0.9283
+        "slug": "true-prayer",
+        "score": 0.8937
       },
       {
-        "slug": "st-joseph-the-family-man",
-        "score": 0.9253
+        "slug": "do-not-be-afraid",
+        "score": 0.8929
       },
       {
-        "slug": "the-epiphany",
-        "score": 0.9252
+        "slug": "the-apostolate-of-the-home",
+        "score": 0.892
       },
       {
-        "slug": "mental-prayer",
-        "score": 0.9251
+        "slug": "the-joy-of-the-journey-to-bethlehem",
+        "score": 0.8884
       }
     ],
     "waiting-for-the-lord": [
@@ -20517,6 +20517,10 @@
         "score": 0.9283
       },
       {
+        "slug": "waiting-for-jesus",
+        "score": 0.9197
+      },
+      {
         "slug": "waiting-for-the-lord",
         "score": 0.9131
       },
@@ -20535,10 +20539,6 @@
       {
         "slug": "the-last-day-of-the-liturgical-year-vigilance",
         "score": 0.9
-      },
-      {
-        "slug": "do-not-be-afraid",
-        "score": 0.899
       }
     ],
     "when-i-am-weak-then-i-am-strong": [

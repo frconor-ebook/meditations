@@ -8,7 +8,7 @@ prev_slug: plan-of-life
 prev_title: "Plan of Life"
 next_slug: pray-for-the-dead
 next_title: "Pray for the Dead"
-related: [{"slug": "st-nicholas-of-bari", "title": "St. Nicholas of Bari"}, {"slug": "the-parable-of-the-rich-young-man", "title": "The Parable of the Rich Young Man"}, {"slug": "st-francis-of-assisi", "title": "St. Francis of Assisi"}, {"slug": "purity-of-the-heart", "title": "Purity of the Heart"}, {"slug": "cheerfulness", "title": "Cheerfulness"}]
+related: [{"slug": "st-nicholas-of-bari", "title": "St. Nicholas of Bari"}, {"slug": "the-parable-of-the-rich-young-man", "title": "The Parable of the Rich Young Man"}, {"slug": "st-francis-of-assisi", "title": "St. Francis of Assisi"}, {"slug": "purity-of-the-heart", "title": "Purity of the Heart"}, {"slug": "love-for-our-vocation", "title": "Love for Our Vocation"}]
 ---
 
 By Fr. Conor Donnelly
@@ -47,7 +47,7 @@ When Our Lord was born in Bethlehem, His very birth wanted to speak to us about 
 
 Our Lord came into the world with nothing and He's going to go out of the world also with nothing, except the wood of the Cross. In this, He wanted to teach us the very relative value of material things.
 
-It makes a lot of sense to be light. Imagine after you die, in the following days or a week later, when your children or your family come to clean out your cabinet, or your wardrobe, or your office desk. What will they say? 'Why did he not get rid of all of this rubbish, all these papers, a long time ago?'
+It makes a lot of sense to be light. Imagine after you die, in the following days or a week later, when your children or your family come to clean out your cabinet, or your wardrobe, or your office desk, what will they say? 'Why did he not get rid of all of this rubbish, all these papers, a long time ago?'
 
 From time to time, it's good to go through the things that we have or the things that we use and see: "Have I used this thing in the last twelve months?"
 
@@ -157,7 +157,7 @@ I was on duty one night in a 450-bed hospital, and beside us there was a private
 
 I was brought into the room where there was a man dying of cancer. He was going to die that night. He was fairly young, early 50s. His family were around his bed.
 
-When I came in, he asked them to leave, and then he took a hold of my wrist. His hand was already cold and clammy. Death had already begun to creep into his body.
+When I came in, he asked them to leave, and then he took hold of my wrist. His hand was already cold and clammy. Death had already begun to creep into his body.
 
 He looked at me with a look of terror in his eyes and said, "Doctor, don't let me die."
 
