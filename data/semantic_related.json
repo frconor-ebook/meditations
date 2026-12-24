@@ -129,16 +129,16 @@
         "score": 0.942
       },
       {
-        "slug": "the-incarnation-and-the-eucharist",
-        "score": 0.9372
-      },
-      {
         "slug": "the-real-presence-after-thomas-mcgovern",
         "score": 0.9358
       },
       {
         "slug": "loving-the-liturgy",
         "score": 0.9353
+      },
+      {
+        "slug": "the-incarnation-and-the-eucharist",
+        "score": 0.9341
       }
     ],
     "abandonment": [
@@ -551,10 +551,6 @@
     ],
     "appreciating-the-gift": [
       {
-        "slug": "the-incarnation-and-the-eucharist",
-        "score": 0.9514
-      },
-      {
         "slug": "inestimable-gift",
         "score": 0.9498
       },
@@ -569,6 +565,10 @@
       {
         "slug": "rediscover-the-gift",
         "score": 0.9433
+      },
+      {
+        "slug": "the-incarnation-and-the-eucharist",
+        "score": 0.9386
       },
       {
         "slug": "the-real-presence-after-thomas-mcgovern",
@@ -1655,6 +1655,10 @@
         "score": 0.907
       },
       {
+        "slug": "the-incarnation-and-the-eucharist",
+        "score": 0.9037
+      },
+      {
         "slug": "the-real-presence-after-thomas-mcgovern",
         "score": 0.9018
       },
@@ -1665,10 +1669,6 @@
       {
         "slug": "the-day-of-joy",
         "score": 0.8949
-      },
-      {
-        "slug": "christs-eternal-priesthood",
-        "score": 0.8945
       }
     ],
     "clean-of-heart": [
@@ -1991,12 +1991,12 @@
         "score": 0.9129
       },
       {
-        "slug": "the-incarnation-and-the-eucharist",
-        "score": 0.9105
-      },
-      {
         "slug": "a-mystery-to-be-lived",
         "score": 0.9077
+      },
+      {
+        "slug": "the-incarnation-and-the-eucharist",
+        "score": 0.9072
       },
       {
         "slug": "rediscover-the-gift",
@@ -4805,16 +4805,16 @@
         "score": 0.9556
       },
       {
-        "slug": "the-incarnation-and-the-eucharist",
-        "score": 0.9507
-      },
-      {
         "slug": "appreciating-the-gift",
         "score": 0.9498
       },
       {
         "slug": "a-mystery-to-be-lived",
         "score": 0.942
+      },
+      {
+        "slug": "the-incarnation-and-the-eucharist",
+        "score": 0.9378
       },
       {
         "slug": "christs-eternal-priesthood",
@@ -5965,16 +5965,16 @@
         "score": 0.9264
       },
       {
+        "slug": "the-incarnation-and-the-eucharist",
+        "score": 0.9234
+      },
+      {
         "slug": "the-day-of-joy",
         "score": 0.9197
       },
       {
         "slug": "the-seed-of-eternal-life",
         "score": 0.9184
-      },
-      {
-        "slug": "the-incarnation-and-the-eucharist",
-        "score": 0.9182
       },
       {
         "slug": "rediscover-the-gift",
@@ -9305,16 +9305,16 @@
         "score": 0.9349
       },
       {
-        "slug": "the-incarnation-and-the-eucharist",
-        "score": 0.932
-      },
-      {
         "slug": "the-seed-of-eternal-life",
         "score": 0.9244
       },
       {
         "slug": "taking-the-bread",
         "score": 0.9243
+      },
+      {
+        "slug": "the-incarnation-and-the-eucharist",
+        "score": 0.9231
       },
       {
         "slug": "the-real-presence-after-thomas-mcgovern",
@@ -11999,12 +11999,12 @@
         "score": 0.8816
       },
       {
-        "slug": "true-and-false-freedom",
-        "score": 0.8772
+        "slug": "the-incarnation-and-the-eucharist",
+        "score": 0.8809
       },
       {
-        "slug": "st-teresa-of-avila-after-edward-leen",
-        "score": 0.8736
+        "slug": "true-and-false-freedom",
+        "score": 0.8772
       }
     ],
     "st-thomas": [
@@ -12357,6 +12357,10 @@
         "score": 0.9243
       },
       {
+        "slug": "the-incarnation-and-the-eucharist",
+        "score": 0.924
+      },
+      {
         "slug": "the-seed-of-eternal-life",
         "score": 0.9205
       },
@@ -12367,10 +12371,6 @@
       {
         "slug": "a-mystery-to-be-lived",
         "score": 0.9172
-      },
-      {
-        "slug": "the-incarnation-and-the-eucharist",
-        "score": 0.9093
       },
       {
         "slug": "appreciating-the-gift",
@@ -13691,6 +13691,10 @@
         "score": 0.8817
       },
       {
+        "slug": "the-incarnation-and-the-eucharist",
+        "score": 0.8812
+      },
+      {
         "slug": "daily-mass",
         "score": 0.8776
       },
@@ -13701,10 +13705,6 @@
       {
         "slug": "the-vocation-of-our-lady",
         "score": 0.8758
-      },
-      {
-        "slug": "the-bread-of-life",
-        "score": 0.8749
       }
     ],
     "the-canonization-of-st-josemaria-escriva": [
@@ -14197,10 +14197,6 @@
         "score": 0.9349
       },
       {
-        "slug": "the-incarnation-and-the-eucharist",
-        "score": 0.9241
-      },
-      {
         "slug": "inestimable-gift",
         "score": 0.92
       },
@@ -14211,6 +14207,10 @@
       {
         "slug": "loving-the-liturgy",
         "score": 0.9197
+      },
+      {
+        "slug": "the-incarnation-and-the-eucharist",
+        "score": 0.9167
       },
       {
         "slug": "christs-eternal-priesthood",
@@ -14593,6 +14593,10 @@
     ],
     "the-eucharist-and-love": [
       {
+        "slug": "the-incarnation-and-the-eucharist",
+        "score": 0.9248
+      },
+      {
         "slug": "taking-the-bread",
         "score": 0.9176
       },
@@ -14607,10 +14611,6 @@
       {
         "slug": "knowing-loving-and-living-the-eucharist",
         "score": 0.9067
-      },
-      {
-        "slug": "the-incarnation-and-the-eucharist",
-        "score": 0.8984
       },
       {
         "slug": "appreciating-the-gift",
@@ -14651,12 +14651,12 @@
         "score": 0.8941
       },
       {
-        "slug": "rediscover-the-gift",
-        "score": 0.889
+        "slug": "the-incarnation-and-the-eucharist",
+        "score": 0.8932
       },
       {
-        "slug": "a-mystery-to-be-lived",
-        "score": 0.8873
+        "slug": "rediscover-the-gift",
+        "score": 0.889
       }
     ],
     "the-exaltation-of-the-holy-cross": [
@@ -15607,8 +15607,8 @@
         "score": 0.8277
       },
       {
-        "slug": "st-john-henry-newman-on-the-laity",
-        "score": 0.8236
+        "slug": "the-incarnation-and-the-eucharist",
+        "score": 0.8241
       }
     ],
     "the-grandfather": [
@@ -16151,8 +16151,8 @@
         "score": 0.8575
       },
       {
-        "slug": "gods-bridge-builder",
-        "score": 0.8539
+        "slug": "the-incarnation-and-the-eucharist",
+        "score": 0.8557
       }
     ],
     "the-imagination-and-interior-mortification": [
@@ -16327,36 +16327,36 @@
     ],
     "the-incarnation-and-the-eucharist": [
       {
-        "slug": "appreciating-the-gift",
-        "score": 0.9514
-      },
-      {
-        "slug": "inestimable-gift",
-        "score": 0.9507
-      },
-      {
         "slug": "the-real-presence-after-thomas-mcgovern",
-        "score": 0.9473
-      },
-      {
-        "slug": "a-mystery-to-be-lived",
-        "score": 0.9372
-      },
-      {
-        "slug": "rediscover-the-gift",
-        "score": 0.932
+        "score": 0.9421
       },
       {
         "slug": "the-seed-of-eternal-life",
-        "score": 0.9305
+        "score": 0.9398
+      },
+      {
+        "slug": "appreciating-the-gift",
+        "score": 0.9386
+      },
+      {
+        "slug": "inestimable-gift",
+        "score": 0.9378
+      },
+      {
+        "slug": "a-mystery-to-be-lived",
+        "score": 0.9341
       },
       {
         "slug": "christs-eternal-priesthood",
         "score": 0.9291
       },
       {
-        "slug": "the-day-of-joy",
-        "score": 0.9241
+        "slug": "the-eucharist-and-love",
+        "score": 0.9248
+      },
+      {
+        "slug": "taking-the-bread",
+        "score": 0.924
       }
     ],
     "the-infinite-love-of-god": [
@@ -18300,7 +18300,7 @@
     "the-real-presence-after-thomas-mcgovern": [
       {
         "slug": "the-incarnation-and-the-eucharist",
-        "score": 0.9473
+        "score": 0.9421
       },
       {
         "slug": "appreciating-the-gift",
@@ -18712,7 +18712,7 @@
       },
       {
         "slug": "the-incarnation-and-the-eucharist",
-        "score": 0.9305
+        "score": 0.9398
       },
       {
         "slug": "appreciating-the-gift",
@@ -20071,6 +20071,10 @@
         "score": 0.9061
       },
       {
+        "slug": "the-incarnation-and-the-eucharist",
+        "score": 0.8865
+      },
+      {
         "slug": "interior-peace",
         "score": 0.8858
       },
@@ -20093,10 +20097,6 @@
       {
         "slug": "rediscover-the-gift",
         "score": 0.8659
-      },
-      {
-        "slug": "the-incarnation-and-the-eucharist",
-        "score": 0.8633
       }
     ],
     "true-prayer": [

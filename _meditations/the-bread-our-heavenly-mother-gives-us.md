@@ -8,7 +8,7 @@ prev_slug: the-blind-man
 prev_title: "The Blind Man"
 next_slug: the-bread-of-life
 next_title: "The Bread of Life"
-related: [{"slug": "knowing-loving-and-living-the-eucharist", "title": "Knowing, Loving, and Living the Eucharist"}, {"slug": "taking-the-bread", "title": "Taking the Bread"}, {"slug": "the-eucharist-and-love", "title": "The Eucharist and Love"}, {"slug": "the-one-who-gives-us-jesus", "title": "The One Who Gives Us Jesus"}, {"slug": "daily-mass", "title": "Daily Mass"}]
+related: [{"slug": "knowing-loving-and-living-the-eucharist", "title": "Knowing, Loving, and Living the Eucharist"}, {"slug": "taking-the-bread", "title": "Taking the Bread"}, {"slug": "the-eucharist-and-love", "title": "The Eucharist and Love"}, {"slug": "the-one-who-gives-us-jesus", "title": "The One Who Gives Us Jesus"}, {"slug": "the-incarnation-and-the-eucharist", "title": "The Incarnation and the Eucharist"}]
 ---
 
 By Fr. Conor Donnelly
