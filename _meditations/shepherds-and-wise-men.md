@@ -8,7 +8,7 @@ prev_slug: serving-one-master
 prev_title: "Serving One Master"
 next_slug: sick-and-you-visited-me
 next_title: "Sick and You Visited Me"
-related: [{"slug": "the-infinity-of-littleness", "title": "The Infinity of Littleness"}, {"slug": "the-epiphany-of-our-lord-2027-edition", "title": "The Epiphany of Our Lord (2027 Edition)"}, {"slug": "the-depths-of-simplicity", "title": "The Depths of Simplicity"}, {"slug": "love-for-the-bishop", "title": "Love for the Bishop"}, {"slug": "the-adoration-of-the-kings", "title": "The Adoration of the Kings"}]
+related: [{"slug": "the-infinity-of-littleness", "title": "The Infinity of Littleness"}, {"slug": "the-epiphany-of-our-lord-2027-edition", "title": "The Epiphany of Our Lord (2027 Edition)"}, {"slug": "the-depths-of-simplicity", "title": "The Depths of Simplicity"}, {"slug": "the-mystery-of-the-incarnation", "title": "The Mystery of the Incarnation"}, {"slug": "love-for-the-bishop", "title": "Love for the Bishop"}]
 ---
 
 

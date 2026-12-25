@@ -1527,12 +1527,12 @@
         "score": 0.8415
       },
       {
-        "slug": "the-narrow-path",
-        "score": 0.8385
+        "slug": "the-mystery-of-the-incarnation",
+        "score": 0.8387
       },
       {
-        "slug": "i-am-the-vine",
-        "score": 0.8375
+        "slug": "the-narrow-path",
+        "score": 0.8385
       }
     ],
     "christmas": [
@@ -6335,10 +6335,6 @@
         "score": 0.9498
       },
       {
-        "slug": "the-mystery-of-the-incarnation",
-        "score": 0.9274
-      },
-      {
         "slug": "mothers-day",
         "score": 0.9249
       },
@@ -6361,6 +6357,10 @@
       {
         "slug": "our-lady-help-of-christians",
         "score": 0.9135
+      },
+      {
+        "slug": "mother-of-the-church",
+        "score": 0.9124
       }
     ],
     "mary-mother-of-god-2027-edition": [
@@ -7073,8 +7073,8 @@
         "score": 0.9018
       },
       {
-        "slug": "the-mystery-of-the-incarnation",
-        "score": 0.9017
+        "slug": "divine-filiation",
+        "score": 0.9013
       }
     ],
     "on-formation": [
@@ -8115,10 +8115,6 @@
         "score": 0.9188
       },
       {
-        "slug": "the-mystery-of-the-incarnation",
-        "score": 0.9111
-      },
-      {
         "slug": "mary-mother-of-god",
         "score": 0.9103
       },
@@ -8129,6 +8125,10 @@
       {
         "slug": "mother-of-the-church",
         "score": 0.9076
+      },
+      {
+        "slug": "the-parable-of-the-wedding-feast",
+        "score": 0.9074
       }
     ],
     "our-ladys-fidelity": [
@@ -8889,10 +8889,6 @@
         "score": 0.9005
       },
       {
-        "slug": "the-mystery-of-the-incarnation",
-        "score": 0.8984
-      },
-      {
         "slug": "mother-of-the-church",
         "score": 0.897
       },
@@ -8911,6 +8907,10 @@
       {
         "slug": "the-gift-of-fear-of-the-lord",
         "score": 0.8918
+      },
+      {
+        "slug": "enlarging-the-heart",
+        "score": 0.8917
       }
     ],
     "preparing-to-receive-jesus": [
@@ -9743,6 +9743,10 @@
         "score": 0.8575
       },
       {
+        "slug": "the-mystery-of-the-incarnation",
+        "score": 0.844
+      },
+      {
         "slug": "love-for-the-bishop",
         "score": 0.8413
       },
@@ -9757,10 +9761,6 @@
       {
         "slug": "finding-jesus",
         "score": 0.8319
-      },
-      {
-        "slug": "the-beauty-of-the-manger",
-        "score": 0.8312
       }
     ],
     "sick-and-you-visited-me": [
@@ -11057,10 +11057,6 @@
     ],
     "st-joseph-and-the-treasure-of-silence": [
       {
-        "slug": "the-mystery-of-the-incarnation",
-        "score": 0.9177
-      },
-      {
         "slug": "the-decree-of-caesar-augustus-and-the-journey-to-bethlehem",
         "score": 0.9071
       },
@@ -11087,6 +11083,10 @@
       {
         "slug": "the-light-streaming-from-bethlehem",
         "score": 0.893
+      },
+      {
+        "slug": "the-epiphany",
+        "score": 0.8927
       }
     ],
     "st-joseph-in-the-incarnation-pope-francis": [
@@ -12935,10 +12935,6 @@
         "score": 0.9416
       },
       {
-        "slug": "the-mystery-of-the-incarnation",
-        "score": 0.9346
-      },
-      {
         "slug": "in-expectation-of-our-lord",
         "score": 0.9329
       },
@@ -12957,6 +12953,10 @@
       {
         "slug": "mary-mother-of-god",
         "score": 0.9211
+      },
+      {
+        "slug": "the-visitation-of-our-lady",
+        "score": 0.9178
       }
     ],
     "the-apostolate": [
@@ -13437,6 +13437,10 @@
     ],
     "the-beauty-of-the-manger": [
       {
+        "slug": "the-mystery-of-the-incarnation",
+        "score": 0.9091
+      },
+      {
         "slug": "advent-season",
         "score": 0.9041
       },
@@ -13463,10 +13467,6 @@
       {
         "slug": "waiting-for-jesus",
         "score": 0.8778
-      },
-      {
-        "slug": "purity-of-the-heart",
-        "score": 0.8777
       }
     ],
     "the-bent-over-woman": [
@@ -16045,12 +16045,12 @@
         "score": 0.8764
       },
       {
-        "slug": "do-not-be-afraid",
+        "slug": "the-mystery-of-the-incarnation",
         "score": 0.8743
       },
       {
-        "slug": "finding-jesus",
-        "score": 0.874
+        "slug": "do-not-be-afraid",
+        "score": 0.8743
       }
     ],
     "the-holy-name-of-mary": [
@@ -16641,10 +16641,6 @@
         "score": 0.9254
       },
       {
-        "slug": "the-mystery-of-the-incarnation",
-        "score": 0.9206
-      },
-      {
         "slug": "christ-the-light",
         "score": 0.919
       },
@@ -16663,6 +16659,10 @@
       {
         "slug": "in-expectation-of-our-lord",
         "score": 0.9162
+      },
+      {
+        "slug": "conscience-the-light-of-the-soul",
+        "score": 0.9159
       }
     ],
     "the-lords-day": [
@@ -17041,36 +17041,36 @@
     ],
     "the-mystery-of-the-incarnation": [
       {
-        "slug": "the-annunciation-advent",
-        "score": 0.9346
+        "slug": "the-beauty-of-the-manger",
+        "score": 0.9091
       },
       {
-        "slug": "mary-mother-of-god",
-        "score": 0.9274
+        "slug": "christmas-day-2025",
+        "score": 0.8994
       },
       {
-        "slug": "the-sacred-humanity-of-jesus",
-        "score": 0.925
+        "slug": "purity-of-the-heart",
+        "score": 0.8959
       },
       {
-        "slug": "the-light-streaming-from-bethlehem",
-        "score": 0.9206
+        "slug": "the-immaculate-conception-dec-8",
+        "score": 0.8931
       },
       {
-        "slug": "christmas",
-        "score": 0.9205
+        "slug": "the-magnificat",
+        "score": 0.8907
       },
       {
-        "slug": "st-joseph-and-the-treasure-of-silence",
-        "score": 0.9177
+        "slug": "advent-season",
+        "score": 0.8882
       },
       {
-        "slug": "our-ladys-fidelity",
-        "score": 0.9151
+        "slug": "presence-of-god",
+        "score": 0.8881
       },
       {
-        "slug": "in-expectation-of-our-lord",
-        "score": 0.9132
+        "slug": "spiritual-childhood",
+        "score": 0.8872
       }
     ],
     "the-narrow-gate": [
@@ -18477,10 +18477,6 @@
         "score": 0.9254
       },
       {
-        "slug": "the-mystery-of-the-incarnation",
-        "score": 0.925
-      },
-      {
         "slug": "the-annunciation",
         "score": 0.9245
       },
@@ -18499,6 +18495,10 @@
       {
         "slug": "gratitude-for-pope-benedict-xvi",
         "score": 0.918
+      },
+      {
+        "slug": "st-joseph-in-the-incarnation-pope-francis",
+        "score": 0.9171
       }
     ],
     "the-saints-day-of-the-prelate": [
@@ -18765,12 +18765,12 @@
         "score": 0.8632
       },
       {
-        "slug": "the-mystery-of-the-incarnation",
-        "score": 0.8632
-      },
-      {
         "slug": "our-lady-woman-of-the-eucharist",
         "score": 0.8612
+      },
+      {
+        "slug": "st-joseph-and-the-treasure-of-silence",
+        "score": 0.8602
       }
     ],
     "the-seventh-sunday-of-st-joseph-2026": [
@@ -18953,6 +18953,10 @@
         "score": 0.8875
       },
       {
+        "slug": "the-mystery-of-the-incarnation",
+        "score": 0.8681
+      },
+      {
         "slug": "the-first-sunday-of-st-joseph-2026",
         "score": 0.8665
       },
@@ -18971,10 +18975,6 @@
       {
         "slug": "the-solemnity-of-st-joseph-2026",
         "score": 0.8616
-      },
-      {
-        "slug": "children-of-god",
-        "score": 0.8589
       }
     ],
     "the-solemnity-of-the-assumption": [

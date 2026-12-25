@@ -8,7 +8,7 @@ prev_slug: preparing-for-retreat
 prev_title: "Preparing for Retreat"
 next_slug: preparing-to-receive-jesus
 next_title: "Preparing to Receive Jesus"
-related: [{"slug": "anchored-in-hope", "title": "Anchored in Hope"}, {"slug": "the-sacred-humanity-of-jesus", "title": "The Sacred Humanity of Jesus"}, {"slug": "the-mystery-of-the-incarnation", "title": "The Mystery of the Incarnation"}, {"slug": "mother-of-the-church", "title": "Mother of the Church"}, {"slug": "all-souls", "title": "All Souls"}]
+related: [{"slug": "anchored-in-hope", "title": "Anchored in Hope"}, {"slug": "the-sacred-humanity-of-jesus", "title": "The Sacred Humanity of Jesus"}, {"slug": "mother-of-the-church", "title": "Mother of the Church"}, {"slug": "all-souls", "title": "All Souls"}, {"slug": "gratitude-for-pope-benedict-xvi", "title": "Gratitude for Pope Benedict XVI"}]
 ---
 
 By Fr. Conor Donnelly
