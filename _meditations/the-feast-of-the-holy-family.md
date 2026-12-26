@@ -8,7 +8,7 @@ prev_slug: the-feast-of-the-archangels-2026
 prev_title: "The Feast of the Archangels (2026)"
 next_slug: the-feast-of-the-holy-innocents-2025
 next_title: "The Feast of the Holy Innocents, 2025"
-related: [{"slug": "the-magnificat", "title": "The Magnificat"}, {"slug": "the-apostolate-of-the-home", "title": "The Apostolate of the Home"}, {"slug": "the-grandfather", "title": "The Grandfather"}, {"slug": "passionately-loving-the-world", "title": "Passionately Loving the World"}, {"slug": "heart-in-the-family", "title": "Heart in the Family"}]
+related: [{"slug": "the-apostolate-of-the-home", "title": "The Apostolate of the Home"}, {"slug": "the-magnificat", "title": "The Magnificat"}, {"slug": "the-grandfather", "title": "The Grandfather"}, {"slug": "passionately-loving-the-world", "title": "Passionately Loving the World"}, {"slug": "heart-in-the-family", "title": "Heart in the Family"}]
 ---
 
 By Fr. Conor Donnelly
@@ -57,7 +57,7 @@ St. Josemaría gave it as a goal that we should try and be very good "friends wi
 
 The soul of each child is a jewel that has been entrusted to you---to take care of that jewel, to polish it up, to form it, to shape it, so that that jewel can take its place in heaven for all eternity.
 
-Lord, may we never lose sight of this great formative role that you want for our lives in building up great families, great children, men and women who can take their place in society, who can build a culture of life and a civilization of love.
+Lord, may we never lose sight of this great formative role that you want for our lives in building up great families, great children, men and women who can take their place in society, who can build a "culture of life" (John Paul II, Encyclical, *Evangelium vitae*, Points 77, 95, March 25, 1995) and a "civilization of love" (*ibid*.*,* *Letter to Families*, February 2, 1994).
 
 The Church places so many wonderful and beautiful goals before our eyes. Somebody said once, if the answers to the problems of the family in the world don't come from the Catholic Church, they're not going to come from anywhere, because we have all the truth. We have all the light. We have the "tidings of great joy, which shall be to all the people" (Luke 2:10).
 
@@ -75,7 +75,7 @@ St. Josemaría used to say that we are a small corner of the house of Nazareth. 
 
 Every little detail comes to be important. At Christmas, there's very much a time for family, for detail, to see how we can make that message more effective.
 
-We all form part of that home. "We've received the same vocation to bring within our soul the warmth of Christ's love to our family life, whether it's in the houses or centers of Opus Dei, or in the family homes," he says, "in which most of my daughters and sons live."
+We all form part of that home. "We've received the same vocation to bring within our soul the warmth of Christ's love to our family life, whether it's in the houses or centers of Opus Dei, or in the family homes," he says, "in which most of my daughters and sons live" (*ibid*.).
 
 In this way, the home of Nazareth is made present in many physical places in the world which have been prepared by God to give a fitting welcome to His Son.
 
@@ -163,19 +163,19 @@ On this feast of the Holy Family, we could thank God for our family, for the fac
 
 I heard about a priest who passed away recently and spent thirty years in a wheelchair. In an interview, he said he thanked God very particularly for the mother that He gave him on this earth (*cf*. Luis de Moya, *Home of the Mother* magazine, September 10, 2007). It's a very beautiful statement.
 
-The mother of the priest, of all mothers, the mother is the Queen of the Holy. Try and see on this Feast of the Holy Family what you can do for your mother living on this earth.
+The mother of the priest, of all mothers, the mother is the Queen of the home. Try and see on this Feast of the Holy Family what you can do for your mother living on this earth.
 
 In this coming year that's coming in, we'll try and see, this year and for the rest of your life, how we can help mothers. We hear an awful lot about women, women, women at the United Nations. But the Catholic Church talks about mothers, mothers, mothers.
 
 We all have to do something more for mothers. Let them be more respected, more revered. In Christianity, maternity is something sacred. One concrete little thing: when you see a mother with small children, try and say something complimentary about the small children: 'What a beautiful child' or 'What a lovely little girl, the little baby.'
 
-Or if you see a pregnant woman, try and help her to get on the bus first, or on the *matatu* first, or to go forward in the line in the supermarket---some little detail that doesn't cost anything, either money or time, but does show a great reverence for mothers.
+Or if you see a pregnant woman, try and help her to get on the bus first, or on the *matatu* first, or to go forward in the line in the supermarket---some little detail that doesn't cost anything, either money or time, but does show a great reverence for mothers.There's now reverence for mothers.
 
-There's now reverence for mothers. We sort of also lift up the Mother of God in her maternity, which is what these feast days ought to speak to us about: the divine maternity.
+We sort of also lift up the Mother of God in her maternity, which is what these feast days ought to speak to us about: the divine maternity.
 
 There's something divine in every maternity. We have to try and revere mothers, lift them up, help them, support them. If we can do something to help the maternity health services all over the country, which in some countries leave a lot to be desired, let's see what we can do.
 
-We have to change the world in favor of mothers. Bring a whole new orientation.
+We can change the world in favor of mothers. Bring a whole new orientation.
 
 As the Divine Mother speaks to us from Bethlehem, that surely must be one of the great messages that she gives to us, encouraging us to do something great for mothers in the time that's left to us in this world.
 

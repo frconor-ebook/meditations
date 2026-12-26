@@ -8,7 +8,7 @@ prev_slug: the-light-streaming-from-bethlehem
 prev_title: "The Light Streaming from Bethlehem"
 next_slug: the-lords-day
 next_title: "The Lord\u2019s Day"
-related: [{"slug": "the-way-the-truth-and-the-life", "title": "The Way, the Truth, and the Life"}, {"slug": "the-depths-of-simplicity", "title": "The Depths of Simplicity"}, {"slug": "the-artisan-of-nazareth", "title": "The Artisan of Nazareth"}, {"slug": "eternal-life", "title": "Eternal Life"}, {"slug": "gods-bridge-builder", "title": "God\u2019s Bridge-Builder"}]
+related: [{"slug": "the-way-the-truth-and-the-life", "title": "The Way, the Truth, and the Life"}, {"slug": "shepherds-and-wise-men", "title": "Shepherds and Wise Men"}, {"slug": "the-depths-of-simplicity", "title": "The Depths of Simplicity"}, {"slug": "the-artisan-of-nazareth", "title": "The Artisan of Nazareth"}, {"slug": "eternal-life", "title": "Eternal Life"}]
 ---
 
 

@@ -639,16 +639,16 @@
         "score": 0.9069
       },
       {
+        "slug": "the-feast-of-the-holy-family",
+        "score": 0.9063
+      },
+      {
         "slug": "childrena-gift-of-god",
         "score": 0.9056
       },
       {
         "slug": "the-magnificat",
         "score": 0.9052
-      },
-      {
-        "slug": "the-feast-of-the-holy-family",
-        "score": 0.9024
       }
     ],
     "at-the-school-of-mary": [
@@ -1285,12 +1285,12 @@
         "score": 0.9256
       },
       {
-        "slug": "the-canonization-of-st-josemaria-escriva",
-        "score": 0.9175
+        "slug": "the-feast-of-the-holy-family",
+        "score": 0.9179
       },
       {
-        "slug": "the-feast-of-the-holy-family",
-        "score": 0.9169
+        "slug": "the-canonization-of-st-josemaria-escriva",
+        "score": 0.9175
       },
       {
         "slug": "st-monica",
@@ -2823,8 +2823,8 @@
         "score": 0.8635
       },
       {
-        "slug": "the-artisan-of-nazareth",
-        "score": 0.8602
+        "slug": "shepherds-and-wise-men",
+        "score": 0.8604
       }
     ],
     "even-the-hairs-of-your-head": [
@@ -3227,12 +3227,12 @@
         "score": 0.9141
       },
       {
-        "slug": "piety",
-        "score": 0.9129
+        "slug": "the-feast-of-the-holy-family",
+        "score": 0.9133
       },
       {
-        "slug": "the-feast-of-the-holy-family",
-        "score": 0.9122
+        "slug": "piety",
+        "score": 0.9129
       }
     ],
     "forming-saints-in-the-domestic-church-easter": [
@@ -3567,12 +3567,12 @@
         "score": 0.876
       },
       {
-        "slug": "divine-intimacies",
-        "score": 0.8705
+        "slug": "shepherds-and-wise-men",
+        "score": 0.8714
       },
       {
-        "slug": "the-king-of-hearts",
-        "score": 0.8686
+        "slug": "divine-intimacies",
+        "score": 0.8705
       }
     ],
     "generosity": [
@@ -3771,12 +3771,12 @@
         "score": 0.8777
       },
       {
-        "slug": "the-infinity-of-littleness",
-        "score": 0.8728
+        "slug": "shepherds-and-wise-men",
+        "score": 0.8747
       },
       {
-        "slug": "divine-intimacies",
-        "score": 0.8724
+        "slug": "the-infinity-of-littleness",
+        "score": 0.8728
       }
     ],
     "good-anger-and-bad-anger": [
@@ -4092,7 +4092,7 @@
       },
       {
         "slug": "the-feast-of-the-holy-family",
-        "score": 0.9189
+        "score": 0.9197
       },
       {
         "slug": "zeal-for-holiness-through-marriage",
@@ -5849,8 +5849,8 @@
         "score": 0.8424
       },
       {
-        "slug": "shepherds-and-wise-men",
-        "score": 0.8413
+        "slug": "the-depths-of-simplicity",
+        "score": 0.841
       }
     ],
     "love-for-the-church-st-pius-x": [
@@ -6121,8 +6121,8 @@
         "score": 0.8773
       },
       {
-        "slug": "christ-the-light",
-        "score": 0.8734
+        "slug": "the-feast-of-the-holy-family",
+        "score": 0.8751
       }
     ],
     "making-good-decisions-or-the-virtue-of-prudence": [
@@ -6204,7 +6204,7 @@
       },
       {
         "slug": "the-feast-of-the-holy-family",
-        "score": 0.9146
+        "score": 0.9156
       },
       {
         "slug": "the-parable-of-the-talents",
@@ -7005,8 +7005,8 @@
         "score": 0.889
       },
       {
-        "slug": "unity-of-life",
-        "score": 0.887
+        "slug": "the-feast-of-the-holy-family",
+        "score": 0.8878
       }
     ],
     "on-apostolate": [
@@ -7624,7 +7624,7 @@
     "our-lady-of-loreto": [
       {
         "slug": "the-feast-of-the-holy-family",
-        "score": 0.91
+        "score": 0.9116
       },
       {
         "slug": "at-st-josephs-side",
@@ -7734,7 +7734,7 @@
       },
       {
         "slug": "the-feast-of-the-holy-family",
-        "score": 0.9141
+        "score": 0.9128
       },
       {
         "slug": "optimism",
@@ -8338,7 +8338,7 @@
     "passionately-loving-the-world": [
       {
         "slug": "the-feast-of-the-holy-family",
-        "score": 0.9224
+        "score": 0.9229
       },
       {
         "slug": "christ-the-light",
@@ -8667,12 +8667,12 @@
         "score": 0.9133
       },
       {
-        "slug": "st-pius-x",
-        "score": 0.913
+        "slug": "the-feast-of-the-holy-family",
+        "score": 0.9132
       },
       {
-        "slug": "forming-saints-in-the-domestic-church-bethany",
-        "score": 0.9129
+        "slug": "st-pius-x",
+        "score": 0.913
       }
     ],
     "placing-the-cross-on-the-summit-of-all-human-activities": [
@@ -8719,10 +8719,6 @@
         "score": 0.91
       },
       {
-        "slug": "the-feast-of-the-holy-family",
-        "score": 0.9087
-      },
-      {
         "slug": "preparing-for-retreat",
         "score": 0.908
       },
@@ -8733,6 +8729,10 @@
       {
         "slug": "life-of-childhood",
         "score": 0.9076
+      },
+      {
+        "slug": "the-feast-of-the-holy-family",
+        "score": 0.9073
       },
       {
         "slug": "fire-on-earth",
@@ -9732,35 +9732,35 @@
     "shepherds-and-wise-men": [
       {
         "slug": "the-infinity-of-littleness",
-        "score": 0.8612
-      },
-      {
-        "slug": "the-epiphany-of-our-lord-2027-edition",
-        "score": 0.8583
+        "score": 0.9215
       },
       {
         "slug": "the-depths-of-simplicity",
-        "score": 0.8575
+        "score": 0.9079
       },
       {
-        "slug": "the-mystery-of-the-incarnation",
-        "score": 0.844
+        "slug": "the-way-the-truth-and-the-life",
+        "score": 0.8893
       },
       {
-        "slug": "love-for-the-bishop",
-        "score": 0.8413
+        "slug": "the-light-of-the-world",
+        "score": 0.8881
       },
       {
-        "slug": "the-adoration-of-the-kings",
-        "score": 0.8339
+        "slug": "the-artisan-of-nazareth",
+        "score": 0.8868
       },
       {
-        "slug": "purity-of-the-heart",
-        "score": 0.8326
+        "slug": "gods-bridge-builder",
+        "score": 0.8747
       },
       {
-        "slug": "finding-jesus",
-        "score": 0.8319
+        "slug": "gamblers-on-calvary",
+        "score": 0.8714
+      },
+      {
+        "slug": "the-war-with-temptation",
+        "score": 0.8682
       }
     ],
     "sick-and-you-visited-me": [
@@ -11787,12 +11787,12 @@
         "score": 0.9213
       },
       {
-        "slug": "the-feast-of-the-holy-family",
-        "score": 0.9109
-      },
-      {
         "slug": "humility-relying-on-god",
         "score": 0.9099
+      },
+      {
+        "slug": "the-feast-of-the-holy-family",
+        "score": 0.9088
       },
       {
         "slug": "fire-on-earth",
@@ -12105,8 +12105,8 @@
         "score": 0.8581
       },
       {
-        "slug": "behold-i-make-all-things-new",
-        "score": 0.8521
+        "slug": "shepherds-and-wise-men",
+        "score": 0.8569
       }
     ],
     "st-thomas-more": [
@@ -13030,7 +13030,7 @@
     "the-apostolate-of-the-home": [
       {
         "slug": "the-feast-of-the-holy-family",
-        "score": 0.927
+        "score": 0.9299
       },
       {
         "slug": "passionately-loving-the-world",
@@ -13135,6 +13135,10 @@
         "score": 0.8944
       },
       {
+        "slug": "shepherds-and-wise-men",
+        "score": 0.8868
+      },
+      {
         "slug": "the-light-of-the-world",
         "score": 0.885
       },
@@ -13157,10 +13161,6 @@
       {
         "slug": "gods-bridge-builder",
         "score": 0.8777
-      },
-      {
-        "slug": "divine-intimacies",
-        "score": 0.8645
       }
     ],
     "the-ascension": [
@@ -14321,6 +14321,10 @@
     ],
     "the-depths-of-simplicity": [
       {
+        "slug": "shepherds-and-wise-men",
+        "score": 0.9079
+      },
+      {
         "slug": "simplicity-after-edward-leen",
         "score": 0.9024
       },
@@ -14347,10 +14351,6 @@
       {
         "slug": "divine-intimacies",
         "score": 0.8784
-      },
-      {
-        "slug": "the-battle",
-        "score": 0.8759
       }
     ],
     "the-devils-cast-out": [
@@ -14831,36 +14831,36 @@
     ],
     "the-feast-of-the-holy-family": [
       {
-        "slug": "the-magnificat",
-        "score": 0.9284
+        "slug": "the-apostolate-of-the-home",
+        "score": 0.9299
       },
       {
-        "slug": "the-apostolate-of-the-home",
-        "score": 0.927
+        "slug": "the-magnificat",
+        "score": 0.9294
       },
       {
         "slug": "the-grandfather",
-        "score": 0.9244
+        "score": 0.9232
       },
       {
         "slug": "passionately-loving-the-world",
-        "score": 0.9224
+        "score": 0.9229
       },
       {
         "slug": "heart-in-the-family",
-        "score": 0.9189
+        "score": 0.9197
       },
       {
         "slug": "childrena-gift-of-god",
-        "score": 0.9169
+        "score": 0.9179
       },
       {
         "slug": "making-up-for-lost-time",
-        "score": 0.9146
+        "score": 0.9156
       },
       {
-        "slug": "our-lady-of-peace",
-        "score": 0.9141
+        "slug": "forming-saints-in-the-domestic-church-bethany",
+        "score": 0.9133
       }
     ],
     "the-feast-of-the-holy-innocents-2025": [
@@ -15614,7 +15614,7 @@
     "the-grandfather": [
       {
         "slug": "the-feast-of-the-holy-family",
-        "score": 0.9244
+        "score": 0.9232
       },
       {
         "slug": "passionately-loving-the-world",
@@ -16147,12 +16147,12 @@
         "score": 0.8617
       },
       {
-        "slug": "vocal-prayer",
-        "score": 0.8575
+        "slug": "shepherds-and-wise-men",
+        "score": 0.8616
       },
       {
-        "slug": "the-incarnation-and-the-eucharist",
-        "score": 0.8557
+        "slug": "vocal-prayer",
+        "score": 0.8575
       }
     ],
     "the-imagination-and-interior-mortification": [
@@ -16395,6 +16395,10 @@
     ],
     "the-infinity-of-littleness": [
       {
+        "slug": "shepherds-and-wise-men",
+        "score": 0.9215
+      },
+      {
         "slug": "the-artisan-of-nazareth",
         "score": 0.8798
       },
@@ -16421,10 +16425,6 @@
       {
         "slug": "gamblers-on-calvary",
         "score": 0.8675
-      },
-      {
-        "slug": "shepherds-and-wise-men",
-        "score": 0.8612
       }
     ],
     "the-joy-of-the-journey-to-bethlehem": [
@@ -16603,6 +16603,10 @@
         "score": 0.9238
       },
       {
+        "slug": "shepherds-and-wise-men",
+        "score": 0.8881
+      },
+      {
         "slug": "the-depths-of-simplicity",
         "score": 0.8879
       },
@@ -16625,10 +16629,6 @@
       {
         "slug": "the-infinity-of-littleness",
         "score": 0.8779
-      },
-      {
-        "slug": "the-crosses-of-love-and-hate",
-        "score": 0.8772
       }
     ],
     "the-light-streaming-from-bethlehem": [
@@ -16770,7 +16770,7 @@
     "the-magnificat": [
       {
         "slug": "the-feast-of-the-holy-family",
-        "score": 0.9284
+        "score": 0.9294
       },
       {
         "slug": "humility-of-instruments",
@@ -19479,12 +19479,12 @@
         "score": 0.8702
       },
       {
-        "slug": "the-clean-of-heart-after-edward-leen",
-        "score": 0.8681
+        "slug": "shepherds-and-wise-men",
+        "score": 0.8682
       },
       {
-        "slug": "the-battle",
-        "score": 0.8674
+        "slug": "the-clean-of-heart-after-edward-leen",
+        "score": 0.8681
       }
     ],
     "the-washing-of-the-feet": [
@@ -19539,6 +19539,10 @@
         "score": 0.8944
       },
       {
+        "slug": "shepherds-and-wise-men",
+        "score": 0.8893
+      },
+      {
         "slug": "the-depths-of-simplicity",
         "score": 0.8871
       },
@@ -19549,10 +19553,6 @@
       {
         "slug": "gamblers-on-calvary",
         "score": 0.8859
-      },
-      {
-        "slug": "the-crosses-of-love-and-hate",
-        "score": 0.8808
       }
     ],
     "the-widow-of-naim": [
