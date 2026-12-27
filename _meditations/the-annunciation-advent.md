@@ -8,7 +8,7 @@ prev_slug: the-annunciation
 prev_title: "The Annunciation"
 next_slug: the-apostolate
 next_title: "The Apostolate"
-related: [{"slug": "our-ladys-fidelity", "title": "Our Lady\u2019s Fidelity"}, {"slug": "the-annunciation", "title": "The Annunciation"}, {"slug": "in-expectation-of-our-lord", "title": "In Expectation of Our Lord"}, {"slug": "simeon-and-anna", "title": "Simeon and Anna"}, {"slug": "christmas", "title": "Christmas"}]
+related: [{"slug": "our-ladys-fidelity", "title": "Our Lady\u2019s Fidelity"}, {"slug": "the-annunciation", "title": "The Annunciation"}, {"slug": "in-expectation-of-our-lord", "title": "In Expectation of Our Lord"}, {"slug": "christmas", "title": "Christmas"}, {"slug": "the-decree-of-caesar-augustus-and-the-journey-to-bethlehem", "title": "The Decree of Caesar Augustus and The Journey to Bethlehem"}]
 ---
 
 By Fr. Conor Donnelly

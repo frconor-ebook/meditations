@@ -8,7 +8,7 @@ prev_slug: the-curing-of-the-possessed-man-gerasenes
 prev_title: "The Curing of the Possessed Man (Gerasenes)"
 next_slug: the-day-of-joy
 next_title: "The Day of Joy"
-related: [{"slug": "in-expectation-of-our-lord", "title": "In Expectation of Our Lord"}, {"slug": "christmas", "title": "Christmas"}, {"slug": "the-holy-innocents", "title": "The Holy Innocents"}, {"slug": "the-syrophoenician-woman", "title": "The Syrophoenician Woman"}, {"slug": "the-decree-of-caesar-augustus-and-the-journey-to-bethlehem", "title": "The Decree of Caesar Augustus and The Journey to Bethlehem"}]
+related: [{"slug": "in-expectation-of-our-lord", "title": "In Expectation of Our Lord"}, {"slug": "christmas", "title": "Christmas"}, {"slug": "the-syrophoenician-woman", "title": "The Syrophoenician Woman"}, {"slug": "the-decree-of-caesar-augustus-and-the-journey-to-bethlehem", "title": "The Decree of Caesar Augustus and The Journey to Bethlehem"}, {"slug": "the-cure-of-the-possessed-boy", "title": "The Cure of the Possessed Boy"}]
 ---
 
 By Fr. Conor Donnelly

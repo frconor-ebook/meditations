@@ -8,7 +8,7 @@ prev_slug: the-immaculate-conception
 prev_title: "The Immaculate Conception"
 next_slug: the-immaculate-heart-of-mary
 next_title: "The Immaculate Heart of Mary"
-related: [{"slug": "the-immaculate-conception", "title": "The Immaculate Conception"}, {"slug": "purity-of-the-heart", "title": "Purity of the Heart"}, {"slug": "the-magnificat", "title": "The Magnificat"}, {"slug": "preparing-to-receive-jesus", "title": "Preparing to Receive Jesus"}, {"slug": "prince-of-peace", "title": "Prince of Peace"}]
+related: [{"slug": "the-immaculate-conception", "title": "The Immaculate Conception"}, {"slug": "purity-of-the-heart", "title": "Purity of the Heart"}, {"slug": "the-magnificat", "title": "The Magnificat"}, {"slug": "preparing-to-receive-jesus", "title": "Preparing to Receive Jesus"}, {"slug": "the-holy-innocents", "title": "The Holy Innocents"}]
 ---
 
 By Fr. Conor Donnelly

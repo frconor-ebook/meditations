@@ -7,7 +7,7 @@ prev_slug: the-infinite-love-of-god
 prev_title: "The Infinite Love of God"
 next_slug: the-joy-of-the-journey-to-bethlehem
 next_title: "The Joy of the Journey to Bethlehem"
-related: [{"slug": "shepherds-and-wise-men", "title": "Shepherds and Wise Men"}, {"slug": "the-artisan-of-nazareth", "title": "The Artisan of Nazareth"}, {"slug": "the-light-of-the-world", "title": "The Light of the World"}, {"slug": "the-way-the-truth-and-the-life", "title": "The Way, the Truth, and the Life"}, {"slug": "the-depths-of-simplicity", "title": "The Depths of Simplicity"}]
+related: [{"slug": "shepherds-and-wise-men", "title": "Shepherds and Wise Men"}, {"slug": "the-artisan-of-nazareth", "title": "The Artisan of Nazareth"}, {"slug": "the-way-the-truth-and-the-life", "title": "The Way, the Truth, and the Life"}, {"slug": "the-light-of-the-world", "title": "The Light of the World"}, {"slug": "the-depths-of-simplicity", "title": "The Depths of Simplicity"}]
 ---
 
 
@@ -15,11 +15,13 @@ By Fr. Conor Donnelly
 
 *(Proofread)*
 
-*In the name of the Father, and of the Son, and of the Holy Spirit. Amen. My Lord and my God, I firmly believe that you are here, that you see me, that you hear me. I adore you with profound reverence. I ask your pardon for my sins and grace to make this time of prayer fruitful. My immaculate Mother, St. Joseph, my father and lord, my guardian angel, intercede for me.*
+*In the name of the Father, and of the Son, and of the Holy Spirit. Amen.*
+
+*My Lord and my God, I firmly believe that you are here, that you see me, that you hear me. I adore you with profound reverence. I ask your pardon for my sins and grace to make this time of prayer fruitful. My Immaculate Mother, Saint Joseph, my father and lord, my guardian angel, intercede for me.*
 
 It is a psychological fact that it is only by being little that we ever discover anything big. This law raised to the spiritual level tells us how we can find the immense God, and that is by having the spirit of little children. Verify this law by an appeal to personal experience and then see how it applies to God.
 
-In the physical order, have you ever noticed that to a child everything seems big? His father is bigger than any other man in the world, and his uncle who is standing near the window is taller than the great oaks down in the valley.
+In the physical order have you ever noticed that to a child everything seems big? His father is bigger than any other man in the world, and his uncle who is standing near the window is taller than the great oaks down in the valley.
 
 Every child loves the story of Jack and the Beanstalk because for him, every beanstalk towers up to the very skies. Beanstalks do not scrape the stars, but to a child they do, because the child is so small that in relation to himself everything is big---even the beanstalk.
 
@@ -29,7 +31,7 @@ Every child loves to play horse with a broomstick. He straddles it and by some p
 
 Broomsticks are not horses, and their straw is not a mane; but to a child they are, because he is so small that in comparison to himself everything is big.
 
-Even his giants that trample down forests like grass are creations of humility. It's only when he grows to be a big man, that the giants die and his fairy tales become nonsense. *It's only by being little that we ever discover anything big.*
+Even his giants that trample down forests like grass are creations of humility. It's only when he grows to be a big man that the giants die and his fairy tales become nonsense. *It's only by being little that we ever discover anything big.*
 
 In many a home, a boy is playing with little tin soldiers no more than three inches high. He lines them up under the commands of lieutenants, majors, and generals, and sends them off to fight the foe.
 

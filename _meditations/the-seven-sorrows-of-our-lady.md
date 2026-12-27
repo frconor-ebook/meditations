@@ -8,7 +8,7 @@ prev_slug: the-seed-of-eternal-life
 prev_title: "The Seed of Eternal Life"
 next_slug: the-seventh-sunday-of-st-joseph-2026
 next_title: "The Seventh Sunday of St. Joseph (2026)"
-related: [{"slug": "mental-prayer-after-edward-leen", "title": "Mental Prayer (after Edward Leen)"}, {"slug": "simeon-and-anna", "title": "Simeon and Anna"}, {"slug": "all-saints-after-edward-leen", "title": "All Saints (after Edward Leen)"}, {"slug": "the-depths-of-simplicity", "title": "The Depths of Simplicity"}, {"slug": "the-holy-innocents", "title": "The Holy Innocents"}]
+related: [{"slug": "mental-prayer-after-edward-leen", "title": "Mental Prayer (after Edward Leen)"}, {"slug": "all-saints-after-edward-leen", "title": "All Saints (after Edward Leen)"}, {"slug": "the-depths-of-simplicity", "title": "The Depths of Simplicity"}, {"slug": "mary-mother-of-god", "title": "Mary, Mother of God"}, {"slug": "our-lady-woman-of-the-eucharist", "title": "Our Lady, Woman of the Eucharist"}]
 ---
 
 By Fr. Conor Donnelly

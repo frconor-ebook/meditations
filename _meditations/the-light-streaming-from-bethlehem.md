@@ -8,7 +8,7 @@ prev_slug: the-last-things
 prev_title: "The Last Things"
 next_slug: the-light-of-the-world
 next_title: "The Light of the World"
-related: [{"slug": "christmas", "title": "Christmas"}, {"slug": "the-holy-innocents", "title": "The Holy Innocents"}, {"slug": "christ-the-light", "title": "Christ the Light"}, {"slug": "the-decree-of-caesar-augustus-and-the-journey-to-bethlehem", "title": "The Decree of Caesar Augustus and The Journey to Bethlehem"}, {"slug": "the-epiphany", "title": "The Epiphany"}]
+related: [{"slug": "christmas", "title": "Christmas"}, {"slug": "christ-the-light", "title": "Christ the Light"}, {"slug": "the-decree-of-caesar-augustus-and-the-journey-to-bethlehem", "title": "The Decree of Caesar Augustus and The Journey to Bethlehem"}, {"slug": "the-epiphany", "title": "The Epiphany"}, {"slug": "the-shepherds-and-peace", "title": "The Shepherds and Peace"}]
 ---
 
 By Fr. Conor Donnelly

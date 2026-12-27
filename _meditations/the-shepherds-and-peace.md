@@ -8,7 +8,7 @@ prev_slug: the-seventh-sunday-of-st-joseph-2026
 prev_title: "The Seventh Sunday of St. Joseph (2026)"
 next_slug: the-sixth-sunday-of-st-joseph-2026
 next_title: "The Sixth Sunday of St. Joseph (2026)"
-related: [{"slug": "christmas", "title": "Christmas"}, {"slug": "obedience-in-bethlehem", "title": "Obedience in Bethlehem"}, {"slug": "the-holy-innocents", "title": "The Holy Innocents"}, {"slug": "prince-of-peace", "title": "Prince of Peace"}, {"slug": "the-decree-of-caesar-augustus-and-the-journey-to-bethlehem", "title": "The Decree of Caesar Augustus and The Journey to Bethlehem"}]
+related: [{"slug": "christmas", "title": "Christmas"}, {"slug": "obedience-in-bethlehem", "title": "Obedience in Bethlehem"}, {"slug": "prince-of-peace", "title": "Prince of Peace"}, {"slug": "the-decree-of-caesar-augustus-and-the-journey-to-bethlehem", "title": "The Decree of Caesar Augustus and The Journey to Bethlehem"}, {"slug": "the-epiphany", "title": "The Epiphany"}]
 ---
 
 By Fr. Conor Donnelly

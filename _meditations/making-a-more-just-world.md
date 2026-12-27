@@ -7,7 +7,7 @@ prev_slug: magnanimity
 prev_title: "Magnanimity"
 next_slug: making-good-decisions-or-the-virtue-of-prudence
 next_title: "Making Good Decisions or The Virtue of Prudence"
-related: [{"slug": "thirsting-for-justice", "title": "Thirsting for Justice"}, {"slug": "christmas-day-2025", "title": "Christmas Day, 2025"}, {"slug": "it-is-right-and-just", "title": "It Is Right and Just"}, {"slug": "to-serve", "title": "To Serve"}, {"slug": "education-in-social-virtues", "title": "Education In Social Virtues"}]
+related: [{"slug": "thirsting-for-justice", "title": "Thirsting for Justice"}, {"slug": "christmas-day-2025", "title": "Christmas Day, 2025"}, {"slug": "it-is-right-and-just", "title": "It Is Right and Just"}, {"slug": "the-holy-innocents", "title": "The Holy Innocents"}, {"slug": "to-serve", "title": "To Serve"}]
 ---
 
 By Fr. Conor Donnelly

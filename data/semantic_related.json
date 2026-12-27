@@ -337,12 +337,12 @@
         "score": 0.8787
       },
       {
-        "slug": "the-holy-innocents",
-        "score": 0.8695
-      },
-      {
         "slug": "the-eternal-high-priest",
         "score": 0.8675
+      },
+      {
+        "slug": "st-teresa-benedicta-of-the-cross-edith-stein",
+        "score": 0.8652
       }
     ],
     "all-saints-day": [
@@ -405,12 +405,12 @@
         "score": 0.9078
       },
       {
-        "slug": "the-holy-innocents",
-        "score": 0.9076
-      },
-      {
         "slug": "the-sacred-humanity-of-jesus",
         "score": 0.9062
+      },
+      {
+        "slug": "all-saints-after-edward-leen",
+        "score": 0.9039
       }
     ],
     "all-the-glory-to-god": [
@@ -1553,23 +1553,27 @@
         "score": 0.9344
       },
       {
-        "slug": "the-holy-innocents",
-        "score": 0.9327
-      },
-      {
         "slug": "st-joseph-in-the-incarnation-pope-francis",
         "score": 0.9304
       },
       {
-        "slug": "simeon-and-anna",
-        "score": 0.9281
-      },
-      {
         "slug": "in-expectation-of-our-lord",
         "score": 0.928
+      },
+      {
+        "slug": "obedience-in-bethlehem",
+        "score": 0.9279
+      },
+      {
+        "slug": "the-annunciation-advent",
+        "score": 0.9271
       }
     ],
     "christmas-day-2025": [
+      {
+        "slug": "the-holy-innocents",
+        "score": 0.913
+      },
       {
         "slug": "the-magnificat",
         "score": 0.91
@@ -1597,10 +1601,6 @@
       {
         "slug": "prince-of-peace",
         "score": 0.906
-      },
-      {
-        "slug": "waiting-for-jesus",
-        "score": 0.905
       }
     ],
     "christs-eternal-priesthood": [
@@ -2369,12 +2369,12 @@
         "score": 0.8762
       },
       {
-        "slug": "the-infinity-of-littleness",
-        "score": 0.873
-      },
-      {
         "slug": "gods-bridge-builder",
         "score": 0.8724
+      },
+      {
+        "slug": "the-infinity-of-littleness",
+        "score": 0.8715
       },
       {
         "slug": "intimacy-with-god-after-edward-leen",
@@ -2777,10 +2777,6 @@
         "score": 0.9114
       },
       {
-        "slug": "the-holy-innocents",
-        "score": 0.9102
-      },
-      {
         "slug": "anchored-in-hope",
         "score": 0.9098
       },
@@ -2791,6 +2787,10 @@
       {
         "slug": "charity-and-the-tongue",
         "score": 0.9068
+      },
+      {
+        "slug": "divine-filiation",
+        "score": 0.9055
       }
     ],
     "eternal-life": [
@@ -2935,10 +2935,6 @@
         "score": 0.947
       },
       {
-        "slug": "simeon-and-anna",
-        "score": 0.9201
-      },
-      {
         "slug": "love-for-chastity",
         "score": 0.9186
       },
@@ -2961,6 +2957,10 @@
       {
         "slug": "the-syrophoenician-woman",
         "score": 0.9114
+      },
+      {
+        "slug": "in-expectation-of-our-lord",
+        "score": 0.9107
       }
     ],
     "fathers-day": [
@@ -3057,12 +3057,12 @@
         "score": 0.9003
       },
       {
-        "slug": "presence-of-god",
-        "score": 0.8961
+        "slug": "simeon-and-anna",
+        "score": 0.8985
       },
       {
-        "slug": "obedience",
-        "score": 0.8955
+        "slug": "presence-of-god",
+        "score": 0.8961
       }
     ],
     "fire-on-earth": [
@@ -3775,8 +3775,8 @@
         "score": 0.8747
       },
       {
-        "slug": "the-infinity-of-littleness",
-        "score": 0.8728
+        "slug": "divine-intimacies",
+        "score": 0.8724
       }
     ],
     "good-anger-and-bad-anger": [
@@ -4213,12 +4213,12 @@
         "score": 0.9125
       },
       {
-        "slug": "the-holy-innocents",
-        "score": 0.9119
-      },
-      {
         "slug": "all-souls",
         "score": 0.9107
+      },
+      {
+        "slug": "the-parable-of-the-wedding-feast",
+        "score": 0.9096
       }
     ],
     "helping-to-do-good": [
@@ -4991,16 +4991,16 @@
         "score": 0.9161
       },
       {
-        "slug": "simeon-and-anna",
-        "score": 0.9137
-      },
-      {
         "slug": "the-annunciation-advent",
         "score": 0.9117
       },
       {
         "slug": "the-conversion-of-st-paul",
         "score": 0.911
+      },
+      {
+        "slug": "our-lady-help-of-christians",
+        "score": 0.9105
       }
     ],
     "it-is-right-and-just": [
@@ -5131,12 +5131,12 @@
         "score": 0.9083
       },
       {
-        "slug": "the-holy-innocents",
-        "score": 0.9069
-      },
-      {
         "slug": "love-for-the-cross",
         "score": 0.9054
+      },
+      {
+        "slug": "easter-faith",
+        "score": 0.9022
       }
     ],
     "judas": [
@@ -5471,12 +5471,12 @@
         "score": 0.9098
       },
       {
-        "slug": "simeon-and-anna",
-        "score": 0.9088
-      },
-      {
         "slug": "the-syrophoenician-woman",
         "score": 0.9057
+      },
+      {
+        "slug": "cross-rejection",
+        "score": 0.9052
       }
     ],
     "life-of-childhood": [
@@ -6105,6 +6105,10 @@
         "score": 0.8825
       },
       {
+        "slug": "the-holy-innocents",
+        "score": 0.8798
+      },
+      {
         "slug": "to-serve",
         "score": 0.8789
       },
@@ -6119,10 +6123,6 @@
       {
         "slug": "enlarging-the-heart",
         "score": 0.8773
-      },
-      {
-        "slug": "the-feast-of-the-holy-family",
-        "score": 0.8751
       }
     ],
     "making-good-decisions-or-the-virtue-of-prudence": [
@@ -6347,10 +6347,6 @@
         "score": 0.9211
       },
       {
-        "slug": "simeon-and-anna",
-        "score": 0.9211
-      },
-      {
         "slug": "the-last-day-of-the-year-dec-31",
         "score": 0.9209
       },
@@ -6361,6 +6357,10 @@
       {
         "slug": "mother-of-the-church",
         "score": 0.9124
+      },
+      {
+        "slug": "our-lady-woman-of-the-eucharist",
+        "score": 0.9103
       }
     ],
     "mary-mother-of-god-2027-edition": [
@@ -6371,10 +6371,6 @@
       {
         "slug": "mother-of-the-church",
         "score": 0.9269
-      },
-      {
-        "slug": "simeon-and-anna",
-        "score": 0.9203
       },
       {
         "slug": "the-last-day-of-the-year-dec-31",
@@ -6395,6 +6391,10 @@
       {
         "slug": "the-annunciation",
         "score": 0.9133
+      },
+      {
+        "slug": "christmas",
+        "score": 0.9113
       }
     ],
     "mary-mother-of-god-2nd-ed": [
@@ -6875,6 +6875,10 @@
     ],
     "naturalness-and-simplicity": [
       {
+        "slug": "simeon-and-anna",
+        "score": 0.9111
+      },
+      {
         "slug": "finding-jesus",
         "score": 0.9062
       },
@@ -6900,10 +6904,6 @@
       },
       {
         "slug": "st-john-the-baptist",
-        "score": 0.8887
-      },
-      {
-        "slug": "the-fourth-sunday-of-st-joseph-2026",
         "score": 0.8887
       }
     ],
@@ -7771,10 +7771,6 @@
         "score": 0.9104
       },
       {
-        "slug": "simeon-and-anna",
-        "score": 0.9062
-      },
-      {
         "slug": "the-conversion-of-st-paul",
         "score": 0.9033
       },
@@ -7789,6 +7785,10 @@
       {
         "slug": "the-annunciation-advent",
         "score": 0.9
+      },
+      {
+        "slug": "the-grass-of-the-field",
+        "score": 0.8996
       }
     ],
     "our-lady-of-ransom": [
@@ -7885,12 +7885,12 @@
         "score": 0.9003
       },
       {
-        "slug": "love-for-the-cross",
-        "score": 0.8967
+        "slug": "simeon-and-anna",
+        "score": 0.9001
       },
       {
-        "slug": "our-lady-comforter-of-the-afflicted",
-        "score": 0.8937
+        "slug": "love-for-the-cross",
+        "score": 0.8967
       }
     ],
     "our-lady-of-sorrows-2026": [
@@ -8141,10 +8141,6 @@
         "score": 0.9443
       },
       {
-        "slug": "simeon-and-anna",
-        "score": 0.9303
-      },
-      {
         "slug": "the-annunciation",
         "score": 0.9263
       },
@@ -8163,6 +8159,10 @@
       {
         "slug": "the-syrophoenician-woman",
         "score": 0.9213
+      },
+      {
+        "slug": "the-parable-of-the-wedding-feast",
+        "score": 0.9192
       }
     ],
     "our-mother-in-may": [
@@ -9569,6 +9569,10 @@
         "score": 0.9025
       },
       {
+        "slug": "the-holy-innocents",
+        "score": 0.9023
+      },
+      {
         "slug": "healing-christs-wounds",
         "score": 0.8969
       },
@@ -9587,10 +9591,6 @@
       {
         "slug": "against-all-hope",
         "score": 0.8889
-      },
-      {
-        "slug": "charity",
-        "score": 0.8886
       }
     ],
     "self-denial": [
@@ -9732,7 +9732,7 @@
     "shepherds-and-wise-men": [
       {
         "slug": "the-infinity-of-littleness",
-        "score": 0.9215
+        "score": 0.9196
       },
       {
         "slug": "the-depths-of-simplicity",
@@ -9799,36 +9799,36 @@
     ],
     "simeon-and-anna": [
       {
+        "slug": "the-prophecy-of-simeon",
+        "score": 0.9493
+      },
+      {
+        "slug": "the-purification-of-our-lady",
+        "score": 0.9205
+      },
+      {
         "slug": "the-holy-innocents",
-        "score": 0.9354
+        "score": 0.9188
       },
       {
-        "slug": "the-annunciation-advent",
-        "score": 0.9309
+        "slug": "naturalness-and-simplicity",
+        "score": 0.9111
       },
       {
-        "slug": "our-ladys-fidelity",
-        "score": 0.9303
+        "slug": "the-feast-of-the-holy-family",
+        "score": 0.9091
       },
       {
-        "slug": "christmas",
-        "score": 0.9281
+        "slug": "the-fourth-sunday-of-st-joseph-2026",
+        "score": 0.9078
       },
       {
-        "slug": "the-eternal-high-priest",
-        "score": 0.9228
+        "slug": "the-feast-of-the-holy-innocents-2025",
+        "score": 0.9052
       },
       {
-        "slug": "mary-mother-of-god",
-        "score": 0.9211
-      },
-      {
-        "slug": "mary-mother-of-god-2027-edition",
-        "score": 0.9203
-      },
-      {
-        "slug": "the-syrophoenician-woman",
-        "score": 0.9202
+        "slug": "love-for-the-cross",
+        "score": 0.905
       }
     ],
     "simplicity-after-edward-leen": [
@@ -10571,12 +10571,12 @@
         "score": 0.8992
       },
       {
-        "slug": "the-holy-innocents",
-        "score": 0.8971
-      },
-      {
         "slug": "the-epiphany",
         "score": 0.8953
+      },
+      {
+        "slug": "the-last-day-of-the-year-dec-31",
+        "score": 0.8952
       }
     ],
     "st-gabriel": [
@@ -11839,6 +11839,10 @@
     ],
     "st-stephen": [
       {
+        "slug": "the-holy-innocents",
+        "score": 0.9097
+      },
+      {
         "slug": "the-feast-of-the-holy-innocents-2025",
         "score": 0.9071
       },
@@ -11865,10 +11869,6 @@
       {
         "slug": "purity-of-the-heart",
         "score": 0.891
-      },
-      {
-        "slug": "the-sanctification-of-calumnies",
-        "score": 0.8879
       }
     ],
     "st-teresa-benedicta-of-the-cross-edith-stein": [
@@ -11893,15 +11893,15 @@
         "score": 0.9065
       },
       {
-        "slug": "the-holy-innocents",
-        "score": 0.9065
-      },
-      {
         "slug": "st-joseph-the-worker",
         "score": 0.9064
       },
       {
         "slug": "the-dignity-of-work",
+        "score": 0.9061
+      },
+      {
+        "slug": "gratitude-for-pope-benedict-xvi",
         "score": 0.9061
       }
     ],
@@ -12939,10 +12939,6 @@
         "score": 0.9329
       },
       {
-        "slug": "simeon-and-anna",
-        "score": 0.9309
-      },
-      {
         "slug": "christmas",
         "score": 0.9271
       },
@@ -12957,6 +12953,10 @@
       {
         "slug": "the-visitation-of-our-lady",
         "score": 0.9178
+      },
+      {
+        "slug": "mary-mother-of-god-2027-edition",
+        "score": 0.9151
       }
     ],
     "the-apostolate": [
@@ -13151,12 +13151,12 @@
         "score": 0.8824
       },
       {
-        "slug": "the-infinity-of-littleness",
-        "score": 0.8798
-      },
-      {
         "slug": "gamblers-on-calvary",
         "score": 0.8785
+      },
+      {
+        "slug": "the-infinity-of-littleness",
+        "score": 0.8781
       },
       {
         "slug": "gods-bridge-builder",
@@ -14005,12 +14005,12 @@
         "score": 0.8596
       },
       {
-        "slug": "the-infinity-of-littleness",
-        "score": 0.851
-      },
-      {
         "slug": "the-artisan-of-nazareth",
         "score": 0.8495
+      },
+      {
+        "slug": "the-infinity-of-littleness",
+        "score": 0.8494
       }
     ],
     "the-crucifixion": [
@@ -14159,10 +14159,6 @@
         "score": 0.9188
       },
       {
-        "slug": "the-holy-innocents",
-        "score": 0.918
-      },
-      {
         "slug": "the-syrophoenician-woman",
         "score": 0.9147
       },
@@ -14181,6 +14177,10 @@
       {
         "slug": "anchored-in-hope",
         "score": 0.9074
+      },
+      {
+        "slug": "the-annunciation-advent",
+        "score": 0.9059
       }
     ],
     "the-day-of-joy": [
@@ -14243,12 +14243,12 @@
         "score": 0.9184
       },
       {
-        "slug": "simeon-and-anna",
-        "score": 0.918
+        "slug": "in-expectation-of-our-lord",
+        "score": 0.9176
       },
       {
-        "slug": "the-holy-innocents",
-        "score": 0.9176
+        "slug": "st-joseph-the-family-man",
+        "score": 0.9171
       }
     ],
     "the-dedication-of-the-basilica-of-st-john-lateran-2026": [
@@ -14571,16 +14571,8 @@
         "score": 0.9242
       },
       {
-        "slug": "simeon-and-anna",
-        "score": 0.9228
-      },
-      {
         "slug": "the-syrophoenician-woman",
         "score": 0.9216
-      },
-      {
-        "slug": "the-holy-innocents",
-        "score": 0.9191
       },
       {
         "slug": "cross-rejection",
@@ -14589,6 +14581,14 @@
       {
         "slug": "gratitude-for-pope-benedict-xvi",
         "score": 0.9181
+      },
+      {
+        "slug": "the-parable-of-the-wedding-feast",
+        "score": 0.9181
+      },
+      {
+        "slug": "invoking-our-savior",
+        "score": 0.9174
       }
     ],
     "the-eucharist-and-love": [
@@ -14859,14 +14859,14 @@
         "score": 0.9156
       },
       {
-        "slug": "forming-saints-in-the-domestic-church-bethany",
-        "score": 0.9133
+        "slug": "the-holy-innocents",
+        "score": 0.9144
       }
     ],
     "the-feast-of-the-holy-innocents-2025": [
       {
         "slug": "the-holy-innocents",
-        "score": 0.9205
+        "score": 0.9622
       },
       {
         "slug": "purity-of-the-heart",
@@ -14885,16 +14885,16 @@
         "score": 0.9071
       },
       {
+        "slug": "simeon-and-anna",
+        "score": 0.9052
+      },
+      {
         "slug": "prince-of-peace",
         "score": 0.9029
       },
       {
         "slug": "god-of-consolation",
         "score": 0.9008
-      },
-      {
-        "slug": "the-crucifixion",
-        "score": 0.8976
       }
     ],
     "the-fifth-sunday-of-st-joseph-2026": [
@@ -15089,16 +15089,16 @@
         "score": 0.9099
       },
       {
+        "slug": "simeon-and-anna",
+        "score": 0.9078
+      },
+      {
         "slug": "egypt-and-the-holy-family",
         "score": 0.9077
       },
       {
         "slug": "the-solemnity-of-all-saints-2026",
         "score": 0.9018
-      },
-      {
-        "slug": "discerning-ones-vocation",
-        "score": 0.9017
       }
     ],
     "the-friend-of-sinners": [
@@ -15987,36 +15987,36 @@
     ],
     "the-holy-innocents": [
       {
-        "slug": "simeon-and-anna",
-        "score": 0.9354
-      },
-      {
-        "slug": "christmas",
-        "score": 0.9327
-      },
-      {
-        "slug": "the-shepherds-and-peace",
-        "score": 0.926
-      },
-      {
-        "slug": "the-light-streaming-from-bethlehem",
-        "score": 0.9254
-      },
-      {
-        "slug": "the-last-day-of-the-year-dec-31",
-        "score": 0.921
-      },
-      {
         "slug": "the-feast-of-the-holy-innocents-2025",
-        "score": 0.9205
+        "score": 0.9622
       },
       {
-        "slug": "cross-rejection",
-        "score": 0.9194
+        "slug": "simeon-and-anna",
+        "score": 0.9188
       },
       {
-        "slug": "the-eternal-high-priest",
-        "score": 0.9191
+        "slug": "the-prophecy-of-simeon",
+        "score": 0.917
+      },
+      {
+        "slug": "the-feast-of-the-holy-family",
+        "score": 0.9144
+      },
+      {
+        "slug": "christmas-day-2025",
+        "score": 0.913
+      },
+      {
+        "slug": "purity-of-the-heart",
+        "score": 0.9117
+      },
+      {
+        "slug": "st-stephen",
+        "score": 0.9097
+      },
+      {
+        "slug": "love-for-the-cross",
+        "score": 0.9073
       }
     ],
     "the-holy-name-of-jesus": [
@@ -16241,6 +16241,10 @@
         "score": 0.9051
       },
       {
+        "slug": "the-holy-innocents",
+        "score": 0.9033
+      },
+      {
         "slug": "prince-of-peace",
         "score": 0.9018
       },
@@ -16251,10 +16255,6 @@
       {
         "slug": "the-nativity-of-our-lady",
         "score": 0.8993
-      },
-      {
-        "slug": "our-lady",
-        "score": 0.8988
       }
     ],
     "the-immaculate-heart-of-mary": [
@@ -16396,35 +16396,35 @@
     "the-infinity-of-littleness": [
       {
         "slug": "shepherds-and-wise-men",
-        "score": 0.9215
+        "score": 0.9196
       },
       {
         "slug": "the-artisan-of-nazareth",
-        "score": 0.8798
-      },
-      {
-        "slug": "the-light-of-the-world",
-        "score": 0.8779
+        "score": 0.8781
       },
       {
         "slug": "the-way-the-truth-and-the-life",
-        "score": 0.8776
+        "score": 0.8763
+      },
+      {
+        "slug": "the-light-of-the-world",
+        "score": 0.8751
       },
       {
         "slug": "the-depths-of-simplicity",
-        "score": 0.8744
+        "score": 0.8719
       },
       {
         "slug": "divine-intimacies",
-        "score": 0.873
+        "score": 0.8715
       },
       {
         "slug": "gods-bridge-builder",
-        "score": 0.8728
+        "score": 0.8709
       },
       {
         "slug": "gamblers-on-calvary",
-        "score": 0.8675
+        "score": 0.8673
       }
     ],
     "the-joy-of-the-journey-to-bethlehem": [
@@ -16543,10 +16543,6 @@
         "score": 0.9239
       },
       {
-        "slug": "the-holy-innocents",
-        "score": 0.921
-      },
-      {
         "slug": "mary-mother-of-god",
         "score": 0.9209
       },
@@ -16561,6 +16557,10 @@
       {
         "slug": "the-shepherds-and-peace",
         "score": 0.9178
+      },
+      {
+        "slug": "mary-mother-of-god-2027-edition",
+        "score": 0.9177
       }
     ],
     "the-last-things": [
@@ -16627,18 +16627,14 @@
         "score": 0.8792
       },
       {
-        "slug": "the-infinity-of-littleness",
-        "score": 0.8779
+        "slug": "the-crosses-of-love-and-hate",
+        "score": 0.8772
       }
     ],
     "the-light-streaming-from-bethlehem": [
       {
         "slug": "christmas",
         "score": 0.9439
-      },
-      {
-        "slug": "the-holy-innocents",
-        "score": 0.9254
       },
       {
         "slug": "christ-the-light",
@@ -16663,6 +16659,10 @@
       {
         "slug": "conscience-the-light-of-the-soul",
         "score": 0.9159
+      },
+      {
+        "slug": "abandonment",
+        "score": 0.9148
       }
     ],
     "the-lords-day": [
@@ -16899,8 +16899,8 @@
         "score": 0.9177
       },
       {
-        "slug": "the-holy-innocents",
-        "score": 0.9163
+        "slug": "mental-prayer",
+        "score": 0.9154
       }
     ],
     "the-miracle-at-cana": [
@@ -18031,6 +18031,10 @@
         "score": 0.8989
       },
       {
+        "slug": "simeon-and-anna",
+        "score": 0.8982
+      },
+      {
         "slug": "the-prophecy-of-simeon",
         "score": 0.8895
       },
@@ -18053,10 +18057,6 @@
       {
         "slug": "spirit-and-life",
         "score": 0.8851
-      },
-      {
-        "slug": "christ-the-light",
-        "score": 0.8824
       }
     ],
     "the-priestly-society-of-the-holy-cross": [
@@ -18163,16 +18163,20 @@
     ],
     "the-prophecy-of-simeon": [
       {
+        "slug": "simeon-and-anna",
+        "score": 0.9493
+      },
+      {
         "slug": "the-purification-of-our-lady",
         "score": 0.9281
       },
       {
-        "slug": "the-feast-of-the-holy-innocents-2025",
-        "score": 0.9072
+        "slug": "the-holy-innocents",
+        "score": 0.917
       },
       {
-        "slug": "simeon-and-anna",
-        "score": 0.9032
+        "slug": "the-feast-of-the-holy-innocents-2025",
+        "score": 0.9072
       },
       {
         "slug": "the-immaculate-conception-dec-8",
@@ -18189,16 +18193,16 @@
       {
         "slug": "the-immaculate-conception",
         "score": 0.8983
-      },
-      {
-        "slug": "the-fourth-sunday-of-st-joseph-2026",
-        "score": 0.8966
       }
     ],
     "the-purification-of-our-lady": [
       {
         "slug": "the-prophecy-of-simeon",
         "score": 0.9281
+      },
+      {
+        "slug": "simeon-and-anna",
+        "score": 0.9205
       },
       {
         "slug": "naturalness-and-simplicity",
@@ -18223,10 +18227,6 @@
       {
         "slug": "taking-advantage-of-the-means-of-formation",
         "score": 0.8862
-      },
-      {
-        "slug": "the-fourth-sunday-of-st-joseph-2026",
-        "score": 0.8852
       }
     ],
     "the-raising-of-lazarus": [
@@ -18587,10 +18587,6 @@
         "score": 0.9074
       },
       {
-        "slug": "simeon-and-anna",
-        "score": 0.9068
-      },
-      {
         "slug": "in-the-heart-of-joseph-and-mary",
         "score": 0.9064
       },
@@ -18601,6 +18597,10 @@
       {
         "slug": "the-daughter-of-jairus",
         "score": 0.9045
+      },
+      {
+        "slug": "bartimaeus",
+        "score": 0.9041
       }
     ],
     "the-sanctification-of-low-moments": [
@@ -18745,20 +18745,12 @@
         "score": 0.8838
       },
       {
-        "slug": "simeon-and-anna",
-        "score": 0.8788
-      },
-      {
         "slug": "all-saints-after-edward-leen",
         "score": 0.8787
       },
       {
         "slug": "the-depths-of-simplicity",
         "score": 0.8682
-      },
-      {
-        "slug": "the-holy-innocents",
-        "score": 0.8661
       },
       {
         "slug": "mary-mother-of-god",
@@ -18771,6 +18763,14 @@
       {
         "slug": "st-joseph-and-the-treasure-of-silence",
         "score": 0.8602
+      },
+      {
+        "slug": "first-thoughts-and-emotions",
+        "score": 0.8593
+      },
+      {
+        "slug": "the-only-real-evil-2nd-ed",
+        "score": 0.8593
       }
     ],
     "the-seventh-sunday-of-st-joseph-2026": [
@@ -18817,10 +18817,6 @@
         "score": 0.9266
       },
       {
-        "slug": "the-holy-innocents",
-        "score": 0.926
-      },
-      {
         "slug": "prince-of-peace",
         "score": 0.9238
       },
@@ -18833,12 +18829,16 @@
         "score": 0.9196
       },
       {
-        "slug": "simeon-and-anna",
-        "score": 0.9184
-      },
-      {
         "slug": "the-last-day-of-the-year-dec-31",
         "score": 0.9178
+      },
+      {
+        "slug": "gratitude-for-pope-benedict-xvi",
+        "score": 0.9177
+      },
+      {
+        "slug": "in-expectation-of-our-lord",
+        "score": 0.9164
       }
     ],
     "the-sixth-sunday-of-st-joseph-2026": [
@@ -19139,12 +19139,12 @@
         "score": 0.9213
       },
       {
-        "slug": "simeon-and-anna",
-        "score": 0.9202
-      },
-      {
         "slug": "naaman-the-syrian-docility",
         "score": 0.9187
+      },
+      {
+        "slug": "patience-in-adversity",
+        "score": 0.9185
       }
     ],
     "the-temple-tax": [
