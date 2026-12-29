@@ -8,7 +8,7 @@ prev_slug: the-multiplication-of-the-loaves-and-fish
 prev_title: "The Multiplication of the Loaves and Fish"
 next_slug: the-narrow-gate
 next_title: "The Narrow Gate"
-related: [{"slug": "the-beauty-of-the-manger", "title": "The Beauty of the Manger"}, {"slug": "christmas-day-2025", "title": "Christmas Day, 2025"}, {"slug": "purity-of-the-heart", "title": "Purity of the Heart"}, {"slug": "the-immaculate-conception-dec-8", "title": "The Immaculate Conception (Dec. 8)"}, {"slug": "the-magnificat", "title": "The Magnificat"}]
+related: [{"slug": "the-beauty-of-the-manger", "title": "The Beauty of the Manger"}, {"slug": "christmas-day-2025", "title": "Christmas Day, 2025"}, {"slug": "purity-of-the-heart", "title": "Purity of the Heart"}, {"slug": "the-immaculate-conception-dec-8", "title": "The Immaculate Conception (Dec. 8)"}, {"slug": "st-joseph-and-the-treasure-of-silence", "title": "St. Joseph and The Treasure of Silence"}]
 ---
 
 By Fr. Conor Donnelly

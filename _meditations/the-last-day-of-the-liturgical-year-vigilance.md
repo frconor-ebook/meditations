@@ -37,11 +37,11 @@ He said, "Well, I'm going to give a lecture." And then he asked, "What about?" I
 
 The kid said, "Well, how are you going to give a lecture about heaven and how to get there if you don't even know the way to the town hall?"
 
-The moral of the story is that we have to know where we're headed---the House of the Father, our true homeland. Through a rich use of symbols, God teaches us in the Book of Revelation about the nature of eternal life.
+The moral of the story is that we have to know where we're headed---the House of the Father, our true homeland. Through the rich use of symbols, God teaches us in the Book of Revelation about the nature of eternal life.
 
 I heard a meditation from a priest recently who happened to mention how, in this world, people don't think about eternity. Part of our role as apostles in the middle of the world is to remind people about eternity, which is the fulfillment of mankind's deepest yearnings. We are to see God face to face and glorify Him forever.
 
-The Readings of this day depict the happy state of God's faithful servants in heaven. The water is a symbol of the Holy Spirit who proceeds from the Father and the Son. It runs as a river from the throne of God and of the Lamb. The name of God is to be found on the foreheads of the blessed. They belong to the Lord.
+The Readings of this day depict the happy state of God's faithful servants in heaven. The water is a symbol of the Holy Spirit who proceeds from the Father and the Son. It runs as a river from the throne of God and of the Lamb. The Name of God is to be found on the foreheads of the blessed. They belong to the Lord.
 
 The Book of Revelation says, "In heaven night shall be no more. They need no light of lamp or sun, for the Lord God will be their light, and they shall reign forever and ever" (Rev. 22:5).
 
@@ -51,13 +51,15 @@ Once we are in God's company, night shall be no more. To the extent that we grow
 
 After all, as Pope St. John Paul said, "life is a journey towards eternity. ... Every moment becomes precious precisely through this perspective. We must live and work in time, bearing within us the nostalgia for heaven" (John Paul II, *Address*, October 22, 1985).
 
-In other places, Pope St. John Paul likes to say that we're all called to "the eternal wedding feast" (*ibid*., Apostolic Exhortation, *Evangelii gaudium*, Point 288, November 24, 2013). God wants to marry us. Marriage in this world is just a preparation for a marriage in the next. If something happens in our marriage or family in this world that is not what we expected, never mind, it's a pathway to the eternal wedding feast. It's our preparation for the next.
+In other places, Pope St. John Paul likes to say that we're all called to "the eternal wedding feast" (John Paul II, Apostolic Exhortation, *Evangelii gaudium*, Point 288, November 24, 2013). God wants to marry us.
+
+Marriage in this world is just a preparation for a marriage in the next. If something happens in our marriage or family in this world that is not what we expected, never mind, it's a pathway to the eternal wedding feast. It's our preparation for the next.
 
 People who lead celibate lives in this world give witness to the fact that the real marriage comes later. They skip the historical reality so as to bear witness to that truth.
 
 But we're also very aware that many people don't share this nostalgia for heaven. They perhaps have grown accustomed to their prosperity and material comfort, as if these things were going to last forever. They've forgotten the fundamental truth: "For here we have no lasting city, but we seek the city which is to come" (Heb. 13:14).
 
-Our hearts are made to last for all eternity. "Our hearts are restless, Lord, until they rest in you" (St. Augustine, *Confessions*, Book I, Chapter 1).
+Our hearts are made to last for all eternity. "Our hearts are restless, Lord, until they rest in you" (Augustine, *Confessions*, Book I, Chapter 1).
 
 As we look forward to the joy of Christmas, the excitement of Christmas, all the hype that there is, we could ask Our Lord for the grace not to get lost in the material things or the material celebrations, but to have that Christ Child in Bethlehem very much before our eyes all the time so that we learn the lesson that the things of this world cannot satisfy our nature. We have been created for infinite truth and infinite goodness.
 
@@ -69,7 +71,7 @@ The Church prays in the *Preface* for Masses of the Dead, "Lord, for your faithf
 
 Our deaths, or deaths of people around us, can be something happy and joyful. When I was working as an intern on a ward, an oncology ward, we had people who died---it was a cancer ward. I was always very happy when finally, the people have gone, they've gone to heaven, they've passed on. But the doctor I was working with did not share those sentiments. He used to say, "That is weird."
 
-Our Christian faith gives us a wonderful outlook, with very practical consequences. So the true child of God "expresses his joy in seeing at last the transcendent perfections of the Father in all his holiness" (Bonaventure Perquin, *Abba Father*).
+Our Christian faith gives us a wonderful outlook, with very practical consequences. So the true child of God "expresses his joy in seeing at last the transcendent perfections of the Father in all his holiness" (Bonaventure Perquin, *Abba, Father*).
 
 I remember being with a woman in the hours close to her death. She was repeating the Holy Name frequently, saying, "If I'd known that dying was so beautiful, I would have wanted to die before."
 
@@ -97,7 +99,7 @@ At the time of Christ's glory, our bodies will be transfigured. And that happine
 
 Theologians say that people in heaven are still very close to their loved ones on earth. They have a special vision and place in their heart for those that they were close to on earth.
 
-Another writer says: "There in heaven will be found all authentic human love: the love between spouses, the love between father and mother and their children, friendships, family relationships, noble camaraderie" (C. Lopez-Pardo, *On Life and Death*).
+Another writer says: "There in heaven will be found all authentic human love: the love between spouses, the love between father and mother and their children, friendships, family relationships, noble camaraderie" (Camilo López-Pardo, *On Life and Death*).
 
 This writer says, "We are all traveling in this life. As the years go by, we find that more and more of our loved ones are now on the other side of that barrier. This knowledge might be a source of fear, but can also be a cause for joy.
 
@@ -135,9 +137,9 @@ Every day, every hour, is an opportunity for us to grow in holiness. To live our
 
 Yet the mercy of God is so great that He has prepared additional motives for our joy in Heaven. These theologians have termed these goods "accidental glory."
 
-We will see God, but there will also be other little glories around us: the company of our friends and relatives, the company of Our Lady, of St. Joseph, of the angels, particularly our own guardian angel, who has helped us so much since the moment of our conception.
+We will see God, but there will also be other little glories around us: the company of our friends and relatives, the company of Our Lady, of St. Joseph, of the angels, particularly our own guardian angel, who has helped us so much since the moment of our conception. The company of all the saints, of all the faithful.
 
-Company of all the saints, of all the faithful. We're going to have a great time in heaven. It's worthwhile getting there. Going to be an eternal party.
+We're going to have a great time in heaven. It's worthwhile getting there. Going to be an eternal party.
 
 We'll have the joy of being with the people that we loved here on earth. Friends, perhaps those who showed us our vocation.
 
@@ -187,7 +189,7 @@ We look back with thanksgiving, because hopefully we appreciate more the graces 
 
 We can make a resolution to be always giving thanks to God. The first line of the *Preface* of each Mass says, "It is \[truly right and\] just...for us always and everywhere to give you thanks."
 
-Tomorrow we begin the season of Advent, a time of expectation and of hope. We ask Our Lady to take us by the hand and lead us through this time of spiritual bonanza, savoring the liturgy, so that we can await the arrival of Jesus while staying very close to Our Lady and to St. Joseph.
+Tomorrow, we begin the season of Advent, a time of expectation and of hope. We ask Our Lady to take us by the hand and lead us through this time of spiritual bonanza, savoring the liturgy, so that we can await the arrival of Jesus while staying very close to Our Lady and to St. Joseph.
 
 *I thank you, my God, for the good resolutions, affections, and inspirations that you have communicated to me during this meditation. I ask your help to put them into practice. My Immaculate Mother, Saint Joseph, my father and lord, my guardian angel, intercede for me.*
 

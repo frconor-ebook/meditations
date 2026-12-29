@@ -189,16 +189,16 @@
         "score": 0.9019
       },
       {
-        "slug": "the-last-day-of-the-liturgical-year-vigilance",
-        "score": 0.9003
-      },
-      {
         "slug": "reading-the-signs",
         "score": 0.9003
       },
       {
         "slug": "at-st-josephs-side",
         "score": 0.9
+      },
+      {
+        "slug": "the-last-day-of-the-liturgical-year-vigilance",
+        "score": 0.8993
       },
       {
         "slug": "purity-of-the-heart",
@@ -360,7 +360,7 @@
       },
       {
         "slug": "the-last-day-of-the-liturgical-year-vigilance",
-        "score": 0.911
+        "score": 0.9131
       },
       {
         "slug": "with-the-readiness-of-lovevigilance",
@@ -4156,7 +4156,7 @@
     "heaven-and-vigilance": [
       {
         "slug": "the-last-day-of-the-liturgical-year-vigilance",
-        "score": 0.9449
+        "score": 0.9437
       },
       {
         "slug": "with-the-readiness-of-lovevigilance",
@@ -5349,6 +5349,10 @@
         "score": 0.8973
       },
       {
+        "slug": "st-joseph-and-the-treasure-of-silence",
+        "score": 0.8894
+      },
+      {
         "slug": "knowing-loving-and-living-the-eucharist",
         "score": 0.8841
       },
@@ -5371,10 +5375,6 @@
       {
         "slug": "presence-of-god",
         "score": 0.8783
-      },
-      {
-        "slug": "the-pharisee-and-the-publican",
-        "score": 0.8767
       }
     ],
     "launch-out-into-the-deep": [
@@ -6267,12 +6267,12 @@
         "score": 0.9024
       },
       {
-        "slug": "the-last-day-of-the-liturgical-year-vigilance",
-        "score": 0.8995
-      },
-      {
         "slug": "heaven-and-vigilance",
         "score": 0.8989
+      },
+      {
+        "slug": "the-last-day-of-the-liturgical-year-vigilance",
+        "score": 0.8983
       },
       {
         "slug": "a-christian-outlook-on-death",
@@ -7182,7 +7182,7 @@
     "on-our-way-to-the-house-of-our-father": [
       {
         "slug": "the-last-day-of-the-liturgical-year-vigilance",
-        "score": 0.9301
+        "score": 0.9319
       },
       {
         "slug": "heaven-and-vigilance",
@@ -8787,12 +8787,12 @@
         "score": 0.886
       },
       {
-        "slug": "the-last-day-of-the-liturgical-year-vigilance",
-        "score": 0.8758
-      },
-      {
         "slug": "on-our-way-to-the-house-of-our-father",
         "score": 0.8753
+      },
+      {
+        "slug": "the-last-day-of-the-liturgical-year-vigilance",
+        "score": 0.8752
       },
       {
         "slug": "the-last-things",
@@ -9249,8 +9249,8 @@
         "score": 0.9129
       },
       {
-        "slug": "the-last-day-of-the-liturgical-year-vigilance",
-        "score": 0.911
+        "slug": "the-end-of-life",
+        "score": 0.9099
       }
     ],
     "rectitude-of-intention": [
@@ -11057,36 +11057,36 @@
     ],
     "st-joseph-and-the-treasure-of-silence": [
       {
-        "slug": "the-decree-of-caesar-augustus-and-the-journey-to-bethlehem",
-        "score": 0.9071
+        "slug": "the-mystery-of-the-incarnation",
+        "score": 0.8911
       },
       {
-        "slug": "the-sacred-humanity-of-jesus",
-        "score": 0.9054
+        "slug": "knowing-when-to-speak",
+        "score": 0.8894
+      },
+      {
+        "slug": "purity-of-the-heart",
+        "score": 0.8848
+      },
+      {
+        "slug": "the-beauty-of-the-manger",
+        "score": 0.8847
+      },
+      {
+        "slug": "waiting-for-jesus",
+        "score": 0.8835
+      },
+      {
+        "slug": "at-st-josephs-side",
+        "score": 0.882
       },
       {
         "slug": "st-joseph-in-the-incarnation-pope-francis",
-        "score": 0.9023
+        "score": 0.879
       },
       {
-        "slug": "mary-mother-of-god",
-        "score": 0.901
-      },
-      {
-        "slug": "st-joseph-the-family-man",
-        "score": 0.8975
-      },
-      {
-        "slug": "christmas",
-        "score": 0.8957
-      },
-      {
-        "slug": "the-light-streaming-from-bethlehem",
-        "score": 0.893
-      },
-      {
-        "slug": "the-epiphany",
-        "score": 0.8927
+        "slug": "watchfulness",
+        "score": 0.8751
       }
     ],
     "st-joseph-in-the-incarnation-pope-francis": [
@@ -13453,6 +13453,10 @@
         "score": 0.8848
       },
       {
+        "slug": "st-joseph-and-the-treasure-of-silence",
+        "score": 0.8847
+      },
+      {
         "slug": "the-joy-of-the-journey-to-bethlehem",
         "score": 0.8831
       },
@@ -13463,10 +13467,6 @@
       {
         "slug": "the-immaculate-conception-dec-8",
         "score": 0.8786
-      },
-      {
-        "slug": "waiting-for-jesus",
-        "score": 0.8778
       }
     ],
     "the-bent-over-woman": [
@@ -13874,7 +13874,7 @@
       },
       {
         "slug": "the-last-day-of-the-liturgical-year-vigilance",
-        "score": 0.9173
+        "score": 0.917
       }
     ],
     "the-communion-of-saints": [
@@ -15765,16 +15765,16 @@
         "score": 0.8821
       },
       {
-        "slug": "the-last-day-of-the-liturgical-year-vigilance",
-        "score": 0.8819
-      },
-      {
         "slug": "the-archangels",
         "score": 0.8816
       },
       {
         "slug": "st-gabriel",
         "score": 0.8809
+      },
+      {
+        "slug": "the-last-day-of-the-liturgical-year-vigilance",
+        "score": 0.8806
       },
       {
         "slug": "presence-of-god",
@@ -16177,16 +16177,16 @@
         "score": 0.8969
       },
       {
-        "slug": "the-last-day-of-the-liturgical-year-vigilance",
-        "score": 0.8933
-      },
-      {
         "slug": "come-lord-jesus",
         "score": 0.8933
       },
       {
         "slug": "examination-of-conscience",
         "score": 0.8931
+      },
+      {
+        "slug": "the-last-day-of-the-liturgical-year-vigilance",
+        "score": 0.8928
       }
     ],
     "the-immaculate-conception": [
@@ -16498,35 +16498,35 @@
     "the-last-day-of-the-liturgical-year-vigilance": [
       {
         "slug": "heaven-and-vigilance",
-        "score": 0.9449
+        "score": 0.9437
       },
       {
         "slug": "with-the-readiness-of-lovevigilance",
-        "score": 0.9333
+        "score": 0.9334
       },
       {
         "slug": "on-our-way-to-the-house-of-our-father",
-        "score": 0.9301
+        "score": 0.9319
       },
       {
         "slug": "waiting-for-the-lord",
-        "score": 0.9288
+        "score": 0.9268
       },
       {
         "slug": "the-last-things",
-        "score": 0.921
+        "score": 0.9214
       },
       {
         "slug": "the-end-of-life",
-        "score": 0.9203
+        "score": 0.9191
       },
       {
         "slug": "the-commemoration-of-all-souls-2026",
-        "score": 0.9173
+        "score": 0.917
       },
       {
-        "slug": "the-solemnity-of-all-saints-2026",
-        "score": 0.9117
+        "slug": "all-saints-day",
+        "score": 0.9131
       }
     ],
     "the-last-day-of-the-year-dec-31": [
@@ -16578,7 +16578,7 @@
       },
       {
         "slug": "the-last-day-of-the-liturgical-year-vigilance",
-        "score": 0.921
+        "score": 0.9214
       },
       {
         "slug": "the-parable-of-the-ten-virgins-2026",
@@ -17057,6 +17057,10 @@
         "score": 0.8931
       },
       {
+        "slug": "st-joseph-and-the-treasure-of-silence",
+        "score": 0.8911
+      },
+      {
         "slug": "the-magnificat",
         "score": 0.8907
       },
@@ -17067,10 +17071,6 @@
       {
         "slug": "presence-of-god",
         "score": 0.8881
-      },
-      {
-        "slug": "spiritual-childhood",
-        "score": 0.8872
       }
     ],
     "the-narrow-gate": [
@@ -18761,16 +18761,16 @@
         "score": 0.8612
       },
       {
-        "slug": "st-joseph-and-the-treasure-of-silence",
-        "score": 0.8602
-      },
-      {
         "slug": "first-thoughts-and-emotions",
         "score": 0.8593
       },
       {
         "slug": "the-only-real-evil-2nd-ed",
         "score": 0.8593
+      },
+      {
+        "slug": "lent-christs-death-on-the-cross",
+        "score": 0.8592
       }
     ],
     "the-seventh-sunday-of-st-joseph-2026": [
@@ -18886,7 +18886,7 @@
       },
       {
         "slug": "the-last-day-of-the-liturgical-year-vigilance",
-        "score": 0.9117
+        "score": 0.9112
       },
       {
         "slug": "heaven-and-vigilance",
@@ -20450,7 +20450,7 @@
       },
       {
         "slug": "the-last-day-of-the-liturgical-year-vigilance",
-        "score": 0.9288
+        "score": 0.9268
       },
       {
         "slug": "the-end-of-life",
@@ -20538,7 +20538,7 @@
       },
       {
         "slug": "the-last-day-of-the-liturgical-year-vigilance",
-        "score": 0.9
+        "score": 0.8993
       }
     ],
     "when-i-am-weak-then-i-am-strong": [
@@ -20620,7 +20620,7 @@
       },
       {
         "slug": "the-last-day-of-the-liturgical-year-vigilance",
-        "score": 0.9333
+        "score": 0.9334
       },
       {
         "slug": "on-our-way-to-the-house-of-our-father",
