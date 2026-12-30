@@ -6331,8 +6331,8 @@
     ],
     "mary-mother-of-god": [
       {
-        "slug": "mary-mother-of-god-2027-edition",
-        "score": 0.9498
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.952
       },
       {
         "slug": "mothers-day",
@@ -6363,38 +6363,38 @@
         "score": 0.9103
       }
     ],
-    "mary-mother-of-god-2027-edition": [
+    "mary-mother-of-god-2027": [
       {
         "slug": "mary-mother-of-god",
-        "score": 0.9498
+        "score": 0.952
       },
       {
         "slug": "mother-of-the-church",
-        "score": 0.9269
+        "score": 0.9256
       },
       {
         "slug": "the-last-day-of-the-year-dec-31",
-        "score": 0.9177
+        "score": 0.9186
       },
       {
         "slug": "the-annunciation-advent",
-        "score": 0.9151
+        "score": 0.9168
       },
       {
         "slug": "our-lady-help-of-christians",
-        "score": 0.9143
+        "score": 0.9154
       },
       {
         "slug": "the-epiphany",
-        "score": 0.9143
+        "score": 0.9149
       },
       {
-        "slug": "the-annunciation",
-        "score": 0.9133
+        "slug": "mothers-day",
+        "score": 0.9134
       },
       {
-        "slug": "christmas",
-        "score": 0.9113
+        "slug": "the-syrophoenician-woman",
+        "score": 0.9125
       }
     ],
     "mary-mother-of-god-2nd-ed": [
@@ -6403,8 +6403,8 @@
         "score": 0.8757
       },
       {
-        "slug": "mary-mother-of-god-2027-edition",
-        "score": 0.8741
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.873
       },
       {
         "slug": "the-nativity-of-our-lady",
@@ -6725,8 +6725,8 @@
         "score": 0.9271
       },
       {
-        "slug": "mary-mother-of-god-2027-edition",
-        "score": 0.9269
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.9256
       },
       {
         "slug": "the-annunciation",
@@ -6751,8 +6751,8 @@
         "score": 0.9148
       },
       {
-        "slug": "mary-mother-of-god-2027-edition",
-        "score": 0.9106
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.9134
       },
       {
         "slug": "fathers-day",
@@ -7473,8 +7473,8 @@
         "score": 0.9201
       },
       {
-        "slug": "mary-mother-of-god-2027-edition",
-        "score": 0.9143
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.9154
       },
       {
         "slug": "mary-mother-of-god",
@@ -7779,16 +7779,16 @@
         "score": 0.9015
       },
       {
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.9014
+      },
+      {
         "slug": "our-mother-in-may",
         "score": 0.9011
       },
       {
         "slug": "the-annunciation-advent",
         "score": 0.9
-      },
-      {
-        "slug": "the-grass-of-the-field",
-        "score": 0.8996
       }
     ],
     "our-lady-of-ransom": [
@@ -12955,8 +12955,8 @@
         "score": 0.9178
       },
       {
-        "slug": "mary-mother-of-god-2027-edition",
-        "score": 0.9151
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.9168
       }
     ],
     "the-apostolate": [
@@ -16547,6 +16547,10 @@
         "score": 0.9209
       },
       {
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.9186
+      },
+      {
         "slug": "in-expectation-of-our-lord",
         "score": 0.9184
       },
@@ -16557,10 +16561,6 @@
       {
         "slug": "the-shepherds-and-peace",
         "score": 0.9178
-      },
-      {
-        "slug": "mary-mother-of-god-2027-edition",
-        "score": 0.9177
       }
     ],
     "the-last-things": [

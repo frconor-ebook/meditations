@@ -1,13 +1,13 @@
 ---
 layout: homily
-title: "Mary Mother of God (2027 Edition)"
+title: "Mary, Mother of God (2027)"
 description: "The Octave of Christmas concludes with today\\'s feast of Mary, the Mother of God. Even though Our Lady was venerated as the Mother of God from the..."
 reading_time: 17
 tags: ["Our Lady"]
-prev_slug: martha-martha
-prev_title: "Martha, Martha"
-next_slug: mary-of-bethanys-authentic-love
-next_title: "Mary of Bethany\u2019s Authentic Love"
+prev_slug: mary-mother-of-god
+prev_title: "Mary, Mother of God"
+next_slug: mary-mother-of-god-2nd-ed
+next_title: "Mary, Mother of God (2nd Ed.)"
 related: [{"slug": "mary-mother-of-god", "title": "Mary, Mother of God"}, {"slug": "mother-of-the-church", "title": "Mother of the Church"}, {"slug": "the-last-day-of-the-year-dec-31", "title": "The Last Day of the Year (Dec. 31)"}, {"slug": "the-annunciation-advent", "title": "The Annunciation (Advent)"}, {"slug": "our-lady-help-of-christians", "title": "Our Lady Help of Christians"}]
 ---
 
@@ -18,7 +18,7 @@ By Fr. Conor Donnelly
 
 *In the name of the Father, and of the Son, and of the Holy Spirit. Amen.*
 
-*My Lord and my God, I firmly believe that you are here, that you see me, that you hear me. I adore you with profound reverence. I ask your pardon for my sins, and grace to make this time of prayer fruitful. My Immaculate Mother, St. Joseph, my father and lord, my guardian angel, intercede for me.*
+*My Lord and my God, I firmly believe that you are here, that you see me, that you hear me. I adore you with profound reverence. I ask your pardon for my sins and grace to make this time of prayer fruitful. My Immaculate Mother, St. Joseph, my father and lord, my guardian angel, intercede for me.*
 
 The Octave of Christmas concludes with today\'s feast of Mary, the Mother of God. Even though Our Lady was venerated as the Mother of God from the earliest days of the Church, this feast was not established until the fourth century, when this truth of faith was promulgated by the Council of Ephesus. In 1931, Pope Pius XI decreed that this feast was to be celebrated on October the 11th. St. Paul VI decided to move this feast to the Christmas season so as to have it coincide with the beginning of the New Year.
 
@@ -82,6 +82,8 @@ We could ask Our Lady, who is our mother---she\'s also the Mother of the Church-
 
 Those words of St. John: \"From that hour, the disciple took her to his own home\" (John 19:27). Mary, may we take those words very much to heart. St. John must have treated you with great refinement and great love. That\'s how we should deal with Our Lady on this particular day and also throughout this New Year. Mary, we ask your help for that. That we may learn how to do it better all the time. May you bring fruitfulness to all the resolutions we have for this year. May you bless all of our apostolic efforts with great fruit. May you be there, our mother, in everything we do. Just like mothers accompany their smallest children in the smallest and simplest and most insignificant moments of the day, may our mother be there with us always.
 
-*I thank you my God for the good resolutions, affections, and inspirations that you have communicated to me during this meditation. I ask your help to put them into practice. My Immaculate Mother, St. Joseph, my father and lord, my guardian angel, intercede for me.*
+*I thank you, my God, for the good resolutions, affections, and inspirations that you have communicated to me during this meditation. I ask your help to put them into practice. My Immaculate Mother, St. Joseph, my father and lord, my guardian angel, intercede for me.*
+
+*In the name of the Father, and of the Son, and of the Holy Spirit. Amen.*
 
 *EW*

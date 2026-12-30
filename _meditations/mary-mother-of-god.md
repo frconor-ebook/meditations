@@ -6,9 +6,9 @@ reading_time: 16
 tags: ["Our Lady"]
 prev_slug: mary-of-bethanys-authentic-love
 prev_title: "Mary of Bethany\u2019s Authentic Love"
-next_slug: mary-mother-of-god-2nd-ed
-next_title: "Mary, Mother of God (2nd Ed.)"
-related: [{"slug": "mary-mother-of-god-2027-edition", "title": "Mary Mother of God (2027 Edition)"}, {"slug": "mothers-day", "title": "Mother\u2019s Day"}, {"slug": "our-ladys-fidelity", "title": "Our Lady\u2019s Fidelity"}, {"slug": "the-annunciation-advent", "title": "The Annunciation (Advent)"}, {"slug": "the-last-day-of-the-year-dec-31", "title": "The Last Day of the Year (Dec. 31)"}]
+next_slug: mary-mother-of-god-2027
+next_title: "Mary, Mother of God (2027)"
+related: [{"slug": "mary-mother-of-god-2027", "title": "Mary, Mother of God (2027)"}, {"slug": "mothers-day", "title": "Mother\u2019s Day"}, {"slug": "our-ladys-fidelity", "title": "Our Lady\u2019s Fidelity"}, {"slug": "the-annunciation-advent", "title": "The Annunciation (Advent)"}, {"slug": "the-last-day-of-the-year-dec-31", "title": "The Last Day of the Year (Dec. 31)"}]
 ---
 
 By Fr. Conor Donnelly
