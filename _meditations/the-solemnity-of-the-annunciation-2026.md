@@ -8,7 +8,7 @@ prev_slug: the-solemnity-of-st-joseph-2026
 prev_title: "The Solemnity of St. Joseph (2026)"
 next_slug: the-solemnity-of-the-assumption
 next_title: "The Solemnity of the Assumption"
-related: [{"slug": "the-vocation-of-our-lady", "title": "The Vocation of Our Lady"}, {"slug": "the-annunciation", "title": "The Annunciation"}, {"slug": "the-mystery-of-the-incarnation", "title": "The Mystery of the Incarnation"}, {"slug": "the-first-sunday-of-st-joseph-2026", "title": "The First Sunday of St. Joseph (2026)"}, {"slug": "the-second-sunday-of-st-joseph-2026", "title": "The Second Sunday of St. Joseph (2026)"}]
+related: [{"slug": "the-vocation-of-our-lady", "title": "The Vocation of Our Lady"}, {"slug": "the-annunciation", "title": "The Annunciation"}, {"slug": "mary-mother-of-god-2027", "title": "Mary, Mother of God (2027)"}, {"slug": "the-mystery-of-the-incarnation", "title": "The Mystery of the Incarnation"}, {"slug": "the-first-sunday-of-st-joseph-2026", "title": "The First Sunday of St. Joseph (2026)"}]
 ---
 
 

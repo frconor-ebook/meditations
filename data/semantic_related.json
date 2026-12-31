@@ -423,16 +423,16 @@
         "score": 0.906
       },
       {
+        "slug": "vanity-he-must-increase",
+        "score": 0.9054
+      },
+      {
         "slug": "spirit-of-service",
         "score": 0.9052
       },
       {
         "slug": "self-love-the-enemy",
         "score": 0.9012
-      },
-      {
-        "slug": "vanity-he-must-increase",
-        "score": 0.8988
       },
       {
         "slug": "professional-prestige",
@@ -2875,6 +2875,10 @@
         "score": 0.8723
       },
       {
+        "slug": "vanity-he-must-increase",
+        "score": 0.8612
+      },
+      {
         "slug": "useless-servants",
         "score": 0.8587
       },
@@ -2889,10 +2893,6 @@
       {
         "slug": "when-i-am-weak-then-i-am-strong",
         "score": 0.8541
-      },
-      {
-        "slug": "happy-are-the-meek",
-        "score": 0.8534
       }
     ],
     "examination-of-conscience": [
@@ -3911,8 +3911,8 @@
         "score": 0.8804
       },
       {
-        "slug": "learning-to-ask",
-        "score": 0.8803
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.8804
       }
     ],
     "growing-in-faith": [
@@ -4545,10 +4545,6 @@
         "score": 0.9184
       },
       {
-        "slug": "vanity-he-must-increase",
-        "score": 0.9182
-      },
-      {
         "slug": "st-francis-of-assisi",
         "score": 0.918
       },
@@ -4559,6 +4555,10 @@
       {
         "slug": "piety",
         "score": 0.9163
+      },
+      {
+        "slug": "obedience",
+        "score": 0.9159
       }
     ],
     "i-am-the-vine": [
@@ -6331,10 +6331,6 @@
     ],
     "mary-mother-of-god": [
       {
-        "slug": "mary-mother-of-god-2027",
-        "score": 0.952
-      },
-      {
         "slug": "mothers-day",
         "score": 0.9249
       },
@@ -6361,50 +6357,54 @@
       {
         "slug": "our-lady-woman-of-the-eucharist",
         "score": 0.9103
+      },
+      {
+        "slug": "the-epiphany",
+        "score": 0.9058
       }
     ],
     "mary-mother-of-god-2027": [
       {
+        "slug": "the-immaculate-conception",
+        "score": 0.9133
+      },
+      {
+        "slug": "the-miracle-at-cana",
+        "score": 0.9126
+      },
+      {
+        "slug": "mary-mother-of-god-2nd-ed",
+        "score": 0.9115
+      },
+      {
+        "slug": "the-epiphany-of-our-lord-2027-edition",
+        "score": 0.91
+      },
+      {
+        "slug": "the-baptism-of-the-lord-2027-edition",
+        "score": 0.9044
+      },
+      {
         "slug": "mary-mother-of-god",
-        "score": 0.952
+        "score": 0.903
       },
       {
-        "slug": "mother-of-the-church",
-        "score": 0.9256
+        "slug": "simeon-and-anna",
+        "score": 0.9021
       },
       {
-        "slug": "the-last-day-of-the-year-dec-31",
-        "score": 0.9186
-      },
-      {
-        "slug": "the-annunciation-advent",
-        "score": 0.9168
-      },
-      {
-        "slug": "our-lady-help-of-christians",
-        "score": 0.9154
-      },
-      {
-        "slug": "the-epiphany",
-        "score": 0.9149
-      },
-      {
-        "slug": "mothers-day",
-        "score": 0.9134
-      },
-      {
-        "slug": "the-syrophoenician-woman",
-        "score": 0.9125
+        "slug": "the-nativity-of-our-lady",
+        "score": 0.9012
       }
     ],
     "mary-mother-of-god-2nd-ed": [
       {
-        "slug": "mary-mother-of-god",
-        "score": 0.8757
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.9115
       },
       {
-        "slug": "mary-mother-of-god-2027",
-        "score": 0.873
+        "slug": "mary-mother-of-god",
+        "score": 0.8757
       },
       {
         "slug": "the-nativity-of-our-lady",
@@ -6725,16 +6725,16 @@
         "score": 0.9271
       },
       {
-        "slug": "mary-mother-of-god-2027",
-        "score": 0.9256
-      },
-      {
         "slug": "the-annunciation",
         "score": 0.9203
       },
       {
         "slug": "st-joseph-the-worker",
         "score": 0.9201
+      },
+      {
+        "slug": "gratitude-for-pope-benedict-xvi",
+        "score": 0.9138
       }
     ],
     "mothers-day": [
@@ -6751,10 +6751,6 @@
         "score": 0.9148
       },
       {
-        "slug": "mary-mother-of-god-2027",
-        "score": 0.9134
-      },
-      {
         "slug": "fathers-day",
         "score": 0.9035
       },
@@ -6769,6 +6765,10 @@
       {
         "slug": "our-lady-help-of-christians",
         "score": 0.9015
+      },
+      {
+        "slug": "st-teresa-benedicta-of-the-cross-edith-stein",
+        "score": 0.8989
       }
     ],
     "much-will-be-demanded-responsibility": [
@@ -7447,8 +7447,8 @@
         "score": 0.901
       },
       {
-        "slug": "our-lady",
-        "score": 0.8994
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.9004
       }
     ],
     "our-lady-help-of-christians": [
@@ -7473,16 +7473,16 @@
         "score": 0.9201
       },
       {
-        "slug": "mary-mother-of-god-2027",
-        "score": 0.9154
-      },
-      {
         "slug": "mary-mother-of-god",
         "score": 0.9135
       },
       {
         "slug": "st-joseph-the-worker",
         "score": 0.9122
+      },
+      {
+        "slug": "our-lady-of-pilar",
+        "score": 0.912
       }
     ],
     "our-lady-mother-of-mercy": [
@@ -7779,16 +7779,16 @@
         "score": 0.9015
       },
       {
-        "slug": "mary-mother-of-god-2027",
-        "score": 0.9014
-      },
-      {
         "slug": "our-mother-in-may",
         "score": 0.9011
       },
       {
         "slug": "the-annunciation-advent",
         "score": 0.9
+      },
+      {
+        "slug": "the-grass-of-the-field",
+        "score": 0.8996
       }
     ],
     "our-lady-of-ransom": [
@@ -8013,6 +8013,10 @@
         "score": 0.8775
       },
       {
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.8749
+      },
+      {
         "slug": "mother-of-god-and-our-mother",
         "score": 0.8725
       },
@@ -8023,10 +8027,6 @@
       {
         "slug": "our-lady-comforter-of-the-afflicted",
         "score": 0.8672
-      },
-      {
-        "slug": "christmas-day-2025",
-        "score": 0.8666
       }
     ],
     "our-lady-the-queen": [
@@ -9667,12 +9667,12 @@
         "score": 0.9292
       },
       {
-        "slug": "rectitude-of-intention",
-        "score": 0.9126
+        "slug": "vanity-he-must-increase",
+        "score": 0.9189
       },
       {
-        "slug": "vanity-he-must-increase",
-        "score": 0.91
+        "slug": "rectitude-of-intention",
+        "score": 0.9126
       },
       {
         "slug": "humility-relying-on-god",
@@ -12645,12 +12645,12 @@
         "score": 0.8798
       },
       {
-        "slug": "the-miracle-at-cana",
-        "score": 0.874
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.8779
       },
       {
-        "slug": "learning-to-ask",
-        "score": 0.8728
+        "slug": "the-miracle-at-cana",
+        "score": 0.874
       }
     ],
     "the-anniversary-of-pope-franciss-election": [
@@ -12955,8 +12955,8 @@
         "score": 0.9178
       },
       {
-        "slug": "mary-mother-of-god-2027",
-        "score": 0.9168
+        "slug": "the-syrophoenician-woman",
+        "score": 0.9135
       }
     ],
     "the-apostolate": [
@@ -13295,8 +13295,8 @@
         "score": 0.8772
       },
       {
-        "slug": "finding-jesus",
-        "score": 0.8743
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.8763
       }
     ],
     "the-baptism-of-the-lord-2027-edition": [
@@ -13313,6 +13313,10 @@
         "score": 0.9045
       },
       {
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.9044
+      },
+      {
         "slug": "conversion-of-st-paul-2027-edition",
         "score": 0.8933
       },
@@ -13327,10 +13331,6 @@
       {
         "slug": "our-father-god",
         "score": 0.8835
-      },
-      {
-        "slug": "payment-of-the-temple-tax",
-        "score": 0.8807
       }
     ],
     "the-battle": [
@@ -14295,6 +14295,10 @@
         "score": 0.9001
       },
       {
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.892
+      },
+      {
         "slug": "our-lady-mother-of-mercy",
         "score": 0.8908
       },
@@ -14313,10 +14317,6 @@
       {
         "slug": "our-lady-of-fatima",
         "score": 0.8832
-      },
-      {
-        "slug": "holy-purity",
-        "score": 0.8815
       }
     ],
     "the-depths-of-simplicity": [
@@ -14537,6 +14537,10 @@
         "score": 0.9147
       },
       {
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.91
+      },
+      {
         "slug": "conversion-of-st-paul-2027-edition",
         "score": 0.9031
       },
@@ -14551,10 +14555,6 @@
       {
         "slug": "the-solemnity-of-all-saints-2026",
         "score": 0.8885
-      },
-      {
-        "slug": "finding-jesus",
-        "score": 0.8859
       }
     ],
     "the-eternal-high-priest": [
@@ -16029,6 +16029,10 @@
         "score": 0.8906
       },
       {
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.8841
+      },
+      {
         "slug": "the-miracle-at-cana",
         "score": 0.8821
       },
@@ -16046,10 +16050,6 @@
       },
       {
         "slug": "the-mystery-of-the-incarnation",
-        "score": 0.8743
-      },
-      {
-        "slug": "do-not-be-afraid",
         "score": 0.8743
       }
     ],
@@ -16199,6 +16199,10 @@
         "score": 0.9164
       },
       {
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.9133
+      },
+      {
         "slug": "purity-of-the-heart",
         "score": 0.9121
       },
@@ -16217,10 +16221,6 @@
       {
         "slug": "our-lady-comforter-of-the-afflicted",
         "score": 0.9071
-      },
-      {
-        "slug": "our-lady-of-the-angels",
-        "score": 0.9047
       }
     ],
     "the-immaculate-conception-dec-8": [
@@ -16317,12 +16317,12 @@
         "score": 0.8939
       },
       {
-        "slug": "st-thomas-more-and-st-john-fisher-2026",
-        "score": 0.891
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.8918
       },
       {
-        "slug": "our-lady-the-queen",
-        "score": 0.8904
+        "slug": "st-thomas-more-and-st-john-fisher-2026",
+        "score": 0.891
       }
     ],
     "the-incarnation-and-the-eucharist": [
@@ -16547,10 +16547,6 @@
         "score": 0.9209
       },
       {
-        "slug": "mary-mother-of-god-2027",
-        "score": 0.9186
-      },
-      {
         "slug": "in-expectation-of-our-lord",
         "score": 0.9184
       },
@@ -16561,6 +16557,10 @@
       {
         "slug": "the-shepherds-and-peace",
         "score": 0.9178
+      },
+      {
+        "slug": "death-and-the-good-use-of-time-2nd-ed",
+        "score": 0.9154
       }
     ],
     "the-last-things": [
@@ -16905,6 +16905,10 @@
     ],
     "the-miracle-at-cana": [
       {
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.9126
+      },
+      {
         "slug": "our-lady-comforter-of-the-afflicted",
         "score": 0.8934
       },
@@ -16931,10 +16935,6 @@
       {
         "slug": "the-parable-of-the-laborers-in-the-vineyard",
         "score": 0.8834
-      },
-      {
-        "slug": "the-paralytic-and-his-friends",
-        "score": 0.8822
       }
     ],
     "the-miraculous-catch-of-fish": [
@@ -17155,6 +17155,10 @@
         "score": 0.9061
       },
       {
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.9012
+      },
+      {
         "slug": "the-immaculate-conception-dec-8",
         "score": 0.8993
       },
@@ -17169,10 +17173,6 @@
       {
         "slug": "our-lady-mother-of-mercy",
         "score": 0.8954
-      },
-      {
-        "slug": "mother-of-god-and-our-mother",
-        "score": 0.8943
       }
     ],
     "the-obedience-of-jesus": [
@@ -18953,6 +18953,10 @@
         "score": 0.8875
       },
       {
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.8759
+      },
+      {
         "slug": "the-mystery-of-the-incarnation",
         "score": 0.8681
       },
@@ -18971,10 +18975,6 @@
       {
         "slug": "mary-mother-of-god-2nd-ed",
         "score": 0.864
-      },
-      {
-        "slug": "the-solemnity-of-st-joseph-2026",
-        "score": 0.8616
       }
     ],
     "the-solemnity-of-the-assumption": [
@@ -19395,6 +19395,10 @@
         "score": 0.9133
       },
       {
+        "slug": "mary-mother-of-god-2027",
+        "score": 0.8991
+      },
+      {
         "slug": "the-sacred-heart-of-jesus-2026",
         "score": 0.8986
       },
@@ -19413,10 +19417,6 @@
       {
         "slug": "the-immaculate-conception",
         "score": 0.8898
-      },
-      {
-        "slug": "the-ascension",
-        "score": 0.8885
       }
     ],
     "the-vocation-of-our-lady": [
@@ -20305,36 +20305,36 @@
     ],
     "vanity-he-must-increase": [
       {
-        "slug": "humility-relying-on-god",
-        "score": 0.9182
-      },
-      {
-        "slug": "self-denial",
-        "score": 0.9145
-      },
-      {
         "slug": "self-love-the-enemy",
-        "score": 0.91
+        "score": 0.9189
+      },
+      {
+        "slug": "humility-relying-on-god",
+        "score": 0.9092
       },
       {
         "slug": "rectitude-of-intention",
-        "score": 0.9073
-      },
-      {
-        "slug": "love-for-our-vocation",
-        "score": 0.9021
-      },
-      {
-        "slug": "study",
-        "score": 0.9008
+        "score": 0.909
       },
       {
         "slug": "all-the-glory-to-god",
-        "score": 0.8988
+        "score": 0.9054
+      },
+      {
+        "slug": "self-denial",
+        "score": 0.9016
       },
       {
         "slug": "humility-of-instruments",
-        "score": 0.8987
+        "score": 0.8978
+      },
+      {
+        "slug": "spirit-of-service",
+        "score": 0.895
+      },
+      {
+        "slug": "charity",
+        "score": 0.8939
       }
     ],
     "vigilance-and-the-rosary": [

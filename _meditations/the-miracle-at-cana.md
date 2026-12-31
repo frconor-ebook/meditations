@@ -8,7 +8,7 @@ prev_slug: the-mass-and-personal-self-surrender
 prev_title: "The Mass and Personal Self-Surrender"
 next_slug: the-miraculous-catch-of-fish
 next_title: "The Miraculous Catch of Fish"
-related: [{"slug": "our-lady-comforter-of-the-afflicted", "title": "Our Lady, Comforter of the Afflicted"}, {"slug": "a-cup-of-cold-water", "title": "A Cup of Cold Water"}, {"slug": "the-immaculate-conception", "title": "The Immaculate Conception"}, {"slug": "the-nativity-of-our-lady", "title": "The Nativity of Our Lady"}, {"slug": "learning-to-ask", "title": "Learning to Ask"}]
+related: [{"slug": "mary-mother-of-god-2027", "title": "Mary, Mother of God (2027)"}, {"slug": "our-lady-comforter-of-the-afflicted", "title": "Our Lady, Comforter of the Afflicted"}, {"slug": "a-cup-of-cold-water", "title": "A Cup of Cold Water"}, {"slug": "the-immaculate-conception", "title": "The Immaculate Conception"}, {"slug": "the-nativity-of-our-lady", "title": "The Nativity of Our Lady"}]
 ---
 
 By Fr. Conor Donnelly

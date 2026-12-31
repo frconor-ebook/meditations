@@ -7,7 +7,7 @@ prev_slug: useless-servants
 prev_title: "Useless Servants"
 next_slug: vigilance-and-the-rosary
 next_title: "Vigilance and the Rosary"
-related: [{"slug": "humility-relying-on-god", "title": "Humility: Relying on God"}, {"slug": "self-denial", "title": "Self-Denial"}, {"slug": "self-love-the-enemy", "title": "Self-Love: The Enemy"}, {"slug": "rectitude-of-intention", "title": "Rectitude of Intention"}, {"slug": "love-for-our-vocation", "title": "Love for Our Vocation"}]
+related: [{"slug": "self-love-the-enemy", "title": "Self-Love: The Enemy"}, {"slug": "humility-relying-on-god", "title": "Humility: Relying on God"}, {"slug": "rectitude-of-intention", "title": "Rectitude of Intention"}, {"slug": "all-the-glory-to-god", "title": "All the Glory to God"}, {"slug": "self-denial", "title": "Self-Denial"}]
 ---
 
 By Fr. Conor Donnelly
@@ -98,7 +98,7 @@ Self-love can tear at our faith, tear it out of our hearts, and rob millions of 
 
 That's why all the great saints talk about the importance of humility, of growing in that virtue.
 
-St. Augustine says: If we want to grow in holiness, then we have to focus on three things. Humility, first. Second, humility. Third, humility (*cf*. St. Augustine, *Letter 118*).
+St. \[Augustine\] says: If we want to grow in holiness, then we have to focus on three things. Humility, first. Second, humility. Third, humility (*cf*. Augustine, *Letter 118*).
 
 "Though he was by nature God, he did not consider being equal to God a thing to be clung to, but emptied himself" (Phil. 2:6-7). The self-emptying of Christ is a model for our own self-emptying.
 
@@ -234,7 +234,7 @@ So that I can have deeper desires of authentic personal holiness.
 
 So that the Holy Spirit can lead me along authentic spiritual pathways.
 
-As Blessed Álvaro was saying in one of his letters, Do I go deep? Do I hit the right spots? Do I allow you to shape me as you want to shape me?
+As Blessed Álvaro was saying in one of his letters: Do I go deep? Do I hit the right spots? Do I allow you to shape me as you want to shape me?
 
 Christ wants to make us into a masterpiece, so that He can be seen in each one of us. That's what sanctity is.
 
@@ -247,5 +247,9 @@ We look to the greatest masterpiece, she whom John Paul II liked to call the fir
 "Behold the handmaid of the Lord" (Luke 1:38). Because of that, Our Lady was able to say, "My soul magnifies the Lord. My spirit rejoices in God my Savior" (Luke 1:46-47).
 
 Mary, may you lead us along the pathway of authentic spiritual growth, so that we can come to model ourselves on you, and like you, reflect Christ your Son in a better way all the time.
+
+*I thank you, my God, for the good resolutions, affections, and inspirations that you have communicated to me during this meditation. I ask your help to put them into practice. My Immaculate Mother, Saint Joseph, my father and lord, my guardian angel, intercede for me.*
+
+*In the name of the Father, and of the Son, and of the Holy Spirit. Amen.*
 
 *EW*

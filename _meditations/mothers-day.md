@@ -8,7 +8,7 @@ prev_slug: mother-of-the-church
 prev_title: "Mother of the Church"
 next_slug: much-will-be-demanded-responsibility
 next_title: "Much Will Be Demanded: Responsibility"
-related: [{"slug": "mother-of-the-church", "title": "Mother of the Church"}, {"slug": "mary-mother-of-god", "title": "Mary, Mother of God"}, {"slug": "our-mother-in-may", "title": "Our Mother in May"}, {"slug": "mary-mother-of-god-2027", "title": "Mary, Mother of God (2027)"}, {"slug": "fathers-day", "title": "Father\u2019s Day"}]
+related: [{"slug": "mother-of-the-church", "title": "Mother of the Church"}, {"slug": "mary-mother-of-god", "title": "Mary, Mother of God"}, {"slug": "our-mother-in-may", "title": "Our Mother in May"}, {"slug": "fathers-day", "title": "Father\u2019s Day"}, {"slug": "our-ladys-fidelity", "title": "Our Lady\u2019s Fidelity"}]
 ---
 
 By Fr. Conor Donnelly

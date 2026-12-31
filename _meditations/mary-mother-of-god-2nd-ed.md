@@ -8,7 +8,7 @@ prev_slug: mary-mother-of-god-2027
 prev_title: "Mary, Mother of God (2027)"
 next_slug: maturity-and-participation-in-the-divine-nature
 next_title: "Maturity and Participation in the Divine Nature"
-related: [{"slug": "mary-mother-of-god", "title": "Mary, Mother of God"}, {"slug": "mary-mother-of-god-2027", "title": "Mary, Mother of God (2027)"}, {"slug": "the-nativity-of-our-lady", "title": "The Nativity of Our Lady"}, {"slug": "the-miracle-at-cana", "title": "The Miracle at Cana"}, {"slug": "the-bread-our-heavenly-mother-gives-us", "title": "The Bread Our Heavenly Mother Gives Us"}]
+related: [{"slug": "mary-mother-of-god-2027", "title": "Mary, Mother of God (2027)"}, {"slug": "mary-mother-of-god", "title": "Mary, Mother of God"}, {"slug": "the-nativity-of-our-lady", "title": "The Nativity of Our Lady"}, {"slug": "the-miracle-at-cana", "title": "The Miracle at Cana"}, {"slug": "the-bread-our-heavenly-mother-gives-us", "title": "The Bread Our Heavenly Mother Gives Us"}]
 ---
 
 By Fr. Conor Donnelly
