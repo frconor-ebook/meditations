@@ -8,7 +8,7 @@ prev_slug: the-holy-name-of-jesus
 prev_title: "The Holy Name of Jesus"
 next_slug: the-holy-rosary
 next_title: "The Holy Rosary"
-related: [{"slug": "the-nativity-of-our-lady", "title": "The Nativity of Our Lady"}, {"slug": "our-lady-the-queen", "title": "Our Lady the Queen"}, {"slug": "vigilance-and-the-rosary", "title": "Vigilance and the Rosary"}, {"slug": "piety", "title": "Piety"}, {"slug": "the-good-shepherd", "title": "The Good Shepherd"}]
+related: [{"slug": "invoking-our-savior", "title": "Invoking Our Savior"}, {"slug": "the-nativity-of-our-lady", "title": "The Nativity of Our Lady"}, {"slug": "our-lady-the-queen", "title": "Our Lady the Queen"}, {"slug": "vigilance-and-the-rosary", "title": "Vigilance and the Rosary"}, {"slug": "piety", "title": "Piety"}]
 ---
 
 By Fr. Conor Donnelly

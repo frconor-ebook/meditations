@@ -8,7 +8,7 @@ prev_slug: mary-mother-of-god
 prev_title: "Mary, Mother of God"
 next_slug: mary-mother-of-god-2nd-ed
 next_title: "Mary, Mother of God (2nd Ed.)"
-related: [{"slug": "the-immaculate-conception", "title": "The Immaculate Conception"}, {"slug": "the-miracle-at-cana", "title": "The Miracle at Cana"}, {"slug": "mary-mother-of-god-2nd-ed", "title": "Mary, Mother of God (2nd Ed.)"}, {"slug": "the-epiphany-of-our-lord-2027-edition", "title": "The Epiphany of Our Lord (2027 Edition)"}, {"slug": "the-baptism-of-the-lord-2027-edition", "title": "The Baptism of the Lord (2027 Edition)"}]
+related: [{"slug": "the-immaculate-conception", "title": "The Immaculate Conception"}, {"slug": "the-miracle-at-cana", "title": "The Miracle at Cana"}, {"slug": "mary-mother-of-god-2nd-ed", "title": "Mary, Mother of God (2nd Ed.)"}, {"slug": "the-epiphany-of-our-lord-2027", "title": "The Epiphany of Our Lord (2027)"}, {"slug": "the-baptism-of-the-lord-2027", "title": "The Baptism of the Lord (2027)"}]
 ---
 
 

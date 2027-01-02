@@ -1,23 +1,23 @@
 ---
 layout: homily
-title: "The Baptism of the Lord (2027 Edition)"
+title: "The Baptism of the Lord (2027)"
 description: "The feast of the baptism of Our Lord falls on the Sunday following the solemnity of the Epiphany. This feast brings to mind the mystery of Christ's person..."
 reading_time: 16
 prev_slug: the-baptism-of-our-lord-2026
 prev_title: "The Baptism of Our Lord (2026)"
 next_slug: the-battle
 next_title: "The Battle"
-related: [{"slug": "the-baptism-of-our-lord-2026", "title": "The Baptism of Our Lord (2026)"}, {"slug": "the-epiphany-of-our-lord-2027-edition", "title": "The Epiphany of Our Lord (2027 Edition)"}, {"slug": "the-baptism-of-jesus", "title": "The Baptism of Jesus"}, {"slug": "mary-mother-of-god-2027", "title": "Mary, Mother of God (2027)"}, {"slug": "conversion-of-st-paul-2027-edition", "title": "Conversion of St. Paul (2027 Edition)"}]
+related: [{"slug": "the-baptism-of-our-lord-2026", "title": "The Baptism of Our Lord (2026)"}, {"slug": "the-epiphany-of-our-lord-2027", "title": "The Epiphany of Our Lord (2027)"}, {"slug": "the-baptism-of-jesus", "title": "The Baptism of Jesus"}, {"slug": "mary-mother-of-god-2027", "title": "Mary, Mother of God (2027)"}, {"slug": "conversion-of-st-paul-2027-edition", "title": "Conversion of St. Paul (2027 Edition)"}]
 ---
 
 
 By Fr. Conor Donnelly
 
-*(Proofread)*
+(*Proofread*)
 
-*In the name of the Father, and of the Son, and of the Holy Spirit, Amen.*
+*In the name of the Father, and of the Son, and of the Holy Spirit. Amen.*
 
-*My Lord and my God, I firmly believe that you are here, that you see me, that you hear me. I adore you with a profound reverence. I ask your pardon for my sins, and grace to make this time of prayer fruitful. My immaculate mother, Saint Joseph, my father and lord, my guardian angel, intercede for me.*
+*My Lord and my God, I firmly believe that you are here, that you see me, that you hear me. I adore you with profound reverence. I ask your pardon for my sins and grace to make this time of prayer fruitful. My Immaculate Mother, Saint Joseph, my father and lord, my guardian angel, intercede for me.*
 
 The feast of the baptism of Our Lord falls on the Sunday following the solemnity of the Epiphany. This feast brings to mind the mystery of Christ's person and mission. At the same time, it's an opportunity for us to give thanks to God for the innumerable gifts which we have received since the day we were baptized. Saint John Paul II says the church exhorts the faithful to renew with deep faith those baptismal commitments which we assumed through our parents and godparents, particularly our loyalty to Christ and our determination to struggle against temptation.
 

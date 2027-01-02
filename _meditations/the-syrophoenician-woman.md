@@ -8,7 +8,7 @@ prev_slug: the-storm-on-the-lake
 prev_title: "The Storm on the Lake"
 next_slug: the-temple-tax
 next_title: "The Temple Tax"
-related: [{"slug": "our-lady-help-of-christians", "title": "Our Lady Help of Christians"}, {"slug": "invoking-our-savior", "title": "Invoking Our Savior"}, {"slug": "the-cure-of-the-possessed-boy", "title": "The Cure of the Possessed Boy"}, {"slug": "helping-to-do-good", "title": "Helping To Do Good"}, {"slug": "the-eternal-high-priest", "title": "The Eternal High Priest"}]
+related: [{"slug": "our-lady-help-of-christians", "title": "Our Lady Help of Christians"}, {"slug": "the-cure-of-the-possessed-boy", "title": "The Cure of the Possessed Boy"}, {"slug": "helping-to-do-good", "title": "Helping To Do Good"}, {"slug": "the-eternal-high-priest", "title": "The Eternal High Priest"}, {"slug": "our-ladys-fidelity", "title": "Our Lady\u2019s Fidelity"}]
 ---
 
 By Fr. Conor Donnelly

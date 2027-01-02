@@ -8,7 +8,7 @@ prev_slug: that-they-may-have-life
 prev_title: "That They May Have Life"
 next_slug: the-anniversary-of-pope-franciss-election
 next_title: "The Anniversary of Pope Francis\u2019s Election"
-related: [{"slug": "the-epiphany-of-our-lord-2027-edition", "title": "The Epiphany of Our Lord (2027 Edition)"}, {"slug": "the-epiphany", "title": "The Epiphany"}, {"slug": "the-holy-name-of-jesus", "title": "The Holy Name of Jesus"}, {"slug": "finding-jesus", "title": "Finding Jesus"}, {"slug": "christmas-day-2025", "title": "Christmas Day, 2025"}]
+related: [{"slug": "the-epiphany-of-our-lord-2027", "title": "The Epiphany of Our Lord (2027)"}, {"slug": "the-epiphany", "title": "The Epiphany"}, {"slug": "finding-jesus", "title": "Finding Jesus"}, {"slug": "christmas-day-2025", "title": "Christmas Day, 2025"}, {"slug": "the-holy-name-of-jesus", "title": "The Holy Name of Jesus"}]
 ---
 
 By Fr. Conor Donnelly

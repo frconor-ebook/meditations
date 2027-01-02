@@ -8,7 +8,7 @@ prev_slug: the-crucifixion
 prev_title: "The Crucifixion"
 next_slug: the-curing-of-the-man-with-an-unclean-spirit
 next_title: "The Curing of the Man with an Unclean Spirit"
-related: [{"slug": "the-grass-of-the-field", "title": "The Grass of the Field"}, {"slug": "the-syrophoenician-woman", "title": "The Syrophoenician Woman"}, {"slug": "naaman-the-syrian-docility", "title": "Naaman the Syrian (Docility)"}, {"slug": "helping-to-do-good", "title": "Helping To Do Good"}, {"slug": "invoking-our-savior", "title": "Invoking Our Savior"}]
+related: [{"slug": "the-grass-of-the-field", "title": "The Grass of the Field"}, {"slug": "the-syrophoenician-woman", "title": "The Syrophoenician Woman"}, {"slug": "naaman-the-syrian-docility", "title": "Naaman the Syrian (Docility)"}, {"slug": "helping-to-do-good", "title": "Helping To Do Good"}, {"slug": "the-devils-cast-out", "title": "The Devils Cast Out"}]
 ---
 
 By Fr. Conor Donnelly

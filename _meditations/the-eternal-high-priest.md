@@ -4,8 +4,8 @@ title: "The Eternal High Priest"
 description: "We\\'re told in the Old Testament, in the Psalms, \"You are a priest forever, after the order of Melchizedek\" (Ps. 110:4). The whole Church participates in..."
 reading_time: 17
 tags: ["Eucharist & the Mass", "Church & Priesthood"]
-prev_slug: the-epiphany-of-our-lord-2027-edition
-prev_title: "The Epiphany of Our Lord (2027 Edition)"
+prev_slug: the-epiphany-of-our-lord-2027
+prev_title: "The Epiphany of Our Lord (2027)"
 next_slug: the-eucharist-and-love
 next_title: "The Eucharist and Love"
 related: [{"slug": "the-mass-and-personal-self-surrender", "title": "The Mass and Personal Self-Surrender"}, {"slug": "chalice-possumus-we-can", "title": "Chalice, Possumus, We Can"}, {"slug": "our-ladys-fidelity", "title": "Our Lady\u2019s Fidelity"}, {"slug": "the-syrophoenician-woman", "title": "The Syrophoenician Woman"}, {"slug": "cross-rejection", "title": "Cross Rejection"}]

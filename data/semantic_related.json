@@ -1421,8 +1421,8 @@
         "score": 0.833
       },
       {
-        "slug": "the-epiphany-of-our-lord-2027-edition",
-        "score": 0.8294
+        "slug": "the-epiphany-of-our-lord-2027",
+        "score": 0.8299
       },
       {
         "slug": "corpus-christi-2027",
@@ -1915,16 +1915,12 @@
         "score": 0.9049
       },
       {
-        "slug": "the-epiphany-of-our-lord-2027-edition",
-        "score": 0.9031
-      },
-      {
         "slug": "st-barnabas-2026",
         "score": 0.8972
       },
       {
-        "slug": "the-baptism-of-the-lord-2027-edition",
-        "score": 0.8933
+        "slug": "the-epiphany-of-our-lord-2027",
+        "score": 0.8935
       },
       {
         "slug": "sts-timothy-and-titus",
@@ -1935,12 +1931,16 @@
         "score": 0.8883
       },
       {
+        "slug": "the-baptism-of-the-lord-2027",
+        "score": 0.8855
+      },
+      {
         "slug": "octave-of-prayer-for-the-unity-of-christians",
         "score": 0.8818
       },
       {
-        "slug": "st-john-2025-ed",
-        "score": 0.8808
+        "slug": "invoking-our-savior",
+        "score": 0.8813
       }
     ],
     "corpus-christi-2026": [
@@ -3053,16 +3053,16 @@
         "score": 0.9047
       },
       {
+        "slug": "invoking-our-savior",
+        "score": 0.9015
+      },
+      {
         "slug": "the-prophecy-of-simeon",
         "score": 0.9003
       },
       {
         "slug": "simeon-and-anna",
         "score": 0.8985
-      },
-      {
-        "slug": "presence-of-god",
-        "score": 0.8961
       }
     ],
     "fire-on-earth": [
@@ -4971,36 +4971,36 @@
     ],
     "invoking-our-savior": [
       {
-        "slug": "the-syrophoenician-woman",
-        "score": 0.9266
-      },
-      {
-        "slug": "our-ladys-fidelity",
-        "score": 0.9187
-      },
-      {
-        "slug": "the-eternal-high-priest",
-        "score": 0.9174
-      },
-      {
-        "slug": "the-sacred-humanity-of-jesus",
-        "score": 0.9166
-      },
-      {
-        "slug": "the-cure-of-the-possessed-boy",
-        "score": 0.9161
-      },
-      {
-        "slug": "the-annunciation-advent",
+        "slug": "the-holy-name-of-mary",
         "score": 0.9117
       },
       {
-        "slug": "the-conversion-of-st-paul",
-        "score": 0.911
+        "slug": "the-holy-name-of-jesus",
+        "score": 0.9065
       },
       {
-        "slug": "our-lady-help-of-christians",
-        "score": 0.9105
+        "slug": "the-storm-on-the-lake",
+        "score": 0.9053
+      },
+      {
+        "slug": "our-father-god",
+        "score": 0.9048
+      },
+      {
+        "slug": "knowing-god-through-mary",
+        "score": 0.9029
+      },
+      {
+        "slug": "finding-jesus",
+        "score": 0.9015
+      },
+      {
+        "slug": "our-lady-mother-of-mercy",
+        "score": 0.9009
+      },
+      {
+        "slug": "the-parable-of-the-rich-young-man",
+        "score": 0.9005
       }
     ],
     "it-is-right-and-just": [
@@ -5289,6 +5289,10 @@
         "score": 0.9037
       },
       {
+        "slug": "invoking-our-savior",
+        "score": 0.9029
+      },
+      {
         "slug": "our-lady-of-fatima",
         "score": 0.9007
       },
@@ -5303,10 +5307,6 @@
       {
         "slug": "love-for-priests",
         "score": 0.8972
-      },
-      {
-        "slug": "our-lady-mother-of-mercy",
-        "score": 0.8968
       }
     ],
     "knowing-loving-and-living-the-eucharist": [
@@ -6377,12 +6377,12 @@
         "score": 0.9115
       },
       {
-        "slug": "the-epiphany-of-our-lord-2027-edition",
-        "score": 0.91
+        "slug": "the-epiphany-of-our-lord-2027",
+        "score": 0.9094
       },
       {
-        "slug": "the-baptism-of-the-lord-2027-edition",
-        "score": 0.9044
+        "slug": "the-baptism-of-the-lord-2027",
+        "score": 0.9032
       },
       {
         "slug": "mary-mother-of-god",
@@ -10269,8 +10269,8 @@
         "score": 0.8978
       },
       {
-        "slug": "invoking-our-savior",
-        "score": 0.8967
+        "slug": "helping-to-do-good",
+        "score": 0.8964
       }
     ],
     "st-barnabas-2026": [
@@ -11617,6 +11617,10 @@
         "score": 0.878
       },
       {
+        "slug": "invoking-our-savior",
+        "score": 0.876
+      },
+      {
         "slug": "st-thomas-more-and-st-john-fisher-2026",
         "score": 0.8719
       },
@@ -11627,10 +11631,6 @@
       {
         "slug": "love-for-priests",
         "score": 0.871
-      },
-      {
-        "slug": "christ-is-passing-by",
-        "score": 0.8701
       }
     ],
     "st-peter-and-st-paul": [
@@ -11689,16 +11689,16 @@
         "score": 0.9024
       },
       {
-        "slug": "invoking-our-savior",
-        "score": 0.9022
-      },
-      {
         "slug": "the-eternal-high-priest",
         "score": 0.9017
       },
       {
         "slug": "the-parable-of-the-wedding-feast",
         "score": 0.9017
+      },
+      {
+        "slug": "the-apostolate",
+        "score": 0.8999
       }
     ],
     "st-pius-x": [
@@ -12621,16 +12621,12 @@
     ],
     "the-adoration-of-the-kings": [
       {
-        "slug": "the-epiphany-of-our-lord-2027-edition",
-        "score": 0.9347
+        "slug": "the-epiphany-of-our-lord-2027",
+        "score": 0.931
       },
       {
         "slug": "the-epiphany",
         "score": 0.9067
-      },
-      {
-        "slug": "the-holy-name-of-jesus",
-        "score": 0.8953
       },
       {
         "slug": "finding-jesus",
@@ -12639,6 +12635,10 @@
       {
         "slug": "christmas-day-2025",
         "score": 0.8934
+      },
+      {
+        "slug": "the-holy-name-of-jesus",
+        "score": 0.8903
       },
       {
         "slug": "the-obedience-of-jesus",
@@ -13257,18 +13257,18 @@
         "score": 0.9071
       },
       {
-        "slug": "the-parable-of-the-wedding-feast",
-        "score": 0.9053
+        "slug": "the-baptism-of-the-lord-2027",
+        "score": 0.9069
       },
       {
-        "slug": "marriage-and-indissolubility",
-        "score": 0.9052
+        "slug": "the-parable-of-the-wedding-feast",
+        "score": 0.9053
       }
     ],
     "the-baptism-of-our-lord-2026": [
       {
-        "slug": "the-baptism-of-the-lord-2027-edition",
-        "score": 0.9281
+        "slug": "the-baptism-of-the-lord-2027",
+        "score": 0.9284
       },
       {
         "slug": "st-francis-de-sales",
@@ -13287,50 +13287,50 @@
         "score": 0.8795
       },
       {
-        "slug": "the-epiphany-of-our-lord-2027-edition",
-        "score": 0.8774
-      },
-      {
         "slug": "the-miracle-at-cana",
         "score": 0.8772
       },
       {
         "slug": "mary-mother-of-god-2027",
         "score": 0.8763
-      }
-    ],
-    "the-baptism-of-the-lord-2027-edition": [
-      {
-        "slug": "the-baptism-of-our-lord-2026",
-        "score": 0.9281
       },
       {
-        "slug": "the-epiphany-of-our-lord-2027-edition",
-        "score": 0.9275
+        "slug": "the-epiphany-of-our-lord-2027",
+        "score": 0.8761
+      }
+    ],
+    "the-baptism-of-the-lord-2027": [
+      {
+        "slug": "the-baptism-of-our-lord-2026",
+        "score": 0.9284
+      },
+      {
+        "slug": "the-epiphany-of-our-lord-2027",
+        "score": 0.9221
       },
       {
         "slug": "the-baptism-of-jesus",
-        "score": 0.9045
+        "score": 0.9069
       },
       {
         "slug": "mary-mother-of-god-2027",
-        "score": 0.9044
+        "score": 0.9032
       },
       {
         "slug": "conversion-of-st-paul-2027-edition",
-        "score": 0.8933
+        "score": 0.8855
       },
       {
         "slug": "children-of-god",
-        "score": 0.8862
+        "score": 0.8834
       },
       {
         "slug": "learning-to-ask",
-        "score": 0.8844
+        "score": 0.88
       },
       {
         "slug": "our-father-god",
-        "score": 0.8835
+        "score": 0.8791
       }
     ],
     "the-battle": [
@@ -13929,10 +13929,6 @@
         "score": 0.9144
       },
       {
-        "slug": "invoking-our-savior",
-        "score": 0.911
-      },
-      {
         "slug": "naaman-the-syrian-docility",
         "score": 0.9095
       },
@@ -13943,6 +13939,10 @@
       {
         "slug": "our-ladys-fidelity",
         "score": 0.9084
+      },
+      {
+        "slug": "st-barnabas",
+        "score": 0.9082
       }
     ],
     "the-creative-courage-of-st-joseph": [
@@ -14065,10 +14065,6 @@
         "score": 0.918
       },
       {
-        "slug": "invoking-our-savior",
-        "score": 0.9161
-      },
-      {
         "slug": "the-devils-cast-out",
         "score": 0.9152
       },
@@ -14078,6 +14074,10 @@
       },
       {
         "slug": "easter-faith",
+        "score": 0.9109
+      },
+      {
+        "slug": "the-daughter-of-jairus",
         "score": 0.9109
       }
     ],
@@ -14111,8 +14111,8 @@
         "score": 0.8831
       },
       {
-        "slug": "the-holy-name-of-jesus",
-        "score": 0.8797
+        "slug": "the-miracle-at-cana",
+        "score": 0.8786
       }
     ],
     "the-curing-of-the-possessed-man-gerasenes": [
@@ -14523,38 +14523,38 @@
         "score": 0.9181
       }
     ],
-    "the-epiphany-of-our-lord-2027-edition": [
+    "the-epiphany-of-our-lord-2027": [
       {
         "slug": "the-adoration-of-the-kings",
-        "score": 0.9347
+        "score": 0.931
       },
       {
-        "slug": "the-baptism-of-the-lord-2027-edition",
-        "score": 0.9275
+        "slug": "the-baptism-of-the-lord-2027",
+        "score": 0.9221
       },
       {
         "slug": "the-epiphany",
-        "score": 0.9147
+        "score": 0.915
       },
       {
         "slug": "mary-mother-of-god-2027",
-        "score": 0.91
+        "score": 0.9094
       },
       {
         "slug": "conversion-of-st-paul-2027-edition",
-        "score": 0.9031
-      },
-      {
-        "slug": "christmas-day-2025",
-        "score": 0.8941
+        "score": 0.8935
       },
       {
         "slug": "purity-of-the-heart",
-        "score": 0.8894
+        "score": 0.8877
+      },
+      {
+        "slug": "christmas-day-2025",
+        "score": 0.887
       },
       {
         "slug": "the-solemnity-of-all-saints-2026",
-        "score": 0.8885
+        "score": 0.8866
       }
     ],
     "the-eternal-high-priest": [
@@ -14587,8 +14587,8 @@
         "score": 0.9181
       },
       {
-        "slug": "invoking-our-savior",
-        "score": 0.9174
+        "slug": "the-dignity-of-work",
+        "score": 0.9164
       }
     ],
     "the-eucharist-and-love": [
@@ -16021,39 +16021,43 @@
     ],
     "the-holy-name-of-jesus": [
       {
+        "slug": "invoking-our-savior",
+        "score": 0.9065
+      },
+      {
         "slug": "the-adoration-of-the-kings",
-        "score": 0.8953
+        "score": 0.8903
       },
       {
         "slug": "christmas-day-2025",
-        "score": 0.8906
+        "score": 0.8872
       },
       {
         "slug": "mary-mother-of-god-2027",
-        "score": 0.8841
+        "score": 0.8775
       },
       {
         "slug": "the-miracle-at-cana",
-        "score": 0.8821
-      },
-      {
-        "slug": "the-curing-of-the-man-with-an-unclean-spirit",
-        "score": 0.8797
+        "score": 0.8754
       },
       {
         "slug": "the-holy-name-of-mary",
-        "score": 0.8796
+        "score": 0.8752
       },
       {
-        "slug": "the-baptism-of-the-lord-2027-edition",
-        "score": 0.8764
+        "slug": "the-curing-of-the-man-with-an-unclean-spirit",
+        "score": 0.8752
       },
       {
-        "slug": "the-mystery-of-the-incarnation",
-        "score": 0.8743
+        "slug": "do-not-be-afraid",
+        "score": 0.8708
       }
     ],
     "the-holy-name-of-mary": [
+      {
+        "slug": "invoking-our-savior",
+        "score": 0.9117
+      },
       {
         "slug": "the-nativity-of-our-lady",
         "score": 0.9066
@@ -16081,10 +16085,6 @@
       {
         "slug": "st-monica",
         "score": 0.8924
-      },
-      {
-        "slug": "st-pius-x",
-        "score": 0.8915
       }
     ],
     "the-holy-rosary": [
@@ -17873,6 +17873,10 @@
         "score": 0.8997
       },
       {
+        "slug": "invoking-our-savior",
+        "score": 0.8956
+      },
+      {
         "slug": "our-father-god",
         "score": 0.8939
       },
@@ -17882,10 +17886,6 @@
       },
       {
         "slug": "even-the-hairs-of-your-head",
-        "score": 0.8931
-      },
-      {
-        "slug": "christ-is-passing-by",
         "score": 0.8931
       }
     ],
@@ -18191,8 +18191,8 @@
         "score": 0.8988
       },
       {
-        "slug": "the-immaculate-conception",
-        "score": 0.8983
+        "slug": "invoking-our-savior",
+        "score": 0.8984
       }
     ],
     "the-purification-of-our-lady": [
@@ -19119,10 +19119,6 @@
         "score": 0.9362
       },
       {
-        "slug": "invoking-our-savior",
-        "score": 0.9266
-      },
-      {
         "slug": "the-cure-of-the-possessed-boy",
         "score": 0.9238
       },
@@ -19145,6 +19141,10 @@
       {
         "slug": "patience-in-adversity",
         "score": 0.9185
+      },
+      {
+        "slug": "chalice-possumus-we-can",
+        "score": 0.9181
       }
     ],
     "the-temple-tax": [

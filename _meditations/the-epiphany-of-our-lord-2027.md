@@ -1,6 +1,6 @@
 ---
 layout: homily
-title: "The Epiphany of Our Lord (2027 Edition)"
+title: "The Epiphany of Our Lord (2027)"
 description: "Epiphany means manifestation. In today's solemnity, the Church commemorates the first manifestation of the Son of God made man to the pagan world, which..."
 reading_time: 17
 tags: ["Advent & Christmas"]
@@ -8,17 +8,17 @@ prev_slug: the-epiphany
 prev_title: "The Epiphany"
 next_slug: the-eternal-high-priest
 next_title: "The Eternal High Priest"
-related: [{"slug": "the-adoration-of-the-kings", "title": "The Adoration of the Kings"}, {"slug": "the-baptism-of-the-lord-2027-edition", "title": "The Baptism of the Lord (2027 Edition)"}, {"slug": "the-epiphany", "title": "The Epiphany"}, {"slug": "mary-mother-of-god-2027", "title": "Mary, Mother of God (2027)"}, {"slug": "conversion-of-st-paul-2027-edition", "title": "Conversion of St. Paul (2027 Edition)"}]
+related: [{"slug": "the-adoration-of-the-kings", "title": "The Adoration of the Kings"}, {"slug": "the-baptism-of-the-lord-2027", "title": "The Baptism of the Lord (2027)"}, {"slug": "the-epiphany", "title": "The Epiphany"}, {"slug": "mary-mother-of-god-2027", "title": "Mary, Mother of God (2027)"}, {"slug": "conversion-of-st-paul-2027-edition", "title": "Conversion of St. Paul (2027 Edition)"}]
 ---
 
 
 By Fr. Conor Donnelly
 
-*(Proofread)*
+(*Proofread*)
 
 *In the name of the Father, and of the Son, and of the Holy Spirit. Amen.*
 
-*My Lord and my God, I firmly believe that you are here, that you see me, that you hear me. I adore you with profound reverence. I ask your pardon for my sins, and grace to make this time of prayer fruitful. My Immaculate Mother, St. Joseph, my father and lord, my guardian angel, intercede for me.*
+*My Lord and my God, I firmly believe that you are here, that you see me, that you hear me. I adore you with profound reverence. I ask your pardon for my sins and grace to make this time of prayer fruitful. My Immaculate Mother, Saint Joseph, my father and lord, my guardian angel, intercede for me.*
 
 Epiphany means manifestation. In today's solemnity, the Church commemorates the first manifestation of the Son of God made man to the pagan world, which took place during the adoration of the Magi. This feast proclaims the universal dimension of the mission of Christ. Christ came into the world to fulfill the promises made to Israel and to bring to fruition the salvation of all people.
 
